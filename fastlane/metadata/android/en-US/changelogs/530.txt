@@ -1,0 +1,5 @@
+First release of this fork of WM Keyboard (itself 0.6.9 by Wasi Master, MIT):
+renamed to HTG Keyboard, updates and reports now point at this repository,
+builds are signed with this repository's key. All features, layouts and
+dictionaries are exactly as upstream shipped them; on-demand downloads
+still come from the upstream data repository, unchanged and hash-pinned.

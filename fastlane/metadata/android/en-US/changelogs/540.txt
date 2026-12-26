@@ -1,0 +1,6 @@
+First public release of this fork of WM Keyboard (by Wasi Master, MIT). The rebrand
+now covers every screen, not just the launcher name. Roman Urdu: word-final
+nasals and long vowels are suggested before the word list downloads
+(hain → ہیں, mein → میں, hoon → ہوں, pani → پانی). New Minimal settings depth:
+Home collapses to seven rows. Italian "ce" offers "c'è" again. All dependency
+security advisories resolved; F-Droid reference builds made deterministic.
