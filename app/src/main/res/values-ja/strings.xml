@@ -155,8 +155,6 @@
     <string name="about_email_developer_title">開発者にメールを送信</string>
     <string name="about_feedback_body">問題がある場合は、まず「問題の報告」を選択することをお勧めします。他の方も同じ問題を抱えている可能性があります。報告内容がプライベートな場合はメールも有効です。どちらの場合も、上記の診断テキストを報告に含めてください。これにはビルドとデバイスの情報が含まれますが、入力したテキストは一切含まれません。</string>
     <string name="about_feedback_title">フィードバック</string>
-    <string name="about_follow_subtitle">ヒント、新機能、ショート動画</string>
-    <string name="about_follow_title">HTG Keyboardをフォロー</string>
     <string name="about_free_software_body">HTG Keyboardはフリーソフトウェアです。自由に使用、変更、配布することができます。著作権表示とライセンス条文を保持する必要があります。</string>
     <string name="about_launcher_name_info">これは、アプリドロワーやホーム画面上のアイコンの下に表示される名前のみを変更します。Androidのアプリ設定、キーボードリスト、アプリストアなど、その他の場所ではアプリの正式名称が保持されます。アイコンからアプリを開いた場合、名前を変更するとこの画面が再度開きます。ランチャーが新しい名前を表示するまで数秒かかる場合があります。ホーム画面からアイコンが消えた場合は、アプリドロワーから再度追加してください。</string>
     <string name="about_launcher_name_subtitle">アプリアイコンの下に「HTG Keyboard」ではなく「HTG」と表示する</string>
@@ -170,7 +168,6 @@
     <string name="about_licences_intro_body">この画面には、このビルドに含まれるコンポーネントと、アプリがダウンロード可能なデータが一覧表示されます。行を押すと、ライセンス全文を読むことができます。アプリ内にライセンステキストがない行は、プロバイダーの利用規約を開きます。</string>
     <string name="about_licences_subtitle">このビルドに含まれるライブラリとデータ</string>
     <string name="about_licences_title">オープンソースライセンス</string>
-    <string name="about_link_copied">リンクをコピーしました</string>
     <string name="about_new_settings_none">アップデートで追加された設定は、インストール後にここに表示されます</string>
     <plurals name="about_new_settings_subtitle">
         <item quantity="one">最新のアップデートで追加された%d個の設定を確認する</item>
@@ -264,7 +261,6 @@
     <string name="about_share_fdroid_link">F-Droidのリンクを共有</string>
     <string name="about_share_github_link">GitHubリンクを共有</string>
     <string name="about_share_play_link">Playストアのリンクを共有</string>
-    <string name="about_social_cd">%1$s上のWMキーボード、%2$s</string>
     <string name="about_source_title">ソースコード</string>
     <string name="about_storage_subtitle">アプリがデバイス上に保持しているデータを確認し、削除します</string>
     <string name="about_storage_title">ストレージ</string>
@@ -10901,7 +10897,6 @@
     <string name="search_kw_about">バージョン, アップデート, ライセンス, ソースコード, プライバシーポリシー, ヘルプ, サポート, バグ報告, お問い合わせ</string>
     <string name="search_kw_about_app_language">インターフェース 翻訳 ローカライズ 言語表示 UI</string>
     <string name="search_kw_about_diagnostics">ログ logcat デバッグ トラブルシューティング</string>
-    <string name="search_kw_about_follow">ソーシャルメディア x twitter reddit instagram tiktok ニュース</string>
     <string name="search_kw_about_launcher_name">ランチャー ラベル 名前変更 ドロワー</string>
     <string name="search_kw_about_launcher_shown">ホーム画面のランチャーアイコンを非表示にする</string>
     <string name="search_kw_about_licences">クレジット 帰属 第三者</string>

@@ -155,8 +155,6 @@
     <string name="about_email_developer_title">ڈویلپر کو ای میل کریں</string>
     <string name="about_feedback_body">ایک مسئلہ بہتر پہلا انتخاب ہے۔ کسی دوسرے شخص کو بھی وہی مسئلہ ہو سکتا ہے۔ اگر آپ کی رپورٹ نجی ہے تو ای میل بھی اچھا ہے۔ دونوں صورتوں میں، اپنی رپورٹ کے ساتھ اوپر دیا گیا تشخیص (Diagnostics) ٹیکسٹ بھیجیں۔ یہ بتاتا ہے کہ یہ کون سا بلڈ اور کون سا آلہ ہے، اور اس میں کبھی بھی وہ ٹیکسٹ شامل نہیں ہوتا جو آپ نے ٹائپ کیا ہے۔</string>
     <string name="about_feedback_title">فیڈبیک</string>
-    <string name="about_follow_subtitle">تجاویز، نئی خصوصیات اور مختصر ویڈیوز</string>
-    <string name="about_follow_title">HTG کی بورڈ کو فالو کریں</string>
     <string name="about_free_software_body">HTG کی بورڈ ایک مفت سافٹ ویئر ہے۔ آپ اسے استعمال کر سکتے ہیں، تبدیل کر سکتے ہیں اور دوسرے لوگوں کو دے سکتے ہیں۔ آپ کو اس کے ساتھ کاپی رائٹ نوٹس اور لائسنس کا متن برقرار رکھنا ہوگا۔</string>
     <string name="about_launcher_name_info">یہ صرف آئیکن کے نیچے، آپ کے ایپ ڈراور اور ہوم اسکرین پر نام تبدیل کرتا ہے۔ باقی ہر جگہ، جیسے اینڈرائیڈ ایپ سیٹنگز، کی بورڈ لسٹ اور ایپ اسٹورز میں، ایپ اپنا پورا نام برقرار رکھتی ہے۔ اگر آپ نے ایپ کو اس کے آئیکن سے کھولا ہے، تو نام تبدیل کرنے پر یہ اسکرین دوبارہ کھل جائے گی۔ آپ کے لانچر کو نیا نام دکھانے میں چند سیکنڈ لگ سکتے ہیں۔ اگر آئیکن آپ کی ہوم اسکرین سے ہٹ جائے تو اسے ایپ ڈراور سے دوبارہ شامل کریں۔</string>
     <string name="about_launcher_name_subtitle">ایپ آئیکن کے نیچے \"HTG\" دکھائیں، نہ کہ \"HTG Keyboard\"</string>
@@ -170,7 +168,6 @@
     <string name="about_licences_intro_body">یہ اسکرین اس بلڈ کے اندر موجود اجزاء اور ان ڈیٹا کی فہرست دیتی ہے جو ایپ ڈاؤن لوڈ کر سکتی ہے۔ اس کا مکمل لائسنس متن پڑھنے کے لیے ایک قطار کو دبائیں۔ ایپ میں بغیر لائسنس متن والی قطار فراہم کنندہ کی شرائط کھولتی ہے۔</string>
     <string name="about_licences_subtitle">اس بلڈ کے اندر موجود لائبریریاں اور ڈیٹا</string>
     <string name="about_licences_title">اوپن سورس لائسنس</string>
-    <string name="about_link_copied">لنک کاپی ہو گیا</string>
     <string name="about_new_settings_none">کوئی اپ ڈیٹ انسٹال ہونے کے بعد اس کے ذریعے شامل کی جانے والی ترتیبات یہاں ظاہر ہوتی ہیں</string>
     <plurals name="about_new_settings_subtitle">
         <item quantity="one">تازہ ترین اپ ڈیٹ کے ذریعے شامل کی گئی %d سیٹنگ کا جائزہ لیں</item>
@@ -264,7 +261,6 @@
     <string name="about_share_fdroid_link">F-Droid لنک شیئر کریں</string>
     <string name="about_share_github_link">GitHub لنک شیئر کریں</string>
     <string name="about_share_play_link">پلے اسٹور لنک شیئر کریں</string>
-    <string name="about_social_cd">HTG کی بورڈ %1$s پر، %2$s</string>
     <string name="about_source_title">سورس کوڈ</string>
     <string name="about_storage_subtitle">دیکھیں کہ ایپ آپ کے آلے پر کیا رکھتی ہے، اور اسے حذف کریں</string>
     <string name="about_storage_title">اسٹوریج</string>
@@ -10897,7 +10893,6 @@
     <string name="search_kw_about">ورژن، اپ ڈیٹ، لائسنس، سورس کوڈ، پرائیویسی پالیسی، مدد، سپورٹ، بگ رپورٹ، رابطہ</string>
     <string name="search_kw_about_app_language">انٹرفیس ترجمہ ترجمہ شدہ لوکیل ڈسپلے یو آئی</string>
     <string name="search_kw_about_diagnostics">لاگ لاگ کیٹ ڈیبگ ٹربل شوٹ</string>
-    <string name="search_kw_about_follow">سوشل میڈیا ایکس ٹویٹر ریڈٹ انسٹاگرام ٹک ٹاک خبریں</string>
     <string name="search_kw_about_launcher_name">لانچر لیبل کا نام تبدیل کریں دراز</string>
     <string name="search_kw_about_launcher_shown">ہوم اسکرین پر آئیکن لانچر دراز چھپائیں</string>
     <string name="search_kw_about_licences">کریڈٹس انتساب تھرڈ پارٹی</string>

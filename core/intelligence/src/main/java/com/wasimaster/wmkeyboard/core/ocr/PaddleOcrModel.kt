@@ -88,7 +88,7 @@ object PaddleOcrModel {
         if (part.runtime != Runtime.MNN) {
             return "https://raw.githubusercontent.com/iFleey/PPOCRv5-Android/$SOURCE_COMMIT/app/src/main/assets/models/${part.fileName}"
         }
-        val repo = ServiceEndpoints.repo(ServiceRepo.DATA)
+        val repo = ServiceEndpoints.repo(ServiceRepo.MODELS)
         if (repo.forge != GitForge.GITHUB) return null
         return "https://${repo.host}/${repo.owner}/${repo.repo}/releases/download/$RELEASE_TAG/${part.sha256}-${part.fileName}"
     }

@@ -155,8 +155,6 @@
     <string name="about_email_developer_title">Enviar e-mail ao desenvolvedor</string>
     <string name="about_feedback_body">Um problema é a melhor primeira escolha. Outra pessoa pode ter o mesmo problema. E-mail também é bom se o seu relatório for privado. Em ambos os casos, envie o texto de Diagnóstico acima com seu relatório. Ele diz qual é a versão e o dispositivo, e nunca contém o texto que você digitou.</string>
     <string name="about_feedback_title">Feedback</string>
-    <string name="about_follow_subtitle">Dicas, novos recursos e vídeos curtos</string>
-    <string name="about_follow_title">Seguir o HTG Keyboard</string>
     <string name="about_free_software_body">O teclado HTG é um software livre. Você pode usá-lo, alterá-lo e distribuí-lo para outras pessoas. Você deve manter o aviso de direitos autorais e o texto da licença com ele.</string>
     <string name="about_launcher_name_info">Isso altera apenas o nome abaixo do ícone, na sua gaveta de aplicativos e na tela inicial. Em todos os outros lugares, como nas configurações de aplicativos do Android, na lista de teclados e nas lojas de aplicativos, o aplicativo mantém seu nome completo. Se você abriu o aplicativo pelo ícone, esta tela abrirá novamente quando você alterar o nome. Seu iniciador pode levar alguns segundos para mostrar o novo nome. Se o ícone desaparecer da tela inicial, adicione-o novamente a partir da gaveta de aplicativos.</string>
     <string name="about_launcher_name_subtitle">Mostrar \"HTG\" sob o ícone do aplicativo, não \"HTG Keyboard\"</string>
@@ -170,7 +168,6 @@
     <string name="about_licences_intro_body">Esta tela lista os componentes dentro desta compilação e os dados que o aplicativo pode baixar. Pressione uma linha para ler o texto completo da licença. Uma linha sem texto de licença no aplicativo abre os termos do provedor.</string>
     <string name="about_licences_subtitle">As bibliotecas e os dados dentro desta versão</string>
     <string name="about_licences_title">Licenças de código aberto</string>
-    <string name="about_link_copied">Ligação copiada</string>
     <string name="about_new_settings_none">As configurações adicionadas por uma atualização aparecem aqui após a instalação</string>
     <plurals name="about_new_settings_subtitle">
         <item quantity="one">Conhecer a %d definição adicionada pela atualização mais recente</item>
@@ -264,7 +261,6 @@
     <string name="about_share_fdroid_link">Compartilhar o link do F-Droid</string>
     <string name="about_share_github_link">Compartilhar o link do GitHub</string>
     <string name="about_share_play_link">Compartilhar o link da Play Store</string>
-    <string name="about_social_cd">Teclado HTG no %1$s, %2$s</string>
     <string name="about_source_title">Código-fonte</string>
     <string name="about_storage_subtitle">Veja o que o aplicativo mantém no seu dispositivo e exclua-o</string>
     <string name="about_storage_title">Armazenamento</string>
@@ -10900,7 +10896,6 @@
     <string name="search_kw_about">versão, atualização, licença, código-fonte, política de privacidade, ajuda, suporte, relatório de erro, contato</string>
     <string name="search_kw_about_app_language">tradução da interface local traduzido ui de apresentação</string>
     <string name="search_kw_about_diagnostics">log logcat depurar solucionar problemas</string>
-    <string name="search_kw_about_follow">mídia social x twitter reddit instagram tiktok notícias</string>
     <string name="search_kw_about_launcher_name">renomear rótulo do iniciador na gaveta</string>
     <string name="search_kw_about_launcher_shown">ocultar ícone iniciador gaveta tela inicial</string>
     <string name="search_kw_about_licences">créditos atribuição terceiros</string>

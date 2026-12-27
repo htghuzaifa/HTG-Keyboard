@@ -23,7 +23,7 @@ import kotlinx.serialization.json.jsonObject
  */
 object WiktionaryRestClient : VocabAutofill.Source {
 
-    private const val USER_AGENT = "WMKeyboard vocabulary (+https://github.com/wasi-master/WMKeyboard)"
+    private const val USER_AGENT = "HTGKeyboard vocabulary (+https://github.com/htghuzaifa/HTG-Keyboard)"
     private const val MAX_SENSES_PER_POS = 3
     private val json = Json { ignoreUnknownKeys = true }
 

@@ -154,8 +154,6 @@
     <string name="about_email_developer_title">Napisz do programisty</string>
     <string name="about_feedback_body">Zgłoszenie problemu jest lepszym pierwszym wyborem. Inna osoba może mieć ten sam problem. E-mail jest również dobry, jeśli Twoje zgłoszenie jest prywatne. W obu przypadkach wyślij wraz ze zgłoszeniem tekst diagnostyczny powyżej. Zawiera on informacje o wersji kompilacji i urządzeniu, ale nigdy nie zawiera wpisanego przez Ciebie tekstu.</string>
     <string name="about_feedback_title">Opinie</string>
-    <string name="about_follow_subtitle">Wskazówki, nowe funkcje i krótkie filmy</string>
-    <string name="about_follow_title">Obserwuj klawiaturę HTG</string>
     <string name="about_free_software_body">Klawiatura HTG to wolne oprogramowanie. Możesz z niego korzystać, zmieniać je i udostępniać innym. Musisz zachować informację o prawach autorskich oraz tekst licencji.</string>
     <string name="about_launcher_name_info">To zmienia tylko nazwę pod ikoną, w szufladzie aplikacji i na ekranie głównym. Wszędzie indziej, np. w ustawieniach aplikacji Android, na liście klawiatur i w sklepach z aplikacjami, aplikacja zachowuje swoją pełną nazwę. Jeśli otworzyłeś aplikację z jej ikony, ten ekran otworzy się ponownie po zmianie nazwy. Twój launcher może potrzebować kilku sekund, aby wyświetlić nową nazwę. Jeśli ikona zniknie z ekranu głównego, dodaj ją ponownie z szuflady aplikacji.</string>
     <string name="about_launcher_name_subtitle">Pokaż „HTG” pod ikoną aplikacji, zamiast „HTG Keyboard”</string>
@@ -169,7 +167,6 @@
     <string name="about_licences_intro_body">Ten ekran zawiera listę komponentów w tej kompilacji oraz dane, które aplikacja może pobrać. Naciśnij wiersz, aby przeczytać pełny tekst licencji. Wiersz bez tekstu licencji w aplikacji otwiera warunki dostawcy.</string>
     <string name="about_licences_subtitle">Biblioteki i dane zawarte w tej kompilacji</string>
     <string name="about_licences_title">Licencje open-source</string>
-    <string name="about_link_copied">Link skopiowany</string>
     <string name="about_new_settings_none">Ustawienia dodane w aktualizacji pojawią się tutaj po jej zainstalowaniu</string>
     <plurals name="about_new_settings_subtitle">
         <item quantity="one">Przejrzyj %d ustawienie dodane w ostatniej aktualizacji</item>
@@ -263,7 +260,6 @@
     <string name="about_share_fdroid_link">Udostępnij link do F-Droid</string>
     <string name="about_share_github_link">Udostępnij link do GitHub</string>
     <string name="about_share_play_link">Udostępnij link do Sklepu Play</string>
-    <string name="about_social_cd">Klawiatura HTG na %1$s, %2$s</string>
     <string name="about_source_title">Kod źródłowy</string>
     <string name="about_storage_subtitle">Zobacz, co aplikacja przechowuje na Twoim urządzeniu i usuń to</string>
     <string name="about_storage_title">Pamięć</string>
@@ -10903,7 +10899,6 @@
     <string name="search_kw_about">wersja, aktualizacja, licencja, kod źródłowy, polityka prywatności, pomoc, wsparcie, zgłoszenie błędu, kontakt</string>
     <string name="search_kw_about_app_language">tłumaczenie interfejsu przetłumaczone ustawienia regionalne wyświetlanie ui</string>
     <string name="search_kw_about_diagnostics">log logcat debug rozwiązywanie problemów</string>
-    <string name="search_kw_about_follow">media społecznościowe x twitter reddit instagram tiktok wiadomości</string>
     <string name="search_kw_about_launcher_name">zmień nazwę etykiety programu uruchamiającego szufladę</string>
     <string name="search_kw_about_launcher_shown">ukryj ikonę program uruchamiający szuflada ekran główny</string>
     <string name="search_kw_about_licences">kredyty atrybucja strona trzecia</string>

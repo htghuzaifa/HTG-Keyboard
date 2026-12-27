@@ -154,8 +154,6 @@
     <string name="about_email_developer_title">Skicka e-post till utvecklaren</string>
     <string name="about_feedback_body">Ett ärende är det bättre förstahandsvalet. En annan person kan ha samma problem. E-post är också bra om din rapport är privat. I båda fallen, skicka med diagnostiktexten ovan med din rapport. Den anger vilken version och vilken enhet detta är, och den innehåller aldrig texten du skrev.</string>
     <string name="about_feedback_title">Feedback</string>
-    <string name="about_follow_subtitle">Tips, nya funktioner och korta videor</string>
-    <string name="about_follow_title">Följ HTG Keyboard</string>
     <string name="about_free_software_body">HTG Keyboard är fri programvara. Du kan använda den, ändra den och ge den till andra. Du måste behålla upphovsrättsmeddelandet och licenstexten med den.</string>
     <string name="about_launcher_name_info">Detta ändrar endast namnet under ikonen, i din applåda och på din hemskärm. Överallt annars, som i Androids appinställningar, tangentbordslistan och appbutikerna, behåller appen sitt fullständiga namn. Om du öppnade appen från dess ikon öppnas den här skärmen igen när du ändrar namnet. Det kan ta några sekunder för din startskärm att visa det nya namnet. Om ikonen försvinner från din hemskärm, lägg till den igen från applådan.</string>
     <string name="about_launcher_name_subtitle">Visa \"HTG\" under appikonen, inte \"HTG Keyboard\"</string>
@@ -169,7 +167,6 @@
     <string name="about_licences_intro_body">Den här skärmen listar komponenterna i den här versionen och den data appen kan ladda ner. Tryck på en rad för att läsa dess fullständiga licenstext. En rad utan licenstext i appen öppnar leverantörens villkor.</string>
     <string name="about_licences_subtitle">Biblioteken och datan i denna version</string>
     <string name="about_licences_title">Licenser för öppen källkod</string>
-    <string name="about_link_copied">Länk kopierad</string>
     <string name="about_new_settings_none">Inställningar som en uppdatering lägger till visas här efter installationen</string>
     <plurals name="about_new_settings_subtitle">
         <item quantity="one">Gå igenom den %d inställning som den senaste uppdateringen lade till</item>
@@ -263,7 +260,6 @@
     <string name="about_share_fdroid_link">Dela F-Droid-länken</string>
     <string name="about_share_github_link">Dela GitHub-länken</string>
     <string name="about_share_play_link">Dela Play Butik-länken</string>
-    <string name="about_social_cd">HTG Keyboard på %1$s, %2$s</string>
     <string name="about_source_title">Källkod</string>
     <string name="about_storage_subtitle">Se vad appen sparar på din enhet och radera det</string>
     <string name="about_storage_title">Lagring</string>
@@ -10889,7 +10885,6 @@
     <string name="search_kw_about">version, uppdatering, licens, källkod, integritetspolicy, hjälp, support, felrapport, kontakt</string>
     <string name="search_kw_about_app_language">gränssnitt översättning översatt lokalt gränssnitt ui</string>
     <string name="search_kw_about_diagnostics">logg logcat felsökning diagnostik</string>
-    <string name="search_kw_about_follow">sociala medier x twitter reddit instagram tiktok nyheter</string>
     <string name="search_kw_about_launcher_name">startprogram etikett byt namn låda</string>
     <string name="search_kw_about_launcher_shown">dölj ikon startprogram låda hemskärm</string>
     <string name="search_kw_about_licences">krediter tillskrivning tredje part</string>

@@ -155,8 +155,6 @@
     <string name="about_email_developer_title">مراسلة المطور عبر البريد الإلكتروني</string>
     <string name="about_feedback_body">الإبلاغ عن مشكلة هو الخيار الأول الأفضل. قد يواجه شخص آخر نفس المشكلة. البريد الإلكتروني جيد أيضاً إذا كان تقريرك خاصاً. في كلتا الحالتين، أرسل نص التشخيص أعلاه مع تقريرك. إنه يوضح الإصدار والجهاز المستخدم، ولا يحتوي أبداً على النص الذي كتبته.</string>
     <string name="about_feedback_title">التعليقات</string>
-    <string name="about_follow_subtitle">نصائح وميزات جديدة ومقاطع فيديو قصيرة</string>
-    <string name="about_follow_title">تابع لوحة مفاتيح HTG</string>
     <string name="about_free_software_body">HTG Keyboard هو برنامج حر. يمكنك استخدامه وتغييره وإعطاؤه لأشخاص آخرين. يجب عليك الاحتفاظ بإشعار حقوق الطبع والنشر ونص الترخيص معه.</string>
     <string name="about_launcher_name_info">يؤدي هذا إلى تغيير الاسم الموجود أسفل الأيقونة فقط، في درج التطبيقات وعلى شاشتك الرئيسية. في أي مكان آخر، مثل إعدادات تطبيقات Android وقائمة لوحة المفاتيح ومتاجر التطبيقات، يحتفظ التطبيق باسمه الكامل. إذا قمت بفتح التطبيق من أيقونته، فستفتح هذه الشاشة مرة أخرى عند تغيير الاسم. قد يستغرق المشغل بضع ثوانٍ لإظهار الاسم الجديد. إذا اختفت الأيقونة من شاشتك الرئيسية، فأضفها مرة أخرى من درج التطبيقات.</string>
     <string name="about_launcher_name_subtitle">إظهار \"HTG\" تحت أيقونة التطبيق، وليس \"HTG Keyboard\"</string>
@@ -170,7 +168,6 @@
     <string name="about_licences_intro_body">تعرض هذه الشاشة المكونات الموجودة داخل هذا الإصدار والبيانات التي يمكن للتطبيق تنزيلها. اضغط على صف لقراءة نص الترخيص الكامل الخاص به. الصف الذي لا يحتوي على نص ترخيص في التطبيق يفتح شروط المزود.</string>
     <string name="about_licences_subtitle">المكتبات والبيانات الموجودة داخل هذا الإصدار</string>
     <string name="about_licences_title">تراخيص المصادر المفتوحة</string>
-    <string name="about_link_copied">تم نسخ الرابط</string>
     <string name="about_new_settings_none">الإعدادات التي يضيفها التحديث تظهر هنا بعد تثبيته</string>
     <plurals name="about_new_settings_subtitle">
         <item quantity="one">تصفح الإعداد %d الذي أضافه التحديث الأخير</item>
@@ -264,7 +261,6 @@
     <string name="about_share_fdroid_link">مشاركة رابط F-Droid</string>
     <string name="about_share_github_link">مشاركة رابط GitHub</string>
     <string name="about_share_play_link">مشاركة رابط متجر Play</string>
-    <string name="about_social_cd">لوحة مفاتيح HTG على %1$s، %2$s</string>
     <string name="about_source_title">الكود المصدري</string>
     <string name="about_storage_subtitle">اطلع على ما يحتفظ به التطبيق على جهازك، وقم بحذفه</string>
     <string name="about_storage_title">التخزين</string>
@@ -10902,7 +10898,6 @@
     <string name="search_kw_about">الإصدار، التحديث، الترخيص، الكود المصدري، سياسة الخصوصية، المساعدة، الدعم، الإبلاغ عن خطأ، الاتصال</string>
     <string name="search_kw_about_app_language">ترجمة الواجهة مترجم لغة عرض واجهة المستخدم</string>
     <string name="search_kw_about_diagnostics">سجل logcat تصحيح أخطاء استكشاف الأخطاء وإصلاحها</string>
-    <string name="search_kw_about_follow">وسائل التواصل الاجتماعي x تويتر ريديت إنستغرام تيك توك أخبار</string>
     <string name="search_kw_about_launcher_name">تسمية المشغل إعادة تسمية الدرج</string>
     <string name="search_kw_about_launcher_shown">إخفاء أيقونة درج المشغل الشاشة الرئيسية</string>
     <string name="search_kw_about_licences">نسبة الائتمان طرف ثالث</string>

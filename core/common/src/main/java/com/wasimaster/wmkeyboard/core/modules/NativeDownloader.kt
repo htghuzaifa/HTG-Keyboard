@@ -26,22 +26,22 @@ import kotlin.coroutines.coroutineContext
  */
 object NativeDownloader {
 
-    /** The data repository's release that holds the project's own libraries. */
+    /** The model repository's release that holds the project's own libraries. */
     const val RELEASE_TAG = "natives"
 
     private const val TIMEOUT_MS = 30_000
     private const val USER_AGENT = "WMKeyboard native delivery"
 
-    /** The release asset for a [NativeSource.Data] pin, or null when the data repository is not on GitHub. */
+    /** The release asset for a [NativeSource.Data] pin, or null when the model repository is not on GitHub. */
     fun dataUrl(pin: NativePin): String? {
-        val repo = ServiceEndpoints.repo(ServiceRepo.DATA)
+        val repo = ServiceEndpoints.repo(ServiceRepo.MODELS)
         if (repo.forge != GitForge.GITHUB) return null
         return "https://${repo.host}/${repo.owner}/${repo.repo}/releases/download/$RELEASE_TAG/${pin.sha256}-${pin.name}"
     }
 
-    /** The page listing every published library, or null when the data repository is not on GitHub. */
+    /** The page listing every published library, or null when the model repository is not on GitHub. */
     fun releasePage(): String? {
-        val repo = ServiceEndpoints.repo(ServiceRepo.DATA)
+        val repo = ServiceEndpoints.repo(ServiceRepo.MODELS)
         if (repo.forge != GitForge.GITHUB) return null
         return "https://${repo.host}/${repo.owner}/${repo.repo}/releases/tag/$RELEASE_TAG"
     }

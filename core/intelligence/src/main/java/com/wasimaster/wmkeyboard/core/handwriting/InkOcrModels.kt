@@ -36,7 +36,7 @@ import kotlinx.coroutines.withContext
  * A model is ready when two things are on the device: MNN, which runs it
  * (libwmimagegen, gate [FeatureModules.imagegen], shared with the sticker
  * generator and the F-Droid scanner), and the [Pack]'s two files, the graph
- * and its character list, from the data repository's [RELEASE_TAG] release,
+ * and its character list, from the model repository's [RELEASE_TAG] release,
  * pinned by size and SHA-256. One download fetches all of it, library first.
  * Every language of a script shares its pack: the list in the settings shows
  * one row per script, for the scripts of the languages the user types in.
@@ -201,12 +201,12 @@ object InkOcrModels {
     fun file(filesDir: File, part: Part): File = File(dir(filesDir), part.fileName)
 
     /**
-     * Where [part] downloads from: the data repository's [RELEASE_TAG]
+     * Where [part] downloads from: the model repository's [RELEASE_TAG]
      * release, as `<sha256>-<name>`. Null when the data repository is not
      * on GitHub.
      */
     fun url(part: Part): String? {
-        val repo = ServiceEndpoints.repo(ServiceRepo.DATA)
+        val repo = ServiceEndpoints.repo(ServiceRepo.MODELS)
         if (repo.forge != GitForge.GITHUB) return null
         return "https://${repo.host}/${repo.owner}/${repo.repo}/releases/download/$RELEASE_TAG/${part.sha256}-${part.fileName}"
     }

@@ -153,8 +153,6 @@
     <string name="about_email_developer_title">ಡೆವಲಪರ್‌ಗೆ ಇಮೇಲ್ ಮಾಡಿ</string>
     <string name="about_feedback_body">ಸಮಸ್ಯೆಯನ್ನು ವರದಿ ಮಾಡುವುದು ಉತ್ತಮ ಮೊದಲ ಆಯ್ಕೆಯಾಗಿದೆ. ಇನ್ನೊಬ್ಬ ವ್ಯಕ್ತಿಗೂ ಅದೇ ಸಮಸ್ಯೆ ಇರಬಹುದು. ನಿಮ್ಮ ವರದಿಯು ಖಾಸಗಿಯಾಗಿದ್ದರೆ ಇಮೇಲ್ ಕೂಡ ಒಳ್ಳೆಯದು. ಎರಡೂ ಸಂದರ್ಭಗಳಲ್ಲಿ, ನಿಮ್ಮ ವರದಿಯೊಂದಿಗೆ ಮೇಲಿನ ಡಯಾಗ್ನೋಸ್ಟಿಕ್ಸ್ ಪಠ್ಯವನ್ನು ಕಳುಹಿಸಿ. ಇದು ಯಾವ ಬಿಲ್ಡ್ ಮತ್ತು ಯಾವ ಸಾಧನ ಎಂದು ಹೇಳುತ್ತದೆ, ಮತ್ತು ನೀವು ಟೈಪ್ ಮಾಡಿದ ಪಠ್ಯವನ್ನು ಇದು ಎಂದಿಗೂ ಹೊಂದಿರುವುದಿಲ್ಲ.</string>
     <string name="about_feedback_title">ಪ್ರತಿಕ್ರಿಯೆ</string>
-    <string name="about_follow_subtitle">ಟಿಪ್ಸ್, ಹೊಸ ವೈಶಿಷ್ಟ್ಯಗಳು ಮತ್ತು ಕಿರು ವೀಡಿಯೊಗಳು</string>
-    <string name="about_follow_title">HTG ಕೀಬೋರ್ಡ್ ಅನ್ನು ಅನುಸರಿಸಿ</string>
     <string name="about_free_software_body">HTG ಕೀಬೋರ್ಡ್ ಉಚಿತ ಸಾಫ್ಟ್‌ವೇರ್ ಆಗಿದೆ. ನೀವು ಇದನ್ನು ಬಳಸಬಹುದು, ಬದಲಾಯಿಸಬಹುದು ಮತ್ತು ಇತರರಿಗೆ ನೀಡಬಹುದು. ನೀವು ಹಕ್ಕುಸ್ವಾಮ್ಯ ಸೂಚನೆ ಮತ್ತು ಪರವಾನಗಿ ಪಠ್ಯವನ್ನು ಅದರೊಂದಿಗೆ ಇಟ್ಟುಕೊಳ್ಳಬೇಕು.</string>
     <string name="about_launcher_name_info">ಇದು ನಿಮ್ಮ ಆ್ಯಪ್ ಡ್ರಾಯರ್ ಮತ್ತು ಹೋಮ್ ಸ್ಕ್ರೀನ್‌ನಲ್ಲಿರುವ ಐಕಾನ್‌ನ ಕೆಳಗಿನ ಹೆಸರನ್ನು ಮಾತ್ರ ಬದಲಾಯಿಸುತ್ತದೆ. ಆಂಡ್ರಾಯ್ಡ್ ಆ್ಯಪ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳು, ಕೀಬೋರ್ಡ್ ಪಟ್ಟಿ ಮತ್ತು ಆ್ಯಪ್ ಸ್ಟೋರ್‌ಗಳಂತಹ ಬೇರೆಲ್ಲಾ ಕಡೆಗಳಲ್ಲಿ, ಆ್ಯಪ್ ತನ್ನ ಪೂರ್ಣ ಹೆಸರನ್ನು ಉಳಿಸಿಕೊಳ್ಳುತ್ತದೆ. ನೀವು ಐಕಾನ್‌ನಿಂದ ಆ್ಯಪ್ ತೆರೆದಿದ್ದರೆ, ನೀವು ಹೆಸರನ್ನು ಬದಲಾಯಿಸಿದಾಗ ಈ ಪರದೆಯು ಮತ್ತೆ ತೆರೆಯುತ್ತದೆ. ಹೊಸ ಹೆಸರನ್ನು ತೋರಿಸಲು ನಿಮ್ಮ ಲಾಂಚರ್ ಕೆಲವು ಸೆಕೆಂಡುಗಳನ್ನು ತೆಗೆದುಕೊಳ್ಳಬಹುದು. ಐಕಾನ್ ನಿಮ್ಮ ಹೋಮ್ ಸ್ಕ್ರೀನ್‌ನಿಂದ ಹೋದರೆ, ಆ್ಯಪ್ ಡ್ರಾಯರ್‌ನಿಂದ ಅದನ್ನು ಮತ್ತೆ ಸೇರಿಸಿ.</string>
     <string name="about_launcher_name_subtitle">\"HTG Keyboard\" ಬದಲಿಗೆ ಆ್ಯಪ್ ಐಕಾನ್ ಅಡಿಯಲ್ಲಿ \"HTG\" ಎಂದು ತೋರಿಸಿ</string>
@@ -168,7 +166,6 @@
     <string name="about_licences_intro_body">ಈ ಪರದೆಯು ಈ ಬಿಲ್ಡ್‌ನಲ್ಲಿರುವ ಘಟಕಗಳನ್ನು ಮತ್ತು ಅಪ್ಲಿಕೇಶನ್ ಡೌನ್‌ಲೋಡ್ ಮಾಡಬಹುದಾದ ಡೇಟಾವನ್ನು ಪಟ್ಟಿ ಮಾಡುತ್ತದೆ. ಅದರ ಸಂಪೂರ್ಣ ಪರವಾನಗಿ ಪಠ್ಯವನ್ನು ಓದಲು ಸಾಲನ್ನು ಒತ್ತಿರಿ. ಅಪ್ಲಿಕೇಶನ್‌ನಲ್ಲಿ ಪರವಾನಗಿ ಪಠ್ಯವಿಲ್ಲದ ಸಾಲು ಪೂರೈಕೆದಾರರ ನಿಯಮಗಳನ್ನು ತೆರೆಯುತ್ತದೆ.</string>
     <string name="about_licences_subtitle">ಈ ಬಿಲ್ಡ್‌ನಲ್ಲಿರುವ ಲೈಬ್ರರಿಗಳು ಮತ್ತು ಡೇಟಾ</string>
     <string name="about_licences_title">ಓಪನ್-ಸೋರ್ಸ್ ಪರವಾನಗಿಗಳು</string>
-    <string name="about_link_copied">ಲಿಂಕ್ ಅನ್ನು ನಕಲಿಸಲಾಗಿದೆ</string>
     <string name="about_new_settings_none">ಅಪ್ಡೇಟ್ ಅನ್ನು ಸ್ಥಾಪಿಸಿದ ನಂತರ ಸೆಟ್ಟಿಂಗ್ ಗಳು ಇಲ್ಲಿ ಕಾಣಿಸಿಕೊಳ್ಳುತ್ತವೆ</string>
     <plurals name="about_new_settings_subtitle">
         <item quantity="one">ಇತ್ತೀಚಿನ ನವೀಕರಣವು ಸೇರಿಸಿದ %d ಸೆಟ್ಟಿಂಗ್ ಮೂಲಕ ಹೋಗಿ</item>
@@ -262,7 +259,6 @@
     <string name="about_share_fdroid_link">F-Droid ಲಿಂಕ್ ಅನ್ನು ಹಂಚಿಕೊಳ್ಳಿ</string>
     <string name="about_share_github_link">GitHub ಲಿಂಕ್ ಅನ್ನು ಹಂಚಿಕೊಳ್ಳಿ</string>
     <string name="about_share_play_link">ಪ್ಲೇ ಸ್ಟೋರ್ ಲಿಂಕ್ ಅನ್ನು ಹಂಚಿಕೊಳ್ಳಿ</string>
-    <string name="about_social_cd">%1$s ನಲ್ಲಿ HTG ಕೀಬೋರ್ಡ್, %2$s</string>
     <string name="about_source_title">ಮೂಲ ಕೋಡ್</string>
     <string name="about_storage_subtitle">ಆ್ಯಪ್ ನಿಮ್ಮ ಸಾಧನದಲ್ಲಿ ಏನನ್ನು ಇರಿಸುತ್ತದೆ ಎಂಬುದನ್ನು ನೋಡಿ ಮತ್ತು ಅದನ್ನು ಅಳಿಸಿ</string>
     <string name="about_storage_title">ಸ್ಟೋರೇಜ್</string>
@@ -10826,7 +10822,6 @@
     <string name="search_kw_about">ಆವೃತ್ತಿ, ಅಪ್‌ಡೇಟ್, ಪರವಾನಗಿ, ಮೂಲ ಕೋಡ್, ಗೌಪ್ಯತಾ ನೀತಿ, ಸಹಾಯ, ಬೆಂಬಲ, ದೋಷ ವರದಿ, ಸಂಪರ್ಕ</string>
     <string name="search_kw_about_app_language">ಇಂಟರ್ಫೇಸ್ ಅನುವಾದ ಅನುವಾದಿತ ಸ್ಥಳೀಯ ಪ್ರದರ್ಶನ ui</string>
     <string name="search_kw_about_diagnostics">ಲಾಗ್ ಲಾಗ್‌ಕ್ಯಾಟ್ ಡೀಬಗ್ ಟ್ರಬಲ್‌ಶೂಟ್</string>
-    <string name="search_kw_about_follow">ಸೋಷಿಯಲ್ ಮೀಡಿಯಾ x ಟ್ವಿಟರ್ ರೆಡ್ಡಿಟ್ ಇನ್‌ಸ್ಟಾಗ್ರಾಮ್ ಟಿಕ್‌ಟಾಕ್ ಸುದ್ದಿ</string>
     <string name="search_kw_about_launcher_name">ಲಾಂಚರ್ ಲೇಬಲ್ ಮರುಹೆಸರು ಡ್ರಾಯರ್</string>
     <string name="search_kw_about_launcher_shown">ಐಕಾನ್ ಲಾಂಚರ್ ಡ್ರಾಯರ್ ಹೋಮ್ ಸ್ಕ್ರೀನ್ ಮರೆಮಾಡಿ</string>
     <string name="search_kw_about_licences">ಕ್ರೆಡಿಟ್‌ಗಳು ಗುಣಲಕ್ಷಣ ಮೂರನೇ ವ್ಯಕ್ತಿ</string>

@@ -155,8 +155,6 @@
     <string name="about_email_developer_title">Email pengembang</string>
     <string name="about_feedback_body">Masalah adalah pilihan pertama yang lebih baik. Orang lain mungkin memiliki masalah yang sama. Email juga bagus jika laporan Anda bersifat pribadi. Dalam kedua kasus tersebut, kirimkan teks Diagnostik di atas bersama laporan Anda. Teks tersebut berisi informasi build dan perangkat ini, dan tidak pernah berisi teks yang Anda ketik.</string>
     <string name="about_feedback_title">Masukan</string>
-    <string name="about_follow_subtitle">Tips, fitur baru, dan video pendek</string>
-    <string name="about_follow_title">Ikuti HTG Keyboard</string>
     <string name="about_free_software_body">HTG Keyboard adalah perangkat lunak bebas. Anda dapat menggunakannya, mengubahnya, dan memberikannya kepada orang lain. Anda harus menyertakan pemberitahuan hak cipta dan teks lisensi bersamanya.</string>
     <string name="about_launcher_name_info">Ini hanya mengubah nama di bawah ikon, di laci aplikasi, dan di layar utama Anda. Di tempat lain, seperti setelan aplikasi Android, daftar keyboard, dan toko aplikasi, aplikasi tetap menggunakan nama lengkapnya. Jika Anda membuka aplikasi dari ikonnya, layar ini akan terbuka kembali saat Anda mengubah nama. Peluncur Anda mungkin memerlukan beberapa detik untuk menampilkan nama baru. Jika ikon hilang dari layar utama, tambahkan kembali dari laci aplikasi.</string>
     <string name="about_launcher_name_subtitle">Tampilkan \"HTG\" di bawah ikon aplikasi, bukan \"HTG Keyboard\"</string>
@@ -170,7 +168,6 @@
     <string name="about_licences_intro_body">Layar ini mencantumkan komponen di dalam build ini dan data yang dapat diunduh oleh aplikasi. Tekan baris untuk membaca teks lisensi lengkapnya. Baris tanpa teks lisensi di dalam aplikasi akan membuka ketentuan penyedia.</string>
     <string name="about_licences_subtitle">Pustaka dan data di dalam build ini</string>
     <string name="about_licences_title">Lisensi sumber terbuka</string>
-    <string name="about_link_copied">Tautan disalin</string>
     <string name="about_new_settings_none">Pengaturan yang ditambahkan pembaruan akan muncul di sini setelah diinstal</string>
     <plurals name="about_new_settings_subtitle">
         <item quantity="one">Jelajahi %d pengaturan yang ditambahkan oleh pembaruan terbaru</item>
@@ -264,7 +261,6 @@
     <string name="about_share_fdroid_link">Bagikan tautan F-Droid</string>
     <string name="about_share_github_link">Bagikan tautan GitHub</string>
     <string name="about_share_play_link">Bagikan tautan Play Store</string>
-    <string name="about_social_cd">HTG Keyboard di %1$s, %2$s</string>
     <string name="about_source_title">Kode sumber</string>
     <string name="about_storage_subtitle">Lihat apa yang disimpan aplikasi di perangkat Anda, dan hapus</string>
     <string name="about_storage_title">Penyimpanan</string>
@@ -10901,7 +10897,6 @@
     <string name="search_kw_about">versi, pembaruan, lisensi, kode sumber, kebijakan privasi, bantuan, dukungan, laporan bug, kontak</string>
     <string name="search_kw_about_app_language">terjemahan antarmuka lokal yang diterjemahkan tampilan ui</string>
     <string name="search_kw_about_diagnostics">log logcat debug pemecahan masalah</string>
-    <string name="search_kw_about_follow">media sosial x twitter reddit instagram tiktok berita</string>
     <string name="search_kw_about_launcher_name">ganti nama label peluncur laci</string>
     <string name="search_kw_about_launcher_shown">sembunyikan ikon peluncur laci layar beranda</string>
     <string name="search_kw_about_licences">kredit atribusi pihak ketiga</string>

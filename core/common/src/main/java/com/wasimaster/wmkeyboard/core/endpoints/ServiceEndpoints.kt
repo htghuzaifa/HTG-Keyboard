@@ -153,21 +153,40 @@ enum class ServiceRepo(
     val id: String,
     val default: RepoLocation,
 ) {
-    /** Word lists, n-gram packs, emoji and CJK dictionaries, vocabulary packs. */
-    DATA("data", RepoLocation(GitForge.GITHUB, "github.com", "wasi-master", "wmkeyboard-data")),
+    /**
+     * Word lists, n-gram packs, emoji and CJK dictionaries, vocabulary packs.
+     * A fork of the upstream data repository; the plain files the app reads
+     * over `raw` come from here, and the upstream repo is the source of the
+     * data itself.
+     */
+    DATA("data", RepoLocation(GitForge.GITHUB, "github.com", "htghuzaifa", "wmkeyboard-data")),
 
-    /** The add-on repository offered on a fresh install, and the Noto emoji font. */
-    ADDONS("addons", RepoLocation(GitForge.GITHUB, "github.com", "wasi-master", "wmkeyboard-addon-repository")),
+    /**
+     * The multi-gigabyte model releases (speech, OCR, translation, image
+     * generation), which a fork cannot carry: GitHub does not copy releases,
+     * and the app would rather stay a normal-sized download than mirror them.
+     * These stay on the upstream repository, where they are published; every
+     * one of them is optional and can also be fetched from elsewhere, since
+     * the catalogs pin each file by its SHA-256 wherever it comes from.
+     */
+    MODELS("models", RepoLocation(GitForge.GITHUB, "github.com", "wasi-master", "wmkeyboard-data")),
 
-    /** The key-sound repository offered on a fresh install. */
-    SOUNDS("sounds", RepoLocation(GitForge.GITHUB, "github.com", "wasi-master", "wmkeyboard-monkeytype-sounds")),
+    /**
+     * The add-on repository offered on a fresh install, and the Noto emoji
+     * font. A fork of the upstream add-on repository, carrying its releases
+     * forward.
+     */
+    ADDONS("addons", RepoLocation(GitForge.GITHUB, "github.com", "htghuzaifa", "wmkeyboard-addon-repository")),
+
+    /** The key-sound repository offered on a fresh install; a fork of the upstream one. */
+    SOUNDS("sounds", RepoLocation(GitForge.GITHUB, "github.com", "htghuzaifa", "wmkeyboard-monkeytype-sounds")),
 
     /**
      * Themes and layouts people made and submitted, offered on a fresh install.
-     * Submissions go to this repository's GitHub issues whatever the mirror
-     * says, since that is where its bot runs.
+     * A fork of the upstream community repository, carrying its releases
+     * forward; submissions still reach it through its GitHub issues.
      */
-    COMMUNITY("community", RepoLocation(GitForge.GITHUB, "github.com", "wasi-master", "wmkeyboard-community-addons")),
+    COMMUNITY("community", RepoLocation(GitForge.GITHUB, "github.com", "htghuzaifa", "wmkeyboard-community-addons")),
 
     /** The Espanso Hub's package repository, for `hub.espanso.org/<package>` links. */
     ESPANSO_HUB("espanso_hub", RepoLocation(GitForge.GITHUB, "github.com", "espanso", "hub", "main")),

@@ -155,8 +155,6 @@
     <string name="about_email_developer_title">Send e-post til utvikleren</string>
     <string name="about_feedback_body">Et problem er det beste førstevalget. En annen person kan ha det samme problemet. E-post er også bra hvis rapporten din er privat. I begge tilfeller, send diagnostikkteksten ovenfor med rapporten din. Den sier hvilken versjon og hvilken enhet dette er, og den inneholder aldri teksten du skrev.</string>
     <string name="about_feedback_title">Tilbakemelding</string>
-    <string name="about_follow_subtitle">Tips, nye funksjoner og korte videoer</string>
-    <string name="about_follow_title">Følg HTG Keyboard</string>
     <string name="about_free_software_body">HTG Keyboard er fri programvare. Du kan bruke den, endre den og gi den til andre. Du må beholde opphavsrettsmerknaden og lisensteksten sammen med den.</string>
     <string name="about_launcher_name_info">Dette endrer bare navnet under ikonet, i appskuffen og på startskjermen. Overalt ellers, som i Android-appinnstillinger, tastaturlisten og appbutikker, beholder appen sitt fulle navn. Hvis du åpnet appen fra ikonet, åpnes denne skjermen igjen når du endrer navnet. Det kan ta noen sekunder før startprogrammet viser det nye navnet. Hvis ikonet forsvinner fra startskjermen, legg det til igjen fra appskuffen.</string>
     <string name="about_launcher_name_subtitle">Vis \"HTG\" under appikonet, ikke \"HTG Keyboard\"</string>
@@ -170,7 +168,6 @@
     <string name="about_licences_intro_body">Denne skjermen viser komponentene i denne versjonen og dataene appen kan laste ned. Trykk på en rad for å lese hele lisensavtalen. En rad uten lisensavtale i appen åpner leverandørens vilkår.</string>
     <string name="about_licences_subtitle">Bibliotekene og dataene i denne versjonen</string>
     <string name="about_licences_title">Lisenser for åpen kildekode</string>
-    <string name="about_link_copied">Lenke kopiert</string>
     <string name="about_new_settings_none">Innstillinger en oppdatering legger til, vises her etter at den er installert</string>
     <plurals name="about_new_settings_subtitle">
         <item quantity="one">Gå gjennom den %d innstillingen som den siste oppdateringen la til</item>
@@ -264,7 +261,6 @@
     <string name="about_share_fdroid_link">Del F-Droid-lenken</string>
     <string name="about_share_github_link">Del GitHub-lenken</string>
     <string name="about_share_play_link">Del Play Store-lenken</string>
-    <string name="about_social_cd">HTG-tastatur på %1$s, %2$s</string>
     <string name="about_source_title">Kildekode</string>
     <string name="about_storage_subtitle">Se hva appen lagrer på enheten din, og slett det</string>
     <string name="about_storage_title">Lagring</string>
@@ -10895,7 +10891,6 @@
     <string name="search_kw_about">versjon, oppdatering, lisens, kildekode, personvernregler, hjelp, støtte, feilrapport, kontakt</string>
     <string name="search_kw_about_app_language">grensesnitt oversettelse oversatt lokalitet visning ui</string>
     <string name="search_kw_about_diagnostics">logg logcat feilsøking</string>
-    <string name="search_kw_about_follow">sosiale medier x twitter reddit instagram tiktok nyheter</string>
     <string name="search_kw_about_launcher_name">startskjerm-etikett gi nytt navn til skuff</string>
     <string name="search_kw_about_launcher_shown">skjul ikon på app-skuffen på startskjermen</string>
     <string name="search_kw_about_licences">kreditter attribusjon tredjepart</string>

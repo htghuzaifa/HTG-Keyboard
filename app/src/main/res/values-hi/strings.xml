@@ -155,8 +155,6 @@
     <string name="about_email_developer_title">डेवलपर को ईमेल करें</string>
     <string name="about_feedback_body">कोई समस्या रिपोर्ट करना बेहतर पहला विकल्प है। किसी अन्य व्यक्ति को भी वही समस्या हो सकती है। यदि आपकी रिपोर्ट निजी है तो ईमेल भी अच्छा है। दोनों ही मामलों में, अपनी रिपोर्ट के साथ ऊपर दिया गया डायग्नोस्टिक्स टेक्स्ट भेजें। यह बताता है कि यह कौन सा बिल्ड और कौन सा डिवाइस है, और इसमें आपके द्वारा टाइप किया गया टेक्स्ट कभी नहीं होता है।</string>
     <string name="about_feedback_title">प्रतिक्रिया</string>
-    <string name="about_follow_subtitle">टिप्स, नई सुविधाएँ और छोटे वीडियो</string>
-    <string name="about_follow_title">HTG कीबोर्ड को फॉलो करें</string>
     <string name="about_free_software_body">HTG कीबोर्ड एक मुफ्त सॉफ्टवेयर है। आप इसका उपयोग कर सकते हैं, इसे बदल सकते हैं और इसे अन्य लोगों को दे सकते हैं। आपको इसके साथ कॉपीराइट नोटिस और लाइसेंस टेक्स्ट रखना होगा।</string>
     <string name="about_launcher_name_info">यह केवल आपके ऐप ड्रावर और आपकी होम स्क्रीन पर आइकन के नीचे का नाम बदलता है। हर जगह, जैसे कि एंड्रॉइड ऐप सेटिंग्स, कीबोर्ड सूची और ऐप स्टोर में, ऐप अपना पूरा नाम रखता है। यदि आपने ऐप को उसके आइकन से खोला है, तो नाम बदलने पर यह स्क्रीन फिर से खुल जाती है। आपके लॉन्चर को नया नाम दिखाने में कुछ सेकंड लग सकते हैं। यदि आइकन आपकी होम स्क्रीन से हट जाता है, तो इसे ऐप ड्रावर से फिर से जोड़ें।</string>
     <string name="about_launcher_name_subtitle">ऐप आइकन के नीचे \"HTG\" दिखाएं, न कि \"HTG Keyboard\"</string>
@@ -170,7 +168,6 @@
     <string name="about_licences_intro_body">यह स्क्रीन इस बिल्ड के भीतर के घटकों और ऐप द्वारा डाउनलोड किए जा सकने वाले डेटा को सूचीबद्ध करती है। इसका पूरा लाइसेंस टेक्स्ट पढ़ने के लिए एक पंक्ति दबाएं। ऐप में बिना लाइसेंस टेक्स्ट वाली पंक्ति प्रदाता की शर्तें खोलती है।</string>
     <string name="about_licences_subtitle">इस बिल्ड के भीतर की लाइब्रेरी और डेटा</string>
     <string name="about_licences_title">ओपन-सोर्स लाइसेंस</string>
-    <string name="about_link_copied">लिंक कॉपी किया गया</string>
     <string name="about_new_settings_none">एक अपडेट इंस्टॉल होने के बाद इसके द्वारा जोड़ी जाने वाली सेटिंग यहाँ दिखाई देती हैं</string>
     <plurals name="about_new_settings_subtitle">
         <item quantity="one">नवीनतम अपडेट द्वारा जोड़ी गई %d सेटिंग देखें</item>
@@ -264,7 +261,6 @@
     <string name="about_share_fdroid_link">F-Droid लिंक साझा करें</string>
     <string name="about_share_github_link">GitHub लिंक साझा करें</string>
     <string name="about_share_play_link">Play Store लिंक साझा करें</string>
-    <string name="about_social_cd">%1$s पर HTG कीबोर्ड, %2$s</string>
     <string name="about_source_title">सोर्स कोड</string>
     <string name="about_storage_subtitle">देखें कि ऐप आपके डिवाइस पर क्या रखता है, और उसे हटाएं</string>
     <string name="about_storage_title">स्टोरेज</string>
@@ -10898,7 +10894,6 @@
     <string name="search_kw_about">संस्करण, अपडेट, लाइसेंस, स्रोत कोड, गोपनीयता नीति, सहायता, समर्थन, बग रिपोर्ट, संपर्क</string>
     <string name="search_kw_about_app_language">इंटरफ़ेस अनुवाद अनुवादित लोकेल डिस्प्ले यूआई</string>
     <string name="search_kw_about_diagnostics">log logcat debug troubleshoot</string>
-    <string name="search_kw_about_follow">सोशल मीडिया x ट्विटर रेडिट इंस्टाग्राम टिकटॉक समाचार</string>
     <string name="search_kw_about_launcher_name">लॉन्चर लेबल रीनेम ड्रॉअर</string>
     <string name="search_kw_about_launcher_shown">आइकन लॉन्चर ड्रॉअर होम स्क्रीन छिपाएं</string>
     <string name="search_kw_about_licences">क्रेडिट एट्रिब्यूशन थर्ड पार्टी</string>

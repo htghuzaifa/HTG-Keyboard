@@ -155,8 +155,6 @@
     <string name="about_email_developer_title">Envieu un correu electrònic al desenvolupador</string>
     <string name="about_feedback_body">Un problema és la millor primera opció. Una altra persona pot tenir el mateix problema. El correu electrònic també és bo si el vostre informe és privat. En ambdós casos, envieu el text de diagnòstic de dalt amb el vostre informe. Indica quina versió i quin dispositiu és, i mai conté el text que heu escrit.</string>
     <string name="about_feedback_title">Comentaris</string>
-    <string name="about_follow_subtitle">Consells, noves funcions i vídeos curts</string>
-    <string name="about_follow_title">Segueix HTG Keyboard</string>
     <string name="about_free_software_body">HTG Keyboard és programari lliure. Pots utilitzar-lo, modificar-lo i distribuir-lo a altres persones. Has de mantenir l\'avís de drets d\'autor i el text de la llicència amb ell.</string>
     <string name="about_launcher_name_info">Això només canvia el nom sota la icona, al calaix d\'aplicacions i a la pantalla d\'inici. A tot arreu, com ara a la configuració d\'aplicacions d\'Android, la llista de teclats i les botigues d\'aplicacions, l\'aplicació manté el seu nom complet. Si heu obert l\'aplicació des de la seva icona, aquesta pantalla es torna a obrir quan canvieu el nom. El vostre llançador pot trigar uns segons a mostrar el nom nou. Si la icona desapareix de la pantalla d\'inici, torneu-la a afegir des del calaix d\'aplicacions.</string>
     <string name="about_launcher_name_subtitle">Mostra \"HTG\" sota la icona de l\'aplicació, no \"HTG Keyboard\"</string>
@@ -170,7 +168,6 @@
     <string name="about_licences_intro_body">Aquesta pantalla enumera els components dins d\'aquesta compilació i les dades que l\'aplicació pot descarregar. Prem una fila per llegir el text complet de la seva llicència. Una fila sense text de llicència a l\'aplicació obre els termes del proveïdor.</string>
     <string name="about_licences_subtitle">Les biblioteques i les dades dins d\'aquesta compilació</string>
     <string name="about_licences_title">Llicències de codi obert</string>
-    <string name="about_link_copied">Enllaç copiat</string>
     <string name="about_new_settings_none">La configuració que afegeix una actualització apareixerà aquí un coup instal·lada</string>
     <plurals name="about_new_settings_subtitle">
         <item quantity="one">Repasseu el %d paràmetre que ha afegit l\'última actualització</item>
@@ -264,7 +261,6 @@
     <string name="about_share_fdroid_link">Comparteix l\'enllaç de F-Droid</string>
     <string name="about_share_github_link">Comparteix l\'enllaç de GitHub</string>
     <string name="about_share_play_link">Comparteix l\'enllaç de Play Store</string>
-    <string name="about_social_cd">Teclat HTG a %1$s, %2$s</string>
     <string name="about_source_title">Codi font</string>
     <string name="about_storage_subtitle">Mira què guarda l\'aplicació al teu dispositiu i esborra-ho</string>
     <string name="about_storage_title">Emmagatzematge</string>
@@ -10901,7 +10897,6 @@
     <string name="search_kw_about">versió, actualització, llicència, codi font, política de privadesa, ajuda, suport, informe d\'error, contacte</string>
     <string name="search_kw_about_app_language">traducció de la interfície local traduïda visualització de la interfície d\'usuari</string>
     <string name="search_kw_about_diagnostics">registre logcat depuració resolució de problemes</string>
-    <string name="search_kw_about_follow">xarxes socials x twitter reddit instagram tiktok notícies</string>
     <string name="search_kw_about_launcher_name">etiqueta del llançador reanomena el calaix</string>
     <string name="search_kw_about_launcher_shown">amaga la icona del llançador a la pantalla d\'inici</string>
     <string name="search_kw_about_licences">crèdits atribució tercers</string>

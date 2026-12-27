@@ -100,9 +100,11 @@ internal enum class FeedbackKind(
     val topicId: Int,
     val hashtag: String,
 ) {
-    BUG(R.string.feedback_kind_bug, topicId = 12, hashtag = "#bug"),
-    IDEA(R.string.feedback_kind_idea, topicId = 11, hashtag = "#idea"),
-    QUESTION(R.string.feedback_kind_question, topicId = 8, hashtag = "#question"),
+    // The topicId is the discussion thread the feedback screen opens on this
+    // repository's Discussions board (About -> Community leads there too).
+    BUG(R.string.feedback_kind_bug, topicId = 1, hashtag = "#bug"),
+    IDEA(R.string.feedback_kind_idea, topicId = 2, hashtag = "#idea"),
+    QUESTION(R.string.feedback_kind_question, topicId = 3, hashtag = "#question"),
 }
 
 /** Above this many g, a jolt counts towards a shake. */

@@ -155,8 +155,6 @@
     <string name="about_email_developer_title">డెవలపర్‌కు ఇమెయిల్ చేయండి</string>
     <string name="about_feedback_body">సమస్యను తెలియజేయడం మంచి మొదటి ఎంపిక. మరొక వ్యక్తికి కూడా అదే సమస్య ఉండవచ్చు. మీ రిపోర్ట్ ప్రైవేట్‌గా ఉండాలంటే ఇమెయిల్ కూడా మంచిది. రెండింటిలోనూ, మీ రిపోర్ట్‌తో పాటు పైన ఉన్న డయాగ్నోస్టిక్స్ టెక్స్ట్‌ను పంపండి. ఇది ఏ బిల్డ్ మరియు ఏ పరికరం అని చెబుతుంది, మరియు మీరు టైప్ చేసిన టెక్స్ట్ ఇందులో ఎప్పటికీ ఉండదు.</string>
     <string name="about_feedback_title">అభిప్రాయం</string>
-    <string name="about_follow_subtitle">చిట్కాలు, కొత్త ఫీచర్లు మరియు చిన్న వీడియోలు</string>
-    <string name="about_follow_title">HTG కీబోర్డ్‌ను అనుసరించండి</string>
     <string name="about_free_software_body">HTG కీబోర్డ్ ఉచిత సాఫ్ట్‌వేర్. మీరు దీన్ని ఉపయోగించవచ్చు, మార్చవచ్చు మరియు ఇతర వ్యక్తులకు ఇవ్వవచ్చు. మీరు కాపీరైట్ నోటీసును మరియు లైసెన్స్ వచనాన్ని దానితో పాటు ఉంచాలి.</string>
     <string name="about_launcher_name_info">ఇది మీ యాప్ డ్రాయర్ మరియు హోమ్ స్క్రీన్‌లోని ఐకాన్ కింద ఉన్న పేరును మాత్రమే మారుస్తుంది. ఆండ్రాయిడ్ యాప్ సెట్టింగ్‌లు, కీబోర్డ్ జాబితా మరియు యాప్ స్టోర్‌ల వంటి ఇతర చోట్ల, యాప్ దాని పూర్తి పేరునే కలిగి ఉంటుంది. మీరు యాప్‌ను దాని ఐకాన్ నుండి తెరిచినట్లయితే, మీరు పేరు మార్చినప్పుడు ఈ స్క్రీన్ మళ్ళీ తెరుచుకుంటుంది. మీ లాంచర్ కొత్త పేరును చూపించడానికి కొన్ని సెకన్లు పట్టవచ్చు. ఒకవేళ ఐకాన్ మీ హోమ్ స్క్రీన్ నుండి తొలగిపోతే, యాప్ డ్రాయర్ నుండి దాన్ని మళ్ళీ జోడించండి.</string>
     <string name="about_launcher_name_subtitle">యాప్ ఐకాన్ కింద \"HTG Keyboard\" అని కాకుండా \"HTG\" అని చూపించు</string>
@@ -170,7 +168,6 @@
     <string name="about_licences_intro_body">ఈ స్క్రీన్ ఈ బిల్డ్‌లోని కాంపోనెంట్‌లను మరియు యాప్ డౌన్‌లోడ్ చేసుకోగల డేటాను జాబితా చేస్తుంది. పూర్తి లైసెన్స్ వచనాన్ని చదవడానికి ఒక వరుసను నొక్కండి. యాప్‌లో లైసెన్స్ వచనం లేని వరుస, ప్రొవైడర్ యొక్క నిబంధనలను తెరుస్తుంది.</string>
     <string name="about_licences_subtitle">ఈ బిల్డ్‌లోని లైబ్రరీలు మరియు డేటా</string>
     <string name="about_licences_title">ఓపెన్-సోర్స్ లైసెన్స్‌లు</string>
-    <string name="about_link_copied">లింక్ కాపీ చేయబడింది</string>
     <string name="about_new_settings_none">నవీకరణ ఇన్‌స్టాల్ అయిన తర్వాత జోడించిన సెట్టింగ్‌లు ఇక్కడ కనిపిస్తాయి</string>
     <plurals name="about_new_settings_subtitle">
         <item quantity="one">తాజా అప్‌డేట్ జోడించిన %d సెట్టింగ్‌ను పరిశీలించండి</item>
@@ -264,7 +261,6 @@
     <string name="about_share_fdroid_link">F-Droid లింక్‌ను షేర్ చేయండి</string>
     <string name="about_share_github_link">GitHub లింక్‌ను భాగస్వామ్యం చేయండి</string>
     <string name="about_share_play_link">Play స్టోర్ లింక్‌ను షేర్ చేయండి</string>
-    <string name="about_social_cd">%1$s, %2$sలో HTG కీబోర్డ్</string>
     <string name="about_source_title">సోర్స్ కోడ్</string>
     <string name="about_storage_subtitle">యాప్ మీ పరికరంలో దేనిని ఉంచుతుందో చూడండి మరియు దానిని తొలగించండి</string>
     <string name="about_storage_title">స్టోరేజ్</string>
@@ -10886,7 +10882,6 @@
     <string name="search_kw_about">వెర్షన్, అప్‌డేట్, లైసెన్స్, సోర్స్ కోడ్, ప్రైవసీ పాలసీ, సహాయం, మద్దతు, బగ్ రిపోర్ట్, సంప్రదించండి</string>
     <string name="search_kw_about_app_language">ఇంటర్‌ఫేస్ అనువాదం అనువదించబడిన లోకేల్ డిస్‌ప్లే UI</string>
     <string name="search_kw_about_diagnostics">లాగ్ లాగ్‌క్యాట్ డీబగ్ ట్రబుల్షూట్</string>
-    <string name="search_kw_about_follow">సోషల్ మీడియా x ట్విట్టర్ రెడిట్ ఇన్‌స్టాగ్రామ్ టిక్‌టాక్ వార్తలు</string>
     <string name="search_kw_about_launcher_name">లాంచర్ లేబుల్ రీనేమ్ డ్రాయర్</string>
     <string name="search_kw_about_launcher_shown">ఐకాన్ లాంచర్ డ్రాయర్ హోమ్ స్క్రీన్‌ను దాచండి</string>
     <string name="search_kw_about_licences">క్రెడిట్స్ అట్రిబ్యూషన్ థర్డ్ పార్టీ</string>

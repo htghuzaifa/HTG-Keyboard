@@ -155,8 +155,6 @@
     <string name="about_email_developer_title">டெவலப்பருக்கு மின்னஞ்சல் அனுப்பவும்</string>
     <string name="about_feedback_body">ஒரு சிக்கலைப் புகாரளிப்பது சிறந்த முதல் தேர்வாகும். மற்றொரு நபருக்கும் அதே சிக்கல் இருக்கலாம். உங்கள் அறிக்கை தனிப்பட்டதாக இருந்தால் மின்னஞ்சலும் நல்லது. இரண்டு சந்தர்ப்பங்களிலும், உங்கள் அறிக்கையுடன் மேலே உள்ள கண்டறியும் உரையை அனுப்பவும். இது எந்த பில்ட் மற்றும் எந்த சாதனம் என்பதைத் தெரிவிக்கிறது, மேலும் நீங்கள் தட்டச்சு செய்த உரையை இது ஒருபோதும் கொண்டிருக்காது.</string>
     <string name="about_feedback_title">கருத்து</string>
-    <string name="about_follow_subtitle">குறிப்புகள், புதிய அம்சங்கள் மற்றும் குறுகிய வீடியோக்கள்</string>
-    <string name="about_follow_title">HTG கீபோர்டைப் பின்தொடரவும்</string>
     <string name="about_free_software_body">HTG கீபோர்டு ஒரு இலவச மென்பொருள். நீங்கள் இதைப் பயன்படுத்தலாம், மாற்றலாம் மற்றும் பிறருக்கு வழங்கலாம். பதிப்புரிமை அறிவிப்பையும் உரிம உரையையும் இதனுடன் வைத்திருக்க வேண்டும்.</string>
     <string name="about_launcher_name_info">இது உங்கள் செயலி டிராயர் மற்றும் முகப்புத் திரையில் உள்ள ஐகானின் கீழ் உள்ள பெயரை மட்டுமே மாற்றும். ஆண்ட்ராய்டு செயலி அமைப்புகள், விசைப்பலகை பட்டியல் மற்றும் செயலி அங்காடிகள் போன்ற பிற இடங்களில், செயலி அதன் முழுப் பெயரையே வைத்திருக்கும். நீங்கள் ஐகானிலிருந்து செயலியைத் திறந்திருந்தால், பெயரை மாற்றும்போது இந்தத் திரை மீண்டும் திறக்கும். புதிய பெயரைக் காட்ட உங்கள் லான்ச்சருக்குச் சில நொடிகள் ஆகலாம். ஐகான் உங்கள் முகப்புத் திரையிலிருந்து மறைந்துவிட்டால், செயலி டிராயரிலிருந்து அதை மீண்டும் சேர்க்கவும்.</string>
     <string name="about_launcher_name_subtitle">\"HTG Keyboard\" என்பதற்குப் பதிலாக, ஆப் ஐகானின் கீழ் \"HTG\" என்பதைக் காட்டவும்</string>
@@ -170,7 +168,6 @@
     <string name="about_licences_intro_body">இந்தத் திரை இந்த உருவாக்கத்தில் உள்ள கூறுகள் மற்றும் ஆப்ஸ் பதிவிறக்கக்கூடிய தரவை பட்டியலிடுகிறது. அதன் முழு உரிம உரையைப் படிக்க ஒரு வரிசையை அழுத்தவும். ஆப்ஸில் உரிம உரை இல்லாத வரிசை, வழங்குநரின் விதிமுறைகளைத் திறக்கும்.</string>
     <string name="about_licences_subtitle">இந்த உருவாக்கத்தில் உள்ள நூலகங்கள் மற்றும் தரவு</string>
     <string name="about_licences_title">திறந்த மூல உரிமங்கள்</string>
-    <string name="about_link_copied">இணைப்பு நகலெடுக்கப்பட்டது</string>
     <string name="about_new_settings_none">புதுப்பிப்பு நிறுவப்பட்ட பிறகு அது சேர்க்கும் அமைப்புகள் இங்கு தோன்றும்</string>
     <plurals name="about_new_settings_subtitle">
         <item quantity="one">சமீபத்திய புதுப்பிப்பு சேர்த்த %d அமைப்பைக் காண்க</item>
@@ -264,7 +261,6 @@
     <string name="about_share_fdroid_link">F-Droid இணைப்பைப் பகிரவும்</string>
     <string name="about_share_github_link">GitHub இணைப்பைப் பகிரவும்</string>
     <string name="about_share_play_link">Play Store இணைப்பைப் பகிரவும்</string>
-    <string name="about_social_cd">%1$s, %2$s இல் HTG விசைப்பலகை</string>
     <string name="about_source_title">மூலக் குறியீடு</string>
     <string name="about_storage_subtitle">ஆப்ஸ் உங்கள் சாதனத்தில் எதைச் சேமிக்கிறது என்பதைப் பார்த்து, அதை நீக்கவும்</string>
     <string name="about_storage_title">சேமிப்பகம்</string>
@@ -10868,7 +10864,6 @@
     <string name="search_kw_about">பதிப்பு, புதுப்பிப்பு, உரிமம், மூலக் குறியீடு, தனியுரிமைக் கொள்கை, உதவி, ஆதரவு, பிழை அறிக்கை, தொடர்பு</string>
     <string name="search_kw_about_app_language">இடைமுக மொழிபெயர்ப்பு மொழிபெயர்க்கப்பட்ட உள்ளூர் காட்சி பயனர் இடைமுகம்</string>
     <string name="search_kw_about_diagnostics">பதிவு லாக் கேட் பிழைத்திருத்தம் சரிசெய்தல்</string>
-    <string name="search_kw_about_follow">சமூக ஊடகம் x ட்விட்டர் ரெடிட் இன்ஸ்டாகிராம் டிக்டாக் செய்திகள்</string>
     <string name="search_kw_about_launcher_name">லாஞ்சர் லேபிள் ரீநேம் டிராயர்</string>
     <string name="search_kw_about_launcher_shown">முகப்புத் திரை லான்ச்சர் டிராயர் ஐகானை மறைக்கவும்</string>
     <string name="search_kw_about_licences">கிரெடிட்கள் பண்புக்கூறு மூன்றாம் தரப்பு</string>

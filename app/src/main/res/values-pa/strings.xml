@@ -153,8 +153,6 @@
     <string name="about_email_developer_title">ਡਿਵੈਲਪਰ ਨੂੰ ਈਮੇਲ ਕਰੋ</string>
     <string name="about_feedback_body">ਇੱਕ ਸਮੱਸਿਆ ਪਹਿਲੀ ਬਿਹਤਰ ਚੋਣ ਹੈ। ਕਿਸੇ ਹੋਰ ਵਿਅਕਤੀ ਨੂੰ ਵੀ ਉਹੀ ਸਮੱਸਿਆ ਹੋ ਸਕਦੀ ਹੈ। ਜੇਕਰ ਤੁਹਾਡੀ ਰਿਪੋਰਟ ਨਿੱਜੀ ਹੈ ਤਾਂ ਈਮੇਲ ਵੀ ਵਧੀਆ ਹੈ। ਦੋਵਾਂ ਮਾਮਲਿਆਂ ਵਿੱਚ, ਆਪਣੀ ਰਿਪੋਰਟ ਦੇ ਨਾਲ ਉੱਪਰ ਦਿੱਤਾ ਡਾਇਗਨੌਸਟਿਕਸ ਟੈਕਸਟ ਭੇਜੋ। ਇਹ ਦੱਸਦਾ ਹੈ ਕਿ ਇਹ ਕਿਹੜਾ ਬਿਲਡ ਅਤੇ ਕਿਹੜੀ ਡਿਵਾਈਸ ਹੈ, ਅਤੇ ਇਸ ਵਿੱਚ ਕਦੇ ਵੀ ਉਹ ਟੈਕਸਟ ਨਹੀਂ ਹੁੰਦਾ ਜੋ ਤੁਸੀਂ ਟਾਈਪ ਕੀਤਾ ਹੈ।</string>
     <string name="about_feedback_title">ਫੀਡਬੈਕ</string>
-    <string name="about_follow_subtitle">ਟਿਪਸ, ਨਵੀਆਂ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਅਤੇ ਛੋਟੇ ਵੀਡੀਓ</string>
-    <string name="about_follow_title">HTG ਕੀਬੋਰਡ ਨੂੰ ਫਾਲੋ ਕਰੋ</string>
     <string name="about_free_software_body">HTG ਕੀਬੋਰਡ ਮੁਫਤ ਸਾਫਟਵੇਅਰ ਹੈ। ਤੁਸੀਂ ਇਸਦੀ ਵਰਤੋਂ ਕਰ ਸਕਦੇ ਹੋ, ਇਸਨੂੰ ਬਦਲ ਸਕਦੇ ਹੋ ਅਤੇ ਇਸਨੂੰ ਦੂਜੇ ਲੋਕਾਂ ਨੂੰ ਦੇ ਸਕਦੇ ਹੋ। ਤੁਹਾਨੂੰ ਇਸਦੇ ਨਾਲ ਕਾਪੀਰਾਈਟ ਨੋਟਿਸ ਅਤੇ ਲਾਇਸੈਂਸ ਟੈਕਸਟ ਨੂੰ ਰੱਖਣਾ ਚਾਹੀਦਾ ਹੈ।</string>
     <string name="about_launcher_name_info">ਇਹ ਸਿਰਫ਼ ਤੁਹਾਡੇ ਐਪ ਡ੍ਰਾਅਰ ਅਤੇ ਤੁਹਾਡੀ ਹੋਮ ਸਕ੍ਰੀਨ \'ਤੇ ਆਈਕਨ ਦੇ ਹੇਠਾਂ ਨਾਮ ਬਦਲਦਾ ਹੈ। ਬਾਕੀ ਹਰ ਥਾਂ, ਜਿਵੇਂ ਕਿ ਐਂਡਰੌਇਡ ਐਪ ਸੈਟਿੰਗਾਂ, ਕੀਬੋਰਡ ਸੂਚੀ ਅਤੇ ਐਪ ਸਟੋਰਾਂ ਵਿੱਚ, ਐਪ ਆਪਣਾ ਪੂਰਾ ਨਾਮ ਰੱਖਦੀ ਹੈ। ਜੇਕਰ ਤੁਸੀਂ ਐਪ ਨੂੰ ਇਸਦੇ ਆਈਕਨ ਤੋਂ ਖੋਲ੍ਹਿਆ ਹੈ, ਤਾਂ ਜਦੋਂ ਤੁਸੀਂ ਨਾਮ ਬਦਲਦੇ ਹੋ ਤਾਂ ਇਹ ਸਕ੍ਰੀਨ ਦੁਬਾਰਾ ਖੁੱਲ੍ਹ ਜਾਂਦੀ ਹੈ। ਤੁਹਾਡੇ ਲਾਂਚਰ ਨੂੰ ਨਵਾਂ ਨਾਮ ਦਿਖਾਉਣ ਵਿੱਚ ਕੁਝ ਸਕਿੰਟ ਲੱਗ ਸਕਦੇ ਹਨ। ਜੇਕਰ ਆਈਕਨ ਤੁਹਾਡੀ ਹੋਮ ਸਕ੍ਰੀਨ ਤੋਂ ਹਟ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਇਸਨੂੰ ਐਪ ਡ੍ਰਾਅਰ ਤੋਂ ਦੁਬਾਰਾ ਸ਼ਾਮਲ ਕਰੋ।</string>
     <string name="about_launcher_name_subtitle">ਐਪ ਆਈਕਨ ਦੇ ਹੇਠਾਂ \"HTG\" ਦਿਖਾਓ, ਨਾ ਕਿ \"HTG Keyboard\"</string>
@@ -168,7 +166,6 @@
     <string name="about_licences_intro_body">ਇਹ ਸਕ੍ਰੀਨ ਇਸ ਬਿਲਡ ਦੇ ਅੰਦਰਲੇ ਭਾਗਾਂ ਅਤੇ ਉਹਨਾਂ ਡੇਟਾ ਨੂੰ ਸੂਚੀਬੱਧ ਕਰਦੀ ਹੈ ਜੋ ਐਪ ਡਾਊਨਲੋਡ ਕਰ ਸਕਦੀ ਹੈ। ਇਸਦਾ ਪੂਰਾ ਲਾਇਸੈਂਸ ਟੈਕਸਟ ਪੜ੍ਹਨ ਲਈ ਇੱਕ ਕਤਾਰ ਨੂੰ ਦਬਾਓ। ਐਪ ਵਿੱਚ ਬਿਨਾਂ ਲਾਇਸੈਂਸ ਟੈਕਸਟ ਵਾਲੀ ਇੱਕ ਕਤਾਰ ਪ੍ਰਦਾਤਾ ਦੀਆਂ ਸ਼ਰਤਾਂ ਖੋਲ੍ਹਦੀ ਹੈ।</string>
     <string name="about_licences_subtitle">ਇਸ ਬਿਲਡ ਦੇ ਅੰਦਰ ਲਾਇਬ੍ਰੇਰੀਆਂ ਅਤੇ ਡੇਟਾ</string>
     <string name="about_licences_title">ਓਪਨ-ਸੋਰਸ ਲਾਇਸੰਸ</string>
-    <string name="about_link_copied">ਲਿੰਕ ਕਾਪੀ ਕੀਤਾ ਗਿਆ</string>
     <string name="about_new_settings_none">ਅੱਪਡੇਟ ਸਥਾਪਤ ਹੋਣ ਤੋਂ ਬਾਅਦ ਜੋ ਸੈਟਿੰਗਾਂ ਸ਼ਾਮਲ ਹੁੰਦੀਆਂ ਹਨ, ਉਹ ਇੱਥੇ ਦਿਖਾਈ ਦਿੰਦੀਆਂ ਹਨ</string>
     <plurals name="about_new_settings_subtitle">
         <item quantity="one">ਨਵੀਨਤਮ ਅੱਪਡੇਟ ਦੁਆਰਾ ਜੋੜੀ ਗਈ %d ਸੈਟਿੰਗ ਵਿੱਚੋਂ ਲੰਘੋ</item>
@@ -262,7 +259,6 @@
     <string name="about_share_fdroid_link">F-Droid ਲਿੰਕ ਸਾਂਝਾ ਕਰੋ</string>
     <string name="about_share_github_link">GitHub ਲਿੰਕ ਸਾਂਝਾ ਕਰੋ</string>
     <string name="about_share_play_link">Play ਸਟੋਰ ਲਿੰਕ ਸਾਂਝਾ ਕਰੋ</string>
-    <string name="about_social_cd">HTG ਕੀਬੋਰਡ %1$s, %2$s \'ਤੇ</string>
     <string name="about_source_title">ਸਰੋਤ ਕੋਡ</string>
     <string name="about_storage_subtitle">ਦੇਖੋ ਕਿ ਐਪ ਤੁਹਾਡੀ ਡਿਵਾਈਸ \'ਤੇ ਕੀ ਰੱਖਦੀ ਹੈ, ਅਤੇ ਇਸਨੂੰ ਮਿਟਾਓ</string>
     <string name="about_storage_title">ਸਟੋਰੇਜ</string>
@@ -10763,7 +10759,6 @@
     <string name="search_kw_about">ਵਰਜਨ, ਅੱਪਡੇਟ, ਲਾਇਸੈਂਸ, ਸਰੋਤ ਕੋਡ, ਗੋਪਨੀਯਤਾ ਨੀਤੀ, ਮਦਦ, ਸਹਾਇਤਾ, ਬੱਗ ਰਿਪੋਰਟ, ਸੰਪਰਕ</string>
     <string name="search_kw_about_app_language">ਇੰਟਰਫੇਸ ਅਨੁਵਾਦ ਅਨੁਵਾਦਿਤ ਲੋਕੇਲ ਡਿਸਪਲੇ ਯੂਆਈ</string>
     <string name="search_kw_about_diagnostics">ਲੌਗ ਲੌਗਕੈਟ ਡੀਬੱਗ ਸਮੱਸਿਆ-ਨਿਵਾਰਣ</string>
-    <string name="search_kw_about_follow">ਸੋਸ਼ਲ ਮੀਡੀਆ x ਟਵਿੱਟਰ ਰੈਡਿਟ ਇੰਸਟਾਗ੍ਰਾਮ ਟਿਕਟੌਕ ਖ਼ਬਰਾਂ</string>
     <string name="search_kw_about_launcher_name">ਲਾਂਚਰ ਲੇਬਲ ਦਾ ਨਾਮ ਬਦਲੋ ਡ੍ਰਾਅਰ</string>
     <string name="search_kw_about_launcher_shown">ਆਈਕਨ ਲਾਂਚਰ ਦਰਾਜ਼ ਹੋਮ ਸਕ੍ਰੀਨ ਲੁਕਾਓ</string>
     <string name="search_kw_about_licences">ਕ੍ਰੈਡਿਟ ਐਟ੍ਰੀਬਿਊਸ਼ਨ ਤੀਜੀ ਧਿਰ</string>

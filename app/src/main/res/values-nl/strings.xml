@@ -155,8 +155,6 @@
     <string name="about_email_developer_title">E-mail de ontwikkelaar</string>
     <string name="about_feedback_body">Een probleem melden is de betere eerste keuze. Iemand anders kan hetzelfde probleem hebben. E-mail is ook goed als je melding privé is. Stuur in beide gevallen de diagnostische tekst hierboven mee met je melding. Hierin staat welke build en welk apparaat dit is, en het bevat nooit de tekst die je hebt getypt.</string>
     <string name="about_feedback_title">Feedback</string>
-    <string name="about_follow_subtitle">Tips, nieuwe functies en korte video\'s</string>
-    <string name="about_follow_title">Volg HTG Keyboard</string>
     <string name="about_free_software_body">HTG Keyboard is vrije software. Je mag het gebruiken, wijzigen en aan anderen geven. Je moet de auteursrechtvermelding en de licentietekst erbij bewaren.</string>
     <string name="about_launcher_name_info">Dit verandert alleen de naam onder het icoon, in je app-overzicht en op je startscherm. Overal elders, zoals in de Android-appinstellingen, de toetsenbordlijst en in de app-winkels, behoudt de app zijn volledige naam. Als je de app via het icoon hebt geopend, wordt dit scherm opnieuw geopend wanneer je de naam wijzigt. Het kan een paar seconden duren voordat je launcher de nieuwe naam toont. Als het icoon van je startscherm verdwijnt, voeg het dan opnieuw toe vanuit het app-overzicht.</string>
     <string name="about_launcher_name_subtitle">Toon \"HTG\" onder het app-icoon, niet \"HTG Keyboard\"</string>
@@ -170,7 +168,6 @@
     <string name="about_licences_intro_body">Dit scherm bevat een lijst met de onderdelen in deze build en de gegevens die de app kan downloaden. Druk op een rij om de volledige licentietekst te lezen. Een rij zonder licentietekst in de app opent de voorwaarden van de aanbieder.</string>
     <string name="about_licences_subtitle">De bibliotheken en de gegevens in deze build</string>
     <string name="about_licences_title">Open-sourcelicenties</string>
-    <string name="about_link_copied">Link gekopieerd</string>
     <string name="about_new_settings_none">Instellingen die een update toevoegt verschijnen hier nadat ze zijn geïnstalleerd</string>
     <plurals name="about_new_settings_subtitle">
         <item quantity="one">Bekijk de %d instelling die in de laatste update is toegevoegd</item>
@@ -264,7 +261,6 @@
     <string name="about_share_fdroid_link">Deel de F-Droid-link</string>
     <string name="about_share_github_link">De GitHub-link delen</string>
     <string name="about_share_play_link">Deel de Play Store-link</string>
-    <string name="about_social_cd">HTG Keyboard op %1$s, %2$s</string>
     <string name="about_source_title">Broncode</string>
     <string name="about_storage_subtitle">Bekijk wat de app op je apparaat bewaart en verwijder het</string>
     <string name="about_storage_title">Opslag</string>
@@ -10902,7 +10898,6 @@
     <string name="search_kw_about">versie, update, licentie, broncode, privacybeleid, hulp, ondersteuning, bugrapport, contact</string>
     <string name="search_kw_about_app_language">interface vertaling vertaalde landinstelling weergave ui</string>
     <string name="search_kw_about_diagnostics">log logcat debug probleemoplossing</string>
-    <string name="search_kw_about_follow">sociale media x twitter reddit instagram tiktok nieuws</string>
     <string name="search_kw_about_launcher_name">launcher label naam wijzigen lade</string>
     <string name="search_kw_about_launcher_shown">pictogram startscherm app-lade verbergen</string>
     <string name="search_kw_about_licences">credits toeschrijving derde partij</string>

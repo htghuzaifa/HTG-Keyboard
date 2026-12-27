@@ -184,11 +184,15 @@ class AddonStore(private var baseDir: File?) {
         /** Generous, but a list this long is a mistake rather than a use case. */
         const val MAX_REPOS = 30
 
-        /** The first repository the app shipped pre-added. Kept for the legacy marker. */
-        const val SEED_URL = "https://github.com/wasi-master/wmkeyboard-addon-repository"
+        /**
+         * The first repository the app shipped pre-added. Kept for the legacy
+         * marker; the address it names now resolves to this fork's copy of
+         * the same repository.
+         */
+        const val SEED_URL = "https://github.com/htghuzaifa/wmkeyboard-addon-repository"
 
         /** Where people's own themes and layouts are published; see `CommunitySubmission`. */
-        const val COMMUNITY_URL = "https://github.com/wasi-master/wmkeyboard-community-addons"
+        const val COMMUNITY_URL = "https://github.com/htghuzaifa/wmkeyboard-community-addons"
 
         /** The community repository as [SEED_URLS] offers it, for screens that link to it. */
         val COMMUNITY_SEED: String
@@ -207,7 +211,7 @@ class AddonStore(private var baseDir: File?) {
         val SEED_URLS: List<String>
             get() = listOf(
                 seedUrl(ServiceRepo.ADDONS, SEED_URL),
-                seedUrl(ServiceRepo.SOUNDS, "https://github.com/wasi-master/wmkeyboard-monkeytype-sounds"),
+                seedUrl(ServiceRepo.SOUNDS, "https://github.com/htghuzaifa/wmkeyboard-monkeytype-sounds"),
                 COMMUNITY_SEED,
             )
 

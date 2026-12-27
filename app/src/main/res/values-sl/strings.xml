@@ -155,8 +155,6 @@
     <string name="about_email_developer_title">Pošljite e-pošto razvijalcu</string>
     <string name="about_feedback_body">Težava je boljša prva izbira. Druga oseba ima lahko isto težavo. E-pošta je prav tako dobra, če je vaše poročilo zasebno. V obeh primerih s poročilom pošljite zgornje besedilo diagnostike. Pove, katera različica in katera naprava je to, in nikoli ne vsebuje besedila, ki ste ga vnesli.</string>
     <string name="about_feedback_title">Povratne informacije</string>
-    <string name="about_follow_subtitle">Nasveti, nove funkcije in kratki videoposnetki</string>
-    <string name="about_follow_title">Sledite HTG Keyboard</string>
     <string name="about_free_software_body">HTG Keyboard je prosta programska oprema. Lahko jo uporabljate, spreminjate in posredujete drugim. Obvezno morate ohraniti obvestilo o avtorskih pravicah in besedilo licence.</string>
     <string name="about_launcher_name_info">To spremeni samo ime pod ikono, v predalu aplikacij in na začetnem zaslonu. Povsod drugje, na primer v nastavitvah aplikacij Android, na seznamu tipkovnic in v trgovinah z aplikacijami, aplikacija ohrani svoje polno ime. Če ste aplikacijo odprli z njene ikone, se ta zaslon znova odpre, ko spremenite ime. Vaš zaganjalnik lahko potrebuje nekaj sekund, da prikaže novo ime. Če ikona izgine z začetnega zaslona, jo znova dodajte iz predala aplikacij.</string>
     <string name="about_launcher_name_subtitle">Pod ikono aplikacije prikaži \"HTG\", ne \"HTG Keyboard\"</string>
@@ -170,7 +168,6 @@
     <string name="about_licences_intro_body">Ta zaslon navaja komponente v tej različici in podatke, ki jih lahko aplikacija prenese. Pritisnite vrstico, da preberete celotno besedilo licence. Vrstica brez besedila licence v aplikaciji odpre pogoje ponudnika.</string>
     <string name="about_licences_subtitle">Knjižnice in podatki v tej različici</string>
     <string name="about_licences_title">Licence odprte kode</string>
-    <string name="about_link_copied">Povezava kopirana</string>
     <string name="about_new_settings_none">Nastavitve, ki jih doda posodobitev, se prikažejo tukaj, ko se namestijo</string>
     <plurals name="about_new_settings_subtitle">
         <item quantity="one">Oglejte si %d novo nastavitev, ki jo je dodala zadnja posodobitev</item>
@@ -264,7 +261,6 @@
     <string name="about_share_fdroid_link">Deli povezavo F-Droid</string>
     <string name="about_share_github_link">Deli povezavo do GitHub-a</string>
     <string name="about_share_play_link">Deli povezavo do Trgovine Play</string>
-    <string name="about_social_cd">Tipkovnica HTG na %1$s, %2$s</string>
     <string name="about_source_title">Izvorna koda</string>
     <string name="about_storage_subtitle">Oglejte si, kaj aplikacija hrani v vaši napravi, in to izbrišite</string>
     <string name="about_storage_title">Shramba</string>
@@ -10902,7 +10898,6 @@
     <string name="search_kw_about">različica, posodobitev, licenca, izvorna koda, pravilnik o zasebnosti, pomoč, podpora, poročilo o napaki, stik</string>
     <string name="search_kw_about_app_language">prevod vmesnika prevedeno lokalizacija prikaz uporabniški vmesnik</string>
     <string name="search_kw_about_diagnostics">dnevnik logcat razhroščevanje odpravljanje težav</string>
-    <string name="search_kw_about_follow">družbena omrežja x twitter reddit instagram tiktok novice</string>
     <string name="search_kw_about_launcher_name">preimenovanje oznake zaganjalnika predal</string>
     <string name="search_kw_about_launcher_shown">skrij ikono zaganjalnika predal domači zaslon</string>
     <string name="search_kw_about_licences">zasluge pripis tretja oseba</string>

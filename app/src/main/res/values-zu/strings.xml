@@ -155,8 +155,6 @@
     <string name="about_email_developer_title">Thumela i-imeyili unjiniyela</string>
     <string name="about_feedback_body">Inkinga iyisinqumo sokuqala esingcono. Omunye umuntu angaba nenkinga efanayo. I-imeyili nayo ilungile uma umbiko wakho uyimfihlo. Kuzo zombili izimo, thumela umbhalo we-Diagnostics ongenhla nombiko wakho. Usho ukuthi yiluphi uhlobo nokuthi iyiphi idivayisi lena, futhi awuqukethe umbhalo owuthayiphile.</string>
     <string name="about_feedback_title">Impendulo</string>
-    <string name="about_follow_subtitle">Amathiphu, izici ezintsha namavidiyo amafushane</string>
-    <string name="about_follow_title">Landela i-HTG Keyboard</string>
     <string name="about_free_software_body">I-HTG Keyboard iyisoftware yamahhala. Ungayisebenzisa, uyishintshe futhi uyinikeze abanye abantu. Kufanele ugcine isaziso se-copyright nombhalo welayisensi nayo.</string>
     <string name="about_launcher_name_info">Lokhu kushintsha kuphela igama elingaphansi kwesithonjana, kudrowa yakho yezinhlelo zokusebenza nasesikrinini sasekhaya. Kuyo yonke indawo, njengezilungiselelo zohlelo lokusebenza lwe-Android, uhlu lwekhibhodi nezitolo zezinhlelo zokusebenza, uhlelo lokusebenza lugcina igama lalo eligcwele. Uma uvule uhlelo lokusebenza kusuka kusithonjana salo, lesi sikrini sivuleka futhi uma ushintsha igama. Isiqalisi sakho singathatha imizuzwana embalwa ukukhombisa igama elisha. Uma isithonjana siphuma esikrinini sasekhaya, sengeze futhi kusuka kudrowa yezinhlelo zokusebenza.</string>
     <string name="about_launcher_name_subtitle">Bonisa \"HTG\" ngaphansi kwesithonjana sohlelo lokusebenza, hhayi \"HTG Keyboard\"</string>
@@ -170,7 +168,6 @@
     <string name="about_licences_intro_body">Lesi sikrini sibala izingxenye ezingaphakathi kwale yakhiwo kanye nedatha uhlelo lokusebenza olungayilanda. Cindezela umugqa ukuze ufunde umbhalo wawo ogcwele welayisensi. Umugqa ongenambhalo welayisensi kuhlelo lokusebenza uvula imigomo yomhlinzeki.</string>
     <string name="about_licences_subtitle">Imitapo yolwazi nedatha engaphakathi kwalokhu okwakhiwe</string>
     <string name="about_licences_title">Amalayisense omthombo ovulekile</string>
-    <string name="about_link_copied">Isixhumanisi sikopishiwe</string>
     <string name="about_new_settings_none">Izilungiselelo ezilethwa yisibuyekezo zivela lapha ngemuva kokuba zifakiwe</string>
     <plurals name="about_new_settings_subtitle">
         <item quantity="one">Hamba ngesilungiselelo esingu-%d esifakwe yibuyekezo yakamuva</item>
@@ -264,7 +261,6 @@
     <string name="about_share_fdroid_link">Yabelana ngesixhumanisi se-F-Droid</string>
     <string name="about_share_github_link">Yabelana ngesixhumanisi se-GitHub</string>
     <string name="about_share_play_link">Yabelana ngesixhumanisi se-Play Store</string>
-    <string name="about_social_cd">Ikhibhodi ye-HTG ku-%1$s, %2$s</string>
     <string name="about_source_title">Ikhodi yomthombo</string>
     <string name="about_storage_subtitle">Bona ukuthi uhlelo lokusebenza lugcina ini kudivayisi yakho, bese ulususa</string>
     <string name="about_storage_title">Isitoreji</string>
@@ -10889,7 +10885,6 @@
     <string name="search_kw_about">inguqulo, buyekeza, ilayisensi, ikhodi yomthombo, inqubomgomo yobumfihlo, usizo, ukwesekwa, umbiko wephutha, thintana</string>
     <string name="search_kw_about_app_language">ukuhumusha kwesixhumi esibonakalayo ulimi lwesistimu isibonisi</string>
     <string name="search_kw_about_diagnostics">log logcat debug troubleshoot</string>
-    <string name="search_kw_about_follow">ezokuxhumana x twitter reddit instagram tiktok izindaba</string>
     <string name="search_kw_about_launcher_name">launcher label rename drawer</string>
     <string name="search_kw_about_launcher_shown">fihla isithonjana somqalisi wedrowa lesikrini sasekhaya</string>
     <string name="search_kw_about_licences">izikweletu ukubalulwa kwabantu besithathu</string>

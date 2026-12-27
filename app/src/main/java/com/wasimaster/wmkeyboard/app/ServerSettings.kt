@@ -324,6 +324,7 @@ internal val ServiceEndpoint.labelRes: Int
 private val ServiceRepo.labelRes: Int
     get() = when (this) {
         ServiceRepo.DATA -> R.string.servers_repo_data
+        ServiceRepo.MODELS -> R.string.servers_repo_models
         ServiceRepo.ADDONS -> R.string.servers_repo_addons
         ServiceRepo.SOUNDS -> R.string.servers_repo_sounds
         ServiceRepo.COMMUNITY -> R.string.servers_repo_community

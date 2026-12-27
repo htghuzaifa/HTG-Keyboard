@@ -155,8 +155,6 @@
     <string name="about_email_developer_title">Tuma barua pepe kwa msanidi programu</string>
     <string name="about_feedback_body">Tatizo ni chaguo bora la kwanza. Mtu mwingine anaweza kuwa na tatizo lilelile. Barua pepe pia ni nzuri ikiwa ripoti yako ni ya faragha. Katika visa vyote viwili, tuma maandishi ya Uchunguzi hapo juu pamoja na ripoti yako. Inasema ni toleo gani na kifaa gani hiki, na kamwe haijumuishi maandishi uliyochapa.</string>
     <string name="about_feedback_title">Maoni</string>
-    <string name="about_follow_subtitle">Vidokezo, vipengele vipya na video fupi</string>
-    <string name="about_follow_title">Fuata Kibodi ya HTG</string>
     <string name="about_free_software_body">HTG Keyboard ni programu huru. Unaweza kuitumia, kuibadilisha na kuwapa watu wengine. Lazima uweke notisi ya hakimiliki na maandishi ya leseni pamoja nayo.</string>
     <string name="about_launcher_name_info">Hii inabadilisha jina chini ya ikoni pekee, katika droo ya programu yako na kwenye skrini yako ya nyumbani. Kwingineko kote, kama vile mipangilio ya programu ya Android, orodha ya kibodi na maduka ya programu, programu huhifadhi jina lake kamili. Ikiwa ulifungua programu kutoka kwa ikoni yake, skrini hii inafunguka tena unapobadilisha jina. Kizindua chako kinaweza kuchukua sekunde chache kuonyesha jina jipya. Ikiwa ikoni itaondoka kwenye skrini yako ya nyumbani, iongeze tena kutoka kwa droo ya programu.</string>
     <string name="about_launcher_name_subtitle">Onyesha \"HTG\" chini ya ikoni ya programu, si \"HTG Keyboard\"</string>
@@ -170,7 +168,6 @@
     <string name="about_licences_intro_body">Skrini hii inaorodhesha vijenzi vilivyo ndani ya toleo hili na data ambayo programu inaweza kupakua. Bonyeza mstari ili kusoma maandishi yake kamili ya leseni. Mstari usio na maandishi ya leseni katika programu hufungua sheria na masharti ya mtoa huduma.</string>
     <string name="about_licences_subtitle">Maktaba na data ndani ya toleo hili</string>
     <string name="about_licences_title">Leseni za programu huria</string>
-    <string name="about_link_copied">Kiungo kimenakiliwa</string>
     <string name="about_new_settings_none">Mipangilio ambayo sasisho linaongeza inaonekana hapa baada ya kusakinishwa</string>
     <plurals name="about_new_settings_subtitle">
         <item quantity="one">Pitia mpangilio %d ulioongezwa kwenye sasisho la hivi karibuni</item>
@@ -264,7 +261,6 @@
     <string name="about_share_fdroid_link">Shiriki kiungo cha F-Droid</string>
     <string name="about_share_github_link">Shiriki kiungo cha GitHub</string>
     <string name="about_share_play_link">Shiriki kiungo cha Play Store</string>
-    <string name="about_social_cd">Kibodi ya HTG kwenye %1$s, %2$s</string>
     <string name="about_source_title">Msimbo wa chanzo</string>
     <string name="about_storage_subtitle">Ona kile ambacho programu huhifadhi kwenye kifaa chako, na ukifute</string>
     <string name="about_storage_title">Hifadhi</string>
@@ -10903,7 +10899,6 @@
     <string name="search_kw_about">toleo, sasisho, leseni, msimbo wa chanzo, sera ya faragha, msaada, usaidizi, ripoti ya hitilafu, mawasiliano</string>
     <string name="search_kw_about_app_language">tafsiri ya kiolesura iliyotafsiriwa lugha ya kienyeji onyesho ui</string>
     <string name="search_kw_about_diagnostics">log logcat debug troubleshoot</string>
-    <string name="search_kw_about_follow">mitandao ya kijamii x twitter reddit instagram tiktok habari</string>
     <string name="search_kw_about_launcher_name">kibadilisha jina la kizindua programu</string>
     <string name="search_kw_about_launcher_shown">ficha ikoni ya kizindua droo skrini ya nyumbani</string>
     <string name="search_kw_about_licences">mikopo utoaji sifa wahusika wengine</string>

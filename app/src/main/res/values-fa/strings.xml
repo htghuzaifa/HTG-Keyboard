@@ -155,8 +155,6 @@
     <string name="about_email_developer_title">ارسال ایمیل به توسعه‌دهنده</string>
     <string name="about_feedback_body">ثبت یک مشکل، انتخاب اول بهتری است. ممکن است شخص دیگری هم همان مشکل را داشته باشد. اگر گزارش شما خصوصی است، ایمیل هم گزینه خوبی است. در هر دو صورت، متن عیب‌یابی (Diagnostics) بالا را همراه با گزارش خود ارسال کنید. این متن نشان می‌دهد که این کدام نسخه و کدام دستگاه است و هرگز شامل متنی که تایپ کرده‌اید نمی‌شود.</string>
     <string name="about_feedback_title">بازخورد</string>
-    <string name="about_follow_subtitle">نکات، ویژگی‌های جدید و ویدیوهای کوتاه</string>
-    <string name="about_follow_title">دنبال کردن صفحه‌کلید HTG</string>
     <string name="about_free_software_body">HTG Keyboard یک نرم‌افزار آزاد است. شما می‌توانید از آن استفاده کنید، آن را تغییر دهید و به دیگران بدهید. شما باید اعلامیه حق تکثیر و متن مجوز را همراه آن حفظ کنید.</string>
     <string name="about_launcher_name_info">این فقط نام زیر آیکون را در کشوی برنامه و صفحه اصلی شما تغییر می‌دهد. در همه جای دیگر، مانند تنظیمات برنامه اندروید، فهرست صفحه‌کلید و فروشگاه‌های برنامه، برنامه نام کامل خود را حفظ می‌کند. اگر برنامه را از آیکون آن باز کرده‌اید، با تغییر نام، این صفحه دوباره باز می‌شود. لانچر شما ممکن است چند ثانیه طول بکشد تا نام جدید را نشان دهد. اگر آیکون از صفحه اصلی شما حذف شد، دوباره آن را از کشوی برنامه اضافه کنید.</string>
     <string name="about_launcher_name_subtitle">نمایش «HTG» زیر آیکون برنامه، به جای «HTG Keyboard»</string>
@@ -170,7 +168,6 @@
     <string name="about_licences_intro_body">این صفحه اجزای موجود در این نسخه و داده‌هایی که برنامه می‌تواند دانلود کند را فهرست می‌کند. برای خواندن متن کامل مجوز، روی یک ردیف بزنید. ردیفی که متن مجوز آن در برنامه موجود نیست، شرایط ارائه‌دهنده را باز می‌کند.</string>
     <string name="about_licences_subtitle">کتابخانه‌ها و داده‌های موجود در این نسخه</string>
     <string name="about_licences_title">مجوزهای متن‌باز</string>
-    <string name="about_link_copied">لینک کپی شد</string>
     <string name="about_new_settings_none">تنظیماتی که به‌روزرسانی اضافه می‌کند، پس از نصب در اینجا نمایش داده می‌شوند</string>
     <plurals name="about_new_settings_subtitle">
         <item quantity="one">مرور %d تنظیماتی که آخرین به‌روزرسانی اضافه کرده است</item>
@@ -264,7 +261,6 @@
     <string name="about_share_fdroid_link">اشتراک‌گذاری لینک F-Droid</string>
     <string name="about_share_github_link">اشتراک‌گذاری لینک گیت‌هاب</string>
     <string name="about_share_play_link">اشتراک‌گذاری لینک فروشگاه Play</string>
-    <string name="about_social_cd">صفحه‌کلید HTG در %1$s، %2$s</string>
     <string name="about_source_title">کد منبع</string>
     <string name="about_storage_subtitle">مشاهده آنچه برنامه در دستگاه شما نگه می‌دارد و حذف آن</string>
     <string name="about_storage_title">حافظه</string>
@@ -10900,7 +10896,6 @@
     <string name="search_kw_about">نسخه، به‌روزرسانی، مجوز، کد منبع، سیاست حفظ حریم خصوصی، راهنما، پشتیبانی، گزارش اشکال، تماس</string>
     <string name="search_kw_about_app_language">ترجمه رابط کاربری، محلی‌سازی، نمایش زبان، رابط کاربری</string>
     <string name="search_kw_about_diagnostics">لاگ لاگ‌کت دیباگ عیب‌یابی</string>
-    <string name="search_kw_about_follow">رسانه‌های اجتماعی ایکس توییتر ردیت اینستاگرام تیک‌تاک اخبار</string>
     <string name="search_kw_about_launcher_name">تغییر نام برچسب لانچر در کشو</string>
     <string name="search_kw_about_launcher_shown">پنهان کردن آیکون لانچر دراور صفحه اصلی</string>
     <string name="search_kw_about_licences">اعتبار اسناد شخص ثالث</string>

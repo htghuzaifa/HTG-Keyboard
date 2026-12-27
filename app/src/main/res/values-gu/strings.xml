@@ -155,8 +155,6 @@
     <string name="about_email_developer_title">ડેવલપરને ઇમેઇલ કરો</string>
     <string name="about_feedback_body">કોઈ સમસ્યા વિશે જણાવવું એ વધુ સારો પ્રથમ વિકલ્પ છે. અન્ય વ્યક્તિને પણ સમાન સમસ્યા હોઈ શકે છે. જો તમારો રિપોર્ટ ખાનગી હોય તો ઈમેલ પણ સારો છે. બંને કિસ્સામાં, તમારા રિપોર્ટ સાથે ઉપરનું ડાયગ્નોસ્ટિક્સ ટેક્સ્ટ મોકલો. તે જણાવે છે કે આ કયું બિલ્ડ અને કયું ઉપકરણ છે, અને તેમાં તમે ટાઈપ કરેલું ટેક્સ્ટ ક્યારેય હોતું નથી.</string>
     <string name="about_feedback_title">પ્રતિસાદ</string>
-    <string name="about_follow_subtitle">ટિપ્સ, નવી સુવિધાઓ અને ટૂંકા વીડિયો</string>
-    <string name="about_follow_title">HTG કીબોર્ડને અનુસરો</string>
     <string name="about_free_software_body">HTG કીબોર્ડ એક ફ્રી સોફ્ટવેર છે. તમે તેનો ઉપયોગ કરી શકો છો, તેને બદલી શકો છો અને અન્ય લોકોને આપી શકો છો. તમારે તેની સાથે કોપીરાઈટ નોટિસ અને લાયસન્સ ટેક્સ્ટ રાખવી આવશ્યક છે.</string>
     <string name="about_launcher_name_info">આ ફક્ત તમારા એપ ડ્રોઅર અને હોમ સ્ક્રીન પર આઇકન હેઠળના નામમાં ફેરફાર કરે છે. અન્ય બધી જગ્યાએ, જેમ કે એન્ડ્રોઇડ એપ સેટિંગ્સ, કીબોર્ડ લિસ્ટ અને એપ સ્ટોર્સમાં, એપ તેનું પૂરું નામ જાળવી રાખે છે. જો તમે એપને તેના આઇકન પરથી ખોલી હોય, તો જ્યારે તમે નામ બદલો છો ત્યારે આ સ્ક્રીન ફરીથી ખુલે છે. તમારા લૉન્ચરને નવું નામ બતાવવામાં થોડી સેકન્ડો લાગી શકે છે. જો આઇકન તમારી હોમ સ્ક્રીન પરથી જતું રહે, તો તેને એપ ડ્રોઅરથી ફરીથી ઉમેરો.</string>
     <string name="about_launcher_name_subtitle">એપ આઇકન હેઠળ \"HTG\" બતાવો, \"HTG Keyboard\" નહીં</string>
@@ -170,7 +168,6 @@
     <string name="about_licences_intro_body">આ સ્ક્રીન આ બિલ્ડની અંદરના ઘટકો અને એપ જે ડેટા ડાઉનલોડ કરી શકે છે તેની યાદી આપે છે. સંપૂર્ણ લાયસન્સ ટેક્સ્ટ વાંચવા માટે એક રો પર દબાવો. જે રોમાં એપમાં લાયસન્સ ટેક્સ્ટ નથી, તે પ્રોવાઈડરની શરતો ખોલે છે.</string>
     <string name="about_licences_subtitle">આ બિલ્ડમાં રહેલી લાઇબ્રેરીઓ અને ડેટા</string>
     <string name="about_licences_title">ઓપન-સોર્સ લાયસન્સ</string>
-    <string name="about_link_copied">લિંક કોપી થઈ ગઈ</string>
     <string name="about_new_settings_none">અપડેટ ઇન્સ્ટોલ થયા પછી તે ઉમેરે છે તે સેટિંગ્સ અહીં દેખાય છે</string>
     <plurals name="about_new_settings_subtitle">
         <item quantity="one">નવીનતમ અપડેટ દ્વારા ઉમેરવામાં આવેલ %d સેટિંગ જુઓ</item>
@@ -262,7 +259,6 @@
     <string name="about_share_fdroid_link">F-Droid લિંક શેર કરો</string>
     <string name="about_share_github_link">GitHub લિંક શેર કરો</string>
     <string name="about_share_play_link">Play Store લિંક શેર કરો</string>
-    <string name="about_social_cd">%1$s પર HTG કીબોર્ડ, %2$s</string>
     <string name="about_source_title">સોર્સ કોડ</string>
     <string name="about_storage_subtitle">એપ તમારા ઉપકરણ પર શું રાખે છે તે જુઓ અને તેને ડિલીટ કરો</string>
     <string name="about_storage_title">સ્ટોરેજ</string>
@@ -10808,7 +10804,6 @@
     <string name="search_kw_about">સંસ્કરણ, અપડેટ, લાઇસન્સ, સોર્સ કોડ, પ્રાઇવસી પોલિસી, મદદ, સપોર્ટ, બગ રિપોર્ટ, સંપર્ક</string>
     <string name="search_kw_about_app_language">ઇન્ટરફેસ અનુવાદ અનુવાદિત લોકેલ ડિસ્પ્લે UI</string>
     <string name="search_kw_about_diagnostics">લોગ લોગકેટ ડિબગ ટ્રબલશૂટ</string>
-    <string name="search_kw_about_follow">સોશિયલ મીડિયા x ટ્વિટર રેડિટ ઇન્સ્ટાગ્રામ ટિકટોક સમાચાર</string>
     <string name="search_kw_about_launcher_name">લોન્ચર લેબલ રીનેમ ડ્રોઅર</string>
     <string name="search_kw_about_launcher_shown">આઇકન લોન્ચર ડ્રોઅર હોમ સ્ક્રીન છુપાવો</string>
     <string name="search_kw_about_licences">ક્રેડિટ્સ એટ્રિબ્યુશન થર્ડ પાર્ટી</string>

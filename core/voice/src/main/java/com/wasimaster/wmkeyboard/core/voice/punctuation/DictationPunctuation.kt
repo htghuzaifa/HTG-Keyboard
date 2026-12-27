@@ -131,7 +131,7 @@ object DictationPunctuation {
 
     /** The release asset for [part], or null when the data repository is not on GitHub. */
     fun url(part: Part): String? {
-        val repo = ServiceEndpoints.repo(ServiceRepo.DATA)
+        val repo = ServiceEndpoints.repo(ServiceRepo.MODELS)
         if (repo.forge != GitForge.GITHUB) return null
         return "https://${repo.host}/${repo.owner}/${repo.repo}/releases/download/$RELEASE_TAG/${part.sha256}-${part.fileName}"
     }

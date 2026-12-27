@@ -155,8 +155,6 @@
     <string name="about_email_developer_title">Parašyti kūrėjui el. laišką</string>
     <string name="about_feedback_body">Problemos pranešimas yra geresnis pirmasis pasirinkimas. Kitam asmeniui gali kilti ta pati problema. El. paštas taip pat tinka, jei jūsų pranešimas yra privatus. Abiem atvejais kartu su pranešimu atsiųskite aukščiau pateiktą diagnostikos tekstą. Jame nurodyta, kokia tai versija ir koks įrenginys, ir jame niekada nėra jūsų įvesto teksto.</string>
     <string name="about_feedback_title">Atsiliepimai</string>
-    <string name="about_follow_subtitle">Patarimai, naujos funkcijos ir trumpi vaizdo įrašai</string>
-    <string name="about_follow_title">Sekti „HTG Keyboard“</string>
     <string name="about_free_software_body">„HTG Keyboard“ yra nemokama programinė įranga. Galite ją naudoti, keisti ir platinti kitiems. Privalote išsaugoti autorių teisių pranešimą ir licencijos tekstą.</string>
     <string name="about_launcher_name_info">Tai pakeičia tik pavadinimą po piktograma, programų stalčiuje ir pagrindiniame ekrane. Visur kitur, pavyzdžiui, „Android“ programų nustatymuose, klaviatūrų sąraše ir programų parduotuvėse, programa išlaiko savo pilną pavadinimą. Jei atidarėte programą paspaudę jos piktogramą, šis ekranas vėl atsidarys, kai pakeisite pavadinimą. Gali prireikti kelių sekundžių, kol paleidimo priemonė parodys naują pavadinimą. Jei piktograma dingo iš pagrindinio ekrano, pridėkite ją iš naujo iš programų stalčiaus.</string>
     <string name="about_launcher_name_subtitle">Rodyti „HTG“ po programos piktograma, o ne „HTG Keyboard“</string>
@@ -170,7 +168,6 @@
     <string name="about_licences_intro_body">Šiame ekrane pateikiami šio kūrimo komponentai ir duomenys, kuriuos programa gali atsisiųsti. Paspauskite eilutę, kad perskaitytumėte visą licencijos tekstą. Eilutė be licencijos teksto programoje atidaro teikėjo sąlygas.</string>
     <string name="about_licences_subtitle">Bibliotekos ir duomenys šioje versijoje</string>
     <string name="about_licences_title">Atvirojo kodo licencijos</string>
-    <string name="about_link_copied">Nuoroda nukopijuota</string>
     <string name="about_new_settings_none">Atnaujinimo pridedami nustatymai rodomi čia po įdiegimo</string>
     <plurals name="about_new_settings_subtitle">
         <item quantity="one">Peržiūrėkite naujausio atnaujinimo pridėtą %d nustatymą</item>
@@ -264,7 +261,6 @@
     <string name="about_share_fdroid_link">Bendrinti F-Droid nuorodą</string>
     <string name="about_share_github_link">Bendrinti „GitHub“ nuorodą</string>
     <string name="about_share_play_link">Bendrinti „Play“ parduotuvės nuorodą</string>
-    <string name="about_social_cd">„HTG Keyboard“ tinkle %1$s, %2$s</string>
     <string name="about_source_title">Pirminis kodas</string>
     <string name="about_storage_subtitle">Peržiūrėkite, ką programa saugo jūsų įrenginyje, ir ištrinkite tai</string>
     <string name="about_storage_title">Saugykla</string>
@@ -10903,7 +10899,6 @@
     <string name="search_kw_about">versija, atnaujinimas, licencija, šaltinio kodas, privatumo politika, pagalba, palaikymas, klaidų ataskaita, kontaktai</string>
     <string name="search_kw_about_app_language">sąsajos vertimas išversta lokalė rodymas vartotojo sąsaja</string>
     <string name="search_kw_about_diagnostics">žurnalas logcat derinimas trikčių šalinimas</string>
-    <string name="search_kw_about_follow">socialinė žiniasklaida x twitter reddit instagram tiktok naujienos</string>
     <string name="search_kw_about_launcher_name">paleidimo priemonės etiketės pervardijimo stalčius</string>
     <string name="search_kw_about_launcher_shown">slėpti piktogramą paleidimo priemonės stalčiuje pagrindiniame ekrane</string>
     <string name="search_kw_about_licences">kreditai priskyrimas trečioji šalis</string>

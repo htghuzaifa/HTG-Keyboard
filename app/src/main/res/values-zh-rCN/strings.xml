@@ -155,8 +155,6 @@
     <string name="about_email_developer_title">给开发者发送电子邮件</string>
     <string name="about_feedback_body">提交问题是首选方案，因为其他人可能也会遇到同样的问题。如果您的报告涉及隐私，通过电子邮件发送也是不错的选择。无论哪种方式，请在报告中附上上方的诊断文本。它包含构建版本和设备信息，且绝不会包含您输入的文本。</string>
     <string name="about_feedback_title">反馈</string>
-    <string name="about_follow_subtitle">技巧、新功能和短视频</string>
-    <string name="about_follow_title">关注 HTG Keyboard</string>
     <string name="about_free_software_body">HTG Keyboard 是自由软件。您可以自由使用、修改并将其分发给他人。您必须保留版权声明和许可协议文本。</string>
     <string name="about_launcher_name_info">这仅会更改应用抽屉和主屏幕上图标下方的名称。在其他任何地方（例如 Android 应用设置、键盘列表和应用商店中），应用仍会保留其全名。如果您是从图标打开的应用，更改名称后此屏幕会再次打开。您的启动器可能需要几秒钟才能显示新名称。如果图标从主屏幕消失，请从应用抽屉中重新添加。</string>
     <string name="about_launcher_name_subtitle">在应用图标下方显示“HTG”，而不是“HTG Keyboard”</string>
@@ -170,7 +168,6 @@
     <string name="about_licences_intro_body">此屏幕列出了此版本中包含的组件以及应用程序可以下载的数据。点击一行以阅读其完整的许可文本。如果某行在应用程序中没有许可文本，则会打开提供商的条款。</string>
     <string name="about_licences_subtitle">此版本中包含的库和数据</string>
     <string name="about_licences_title">开源许可</string>
-    <string name="about_link_copied">链接已复制</string>
     <string name="about_new_settings_none">更新添加的设置在安装后会显示在这里</string>
     <plurals name="about_new_settings_subtitle">
         <item quantity="one">浏览最新更新添加的 %d 个设置</item>
@@ -264,7 +261,6 @@
     <string name="about_share_fdroid_link">分享 F-Droid 链接</string>
     <string name="about_share_github_link">分享 GitHub 链接</string>
     <string name="about_share_play_link">分享 Play 商店链接</string>
-    <string name="about_social_cd">HTG Keyboard 在 %1$s，%2$s</string>
     <string name="about_source_title">源代码</string>
     <string name="about_storage_subtitle">查看应用在您设备上保存的内容并将其删除</string>
     <string name="about_storage_title">存储</string>
@@ -10899,7 +10895,6 @@
     <string name="search_kw_about">版本、更新、许可、源代码、隐私政策、帮助、支持、错误报告、联系方式</string>
     <string name="search_kw_about_app_language">界面翻译 已翻译 区域设置 显示 UI</string>
     <string name="search_kw_about_diagnostics">日志 logcat 调试 故障排除</string>
-    <string name="search_kw_about_follow">社交媒体 x twitter reddit instagram tiktok 新闻</string>
     <string name="search_kw_about_launcher_name">启动器标签 重命名 抽屉</string>
     <string name="search_kw_about_launcher_shown">隐藏图标 启动器 抽屉 主屏幕</string>
     <string name="search_kw_about_licences">致谢 署名 第三方</string>

@@ -82,7 +82,7 @@ object MapTiles {
         return try {
             connection.connectTimeout = 8000
             connection.readTimeout = 8000
-            connection.setRequestProperty("User-Agent", "WMKeyboard/${BuildConfig.VERSION_NAME} (+https://github.com/wasi-master/wmkeyboard)")
+            connection.setRequestProperty("User-Agent", "HTGKeyboard/${BuildConfig.VERSION_NAME} (+https://github.com/htghuzaifa/HTG-Keyboard)")
             netCall.status = connection.responseCode
             if (connection.responseCode !in 200..299) null else netCall.countIn(connection.inputStream).use { it.readBytes() }
         } catch (t: Throwable) {

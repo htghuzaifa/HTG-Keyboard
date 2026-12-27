@@ -155,8 +155,6 @@
     <string name="about_email_developer_title">Poslat e-mail vývojáři</string>
     <string name="about_feedback_body">Problém je lepší první volba. Někdo jiný může mít stejný problém. E-mail je také dobrý, pokud je vaše hlášení soukromé. V obou případech pošlete se svým hlášením i výše uvedený text diagnostiky. Říká, o jaký build a zařízení se jedná, a nikdy neobsahuje text, který jste napsali.</string>
     <string name="about_feedback_title">Zpětná vazba</string>
-    <string name="about_follow_subtitle">Tipy, nové funkce a krátká videa</string>
-    <string name="about_follow_title">Sledovat HTG Keyboard</string>
     <string name="about_free_software_body">HTG Keyboard je svobodný software. Můžete jej používat, měnit a poskytovat dalším lidem. Musíte u něj zachovat oznámení o autorských právech a text licence.</string>
     <string name="about_launcher_name_info">Toto změní pouze název pod ikonou v seznamu aplikací a na domovské obrazovce. Všude jinde, například v nastavení aplikací systému Android, v seznamu klávesnic a v obchodech s aplikacemi, si aplikace ponechá svůj plný název. Pokud jste aplikaci otevřeli z její ikony, tato obrazovka se při změně názvu znovu otevře. Může trvat několik sekund, než váš spouštěč zobrazí nový název. Pokud ikona z domovské obrazovky zmizí, přidejte ji znovu ze seznamu aplikací.</string>
     <string name="about_launcher_name_subtitle">Zobrazit pod ikonou aplikace „HTG“ místo „HTG Keyboard“</string>
@@ -170,7 +168,6 @@
     <string name="about_licences_intro_body">Tato obrazovka uvádí komponenty obsažené v tomto sestavení a data, která si aplikace může stáhnout. Stisknutím řádku zobrazíte úplný text licence. Řádek bez textu licence v aplikaci otevře podmínky poskytovatele.</string>
     <string name="about_licences_subtitle">Knihovny a data obsažená v tomto sestavení</string>
     <string name="about_licences_title">Open-source licence</string>
-    <string name="about_link_copied">Odkaz zkopírován</string>
     <string name="about_new_settings_none">Nastavení přidaná aktualizací se zobrazí zde po její instalaci</string>
     <plurals name="about_new_settings_subtitle">
         <item quantity="one">Projděte si %d nastavení, které přidala nejnovější aktualizace</item>
@@ -264,7 +261,6 @@
     <string name="about_share_fdroid_link">Sdílet odkaz na F-Droid</string>
     <string name="about_share_github_link">Sdílet odkaz na GitHub</string>
     <string name="about_share_play_link">Sdílet odkaz na Obchod Play</string>
-    <string name="about_social_cd">HTG Keyboard na %1$s, %2$s</string>
     <string name="about_source_title">Zdrojový kód</string>
     <string name="about_storage_subtitle">Podívejte se, co aplikace uchovává ve vašem zařízení, a smažte to</string>
     <string name="about_storage_title">Úložiště</string>
@@ -10903,7 +10899,6 @@
     <string name="search_kw_about">verze, aktualizace, licence, zdrojový kód, zásady ochrany osobních údajů, nápověda, podpora, nahlášení chyby, kontakt</string>
     <string name="search_kw_about_app_language">překlad rozhraní přeloženo národní prostředí zobrazení uživatelské rozhraní</string>
     <string name="search_kw_about_diagnostics">log logcat ladění řešení problémů</string>
-    <string name="search_kw_about_follow">sociální média x twitter reddit instagram tiktok zprávy</string>
     <string name="search_kw_about_launcher_name">přejmenování štítku spouštěče šuplík</string>
     <string name="search_kw_about_launcher_shown">skrýt ikonu spouštěče v šuplíku aplikací na domovské obrazovce</string>
     <string name="search_kw_about_licences">kredity přiřazení třetí strana</string>

@@ -155,8 +155,6 @@
     <string name="about_email_developer_title">Saada arendajale e-kiri</string>
     <string name="about_feedback_body">Probleemist teatamine on parem esimene valik. Teisel inimesel võib olla sama probleem. E-kiri on samuti hea, kui teie aruanne on privaatne. Mõlemal juhul lisage aruandele ülaltoodud diagnostikatekst. See näitab, milline versioon ja seade on kasutusel, ning see ei sisalda kunagi teie sisestatud teksti.</string>
     <string name="about_feedback_title">Tagasiside</string>
-    <string name="about_follow_subtitle">Nõuanded, uued funktsioonid ja lühivideod</string>
-    <string name="about_follow_title">Jälgi HTG klaviatuuri</string>
     <string name="about_free_software_body">HTG Keyboard on vaba tarkvara. Võite seda kasutada, muuta ja teistele jagada. Peate säilitama autoriõiguse teatise ja litsentsi teksti.</string>
     <string name="about_launcher_name_info">See muudab ainult ikooni all olevat nime rakenduste menüüs ja avaekraanil. Kõikjal mujal, näiteks Androidi rakenduste seadetes, klaviatuuride loendis ja rakenduste poodides, säilitab rakendus oma täisnime. Kui avasite rakenduse selle ikooni kaudu, avaneb see kuva nime muutmisel uuesti. Käivitusprogrammil võib uue nime kuvamiseks kuluda mõni sekund. Kui ikoon avaekraanilt kaob, lisage see rakenduste menüüst uuesti.</string>
     <string name="about_launcher_name_subtitle">Kuva rakenduse ikooni all \"HTG\", mitte \"HTG Keyboard\"</string>
@@ -170,7 +168,6 @@
     <string name="about_licences_intro_body">See kuva loetleb selle järgu komponendid ja andmed, mida rakendus saab alla laadida. Vajutage reale, et lugeda selle täielikku litsentsiteksti. Rida, millel rakenduses litsentsiteksti pole, avab teenusepakkuja tingimused.</string>
     <string name="about_licences_subtitle">Selle versiooni teegid ja andmed</string>
     <string name="about_licences_title">Avatud lähtekoodiga litsentsid</string>
-    <string name="about_link_copied">Link kopeeritud</string>
     <string name="about_new_settings_none">Värskendusega lisatud seaded ilmuvad siia pärast installimist</string>
     <plurals name="about_new_settings_subtitle">
         <item quantity="one">Tutvu viimase värskendusega lisatud %d seadega</item>
@@ -264,7 +261,6 @@
     <string name="about_share_fdroid_link">Jaga F-Droidi linki</string>
     <string name="about_share_github_link">Jaga GitHubi linki</string>
     <string name="about_share_play_link">Jaga Play poe linki</string>
-    <string name="about_social_cd">HTG Keyboard platvormil %1$s, %2$s</string>
     <string name="about_source_title">Lähtekood</string>
     <string name="about_storage_subtitle">Vaata, mida rakendus sinu seadmes hoiab, ja kustuta see</string>
     <string name="about_storage_title">Salvestusruum</string>
@@ -10899,7 +10895,6 @@
     <string name="search_kw_about">versioon, värskendus, litsents, lähtekood, privaatsuspoliitika, abi, tugi, veateade, kontakt</string>
     <string name="search_kw_about_app_language">liidese tõlge tõlgitud lokaat kuva kasutajaliides</string>
     <string name="search_kw_about_diagnostics">logi logcat silumine tõrkeotsing</string>
-    <string name="search_kw_about_follow">sotsiaalmeedia x twitter reddit instagram tiktok uudised</string>
     <string name="search_kw_about_launcher_name">käivitaja sildi ümbernimetamise sahtel</string>
     <string name="search_kw_about_launcher_shown">peida ikooni käivitaja rakenduste sahtli avaekraan</string>
     <string name="search_kw_about_licences">krediidid omistamine kolmas osapool</string>

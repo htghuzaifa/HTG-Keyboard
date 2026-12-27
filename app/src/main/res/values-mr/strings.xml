@@ -155,8 +155,6 @@
     <string name="about_email_developer_title">डेव्हलपरला ईमेल करा</string>
     <string name="about_feedback_body">समस्या कळवणे हा पहिला उत्तम पर्याय आहे. दुसऱ्या व्यक्तीलाही तीच समस्या असू शकते. जर तुमचा अहवाल खाजगी असेल तर ईमेल करणे देखील चांगले आहे. दोन्ही प्रकरणांमध्ये, तुमच्या अहवालासह वरील डायग्नोस्टिक्स मजकूर पाठवा. हे कोणते बिल्ड आणि कोणते डिव्हाइस आहे हे सांगते आणि त्यात तुम्ही टाइप केलेला मजकूर कधीही नसतो.</string>
     <string name="about_feedback_title">अभिप्राय</string>
-    <string name="about_follow_subtitle">टिप्स, नवीन फीचर्स आणि छोटे व्हिडिओ</string>
-    <string name="about_follow_title">HTG कीबोर्ड फॉलो करा</string>
     <string name="about_free_software_body">HTG कीबोर्ड हे मोफत सॉफ्टवेअर आहे. तुम्ही ते वापरू शकता, बदलू शकता आणि इतर लोकांना देऊ शकता. तुम्ही कॉपीराइट सूचना आणि परवाना मजकूर त्यासोबत ठेवणे आवश्यक आहे.</string>
     <string name="about_launcher_name_info">हे फक्त तुमच्या ॲप ड्रॉवर आणि होम स्क्रीनवरील आयकॉनच्या खालील नाव बदलते. इतर सर्व ठिकाणी, जसे की अँड्रॉइड ॲप सेटिंग्ज, कीबोर्ड सूची आणि ॲप स्टोअर्समध्ये, ॲप त्याचे पूर्ण नाव कायम ठेवते. जर तुम्ही ॲप त्याच्या आयकॉनवरून उघडले असेल, तर तुम्ही नाव बदलल्यावर ही स्क्रीन पुन्हा उघडते. नवीन नाव दाखवण्यासाठी तुमच्या लाँचरला काही सेकंद लागू शकतात. जर आयकॉन तुमच्या होम स्क्रीनवरून निघून गेला, तर तो ॲप ड्रॉवरमधून पुन्हा जोडा.</string>
     <string name="about_launcher_name_subtitle">ॲप आयकॉनखाली \"HTG Keyboard\" ऐवजी \"HTG\" दाखवा</string>
@@ -170,7 +168,6 @@
     <string name="about_licences_intro_body">ही स्क्रीन या बिल्डमधील घटक आणि ॲप डाउनलोड करू शकणारा डेटा सूचीबद्ध करते. पूर्ण परवाना मजकूर वाचण्यासाठी ओळीवर दाबा. ॲपमध्ये परवाना मजकूर नसलेली ओळ प्रदात्याच्या अटी उघडते.</string>
     <string name="about_licences_subtitle">या बिल्डमधील लायब्ररी आणि डेटा</string>
     <string name="about_licences_title">ओपन-सोर्स परवाने</string>
-    <string name="about_link_copied">लिंक कॉपी केली</string>
     <string name="about_new_settings_none">अपडेट इन्स्टॉल झाल्यानंतर ते जोडलेली सेटिंग्ज येथे दिसतात</string>
     <plurals name="about_new_settings_subtitle">
         <item quantity="one">शेवटच्या अपडेटने जोडलेली %d सेटिंग पहा</item>
@@ -264,7 +261,6 @@
     <string name="about_share_fdroid_link">F-Droid लिंक शेअर करा</string>
     <string name="about_share_github_link">GitHub लिंक शेअर करा</string>
     <string name="about_share_play_link">प्ले स्टोअर लिंक शेअर करा</string>
-    <string name="about_social_cd">%1$s, %2$s वर HTG कीबोर्ड</string>
     <string name="about_source_title">स्त्रोत कोड</string>
     <string name="about_storage_subtitle">ॲप तुमच्या डिव्हाइसवर काय ठेवते ते पहा आणि ते हटवा</string>
     <string name="about_storage_title">स्टोरेज</string>
@@ -10884,7 +10880,6 @@
     <string name="search_kw_about">आवृत्ती, अपडेट, परवाना, स्त्रोत कोड, गोपनीयता धोरण, मदत, समर्थन, बग रिपोर्ट, संपर्क</string>
     <string name="search_kw_about_app_language">इंटरफेस भाषांतर अनुवादित लोकेल डिस्प्ले यूआय</string>
     <string name="search_kw_about_diagnostics">लॉग लॉगकॅट डीबग ट्रबलशूट</string>
-    <string name="search_kw_about_follow">सोशल मीडिया x ट्विटर रेडिट इंस्टाग्राम टिकटॉक बातम्या</string>
     <string name="search_kw_about_launcher_name">लाँचर लेबल रिनेम ड्रॉवर</string>
     <string name="search_kw_about_launcher_shown">आयकॉन लाँचर ड्रॉवर होम स्क्रीन लपवा</string>
     <string name="search_kw_about_licences">क्रेडिट्स ॲट्रिब्युशन थर्ड पार्टी</string>

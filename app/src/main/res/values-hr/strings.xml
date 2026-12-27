@@ -155,8 +155,6 @@
     <string name="about_email_developer_title">Pošaljite e-poštu programeru</string>
     <string name="about_feedback_body">Problem je bolji prvi izbor. Druga osoba može imati isti problem. E-pošta je također dobra ako je vaše izvješće privatno. U oba slučaja, pošaljite dijagnostički tekst iznad uz svoje izvješće. On govori o kojoj se verziji i uređaju radi i nikada ne sadrži tekst koji ste upisali.</string>
     <string name="about_feedback_title">Povratne informacije</string>
-    <string name="about_follow_subtitle">Savjeti, nove značajke i kratki videozapisi</string>
-    <string name="about_follow_title">Pratite HTG tipkovnicu</string>
     <string name="about_free_software_body">HTG Keyboard je besplatan softver. Možete ga koristiti, mijenjati i dijeliti s drugim ljudima. Uz njega morate zadržati obavijest o autorskim pravima i tekst licence.</string>
     <string name="about_launcher_name_info">Ovo mijenja samo naziv ispod ikone, u ladici aplikacija i na početnom zaslonu. Svugdje drugdje, kao što su postavke Android aplikacije, popis tipkovnica i trgovine aplikacija, aplikacija zadržava svoj puni naziv. Ako ste otvorili aplikaciju putem njezine ikone, ovaj se zaslon ponovno otvara kada promijenite naziv. Vašem pokretaču može trebati nekoliko sekundi da prikaže novi naziv. Ako ikona nestane s početnog zaslona, dodajte je ponovno iz ladice aplikacija.</string>
     <string name="about_launcher_name_subtitle">Prikaži \"HTG\" ispod ikone aplikacije, a ne \"HTG Keyboard\"</string>
@@ -170,7 +168,6 @@
     <string name="about_licences_intro_body">Ovaj zaslon navodi komponente unutar ove verzije i podatke koje aplikacija može preuzeti. Pritisnite redak za čitanje punog teksta licence. Redak bez teksta licence u aplikaciji otvara uvjete pružatelja usluge.</string>
     <string name="about_licences_subtitle">Biblioteke i podaci unutar ove verzije</string>
     <string name="about_licences_title">Licence otvorenog koda</string>
-    <string name="about_link_copied">Poveznica kopirana</string>
     <string name="about_new_settings_none">Postavke koje ažuriranje dodaje prikazat će se ovdje nakon instalacije</string>
     <plurals name="about_new_settings_subtitle">
         <item quantity="one">Pregledajte %d postavku dodanu u najnovijem ažuriranju</item>
@@ -264,7 +261,6 @@
     <string name="about_share_fdroid_link">Podijelite F-Droid poveznicu</string>
     <string name="about_share_github_link">Podijeli GitHub poveznicu</string>
     <string name="about_share_play_link">Podijelite poveznicu na Trgovinu Play</string>
-    <string name="about_social_cd">HTG tipkovnica na %1$s, %2$s</string>
     <string name="about_source_title">Izvorni kod</string>
     <string name="about_storage_subtitle">Pogledajte što aplikacija čuva na vašem uređaju i izbrišite to</string>
     <string name="about_storage_title">Pohrana</string>
@@ -10898,7 +10894,6 @@
     <string name="search_kw_about">verzija, ažuriranje, licenca, izvorni kod, pravila o privatnosti, pomoć, podrška, prijava greške, kontakt</string>
     <string name="search_kw_about_app_language">prijevod sučelja lokalizirani jezik prikaz korisničko sučelje</string>
     <string name="search_kw_about_diagnostics">zapis logcat ispravljanje pogrešaka dijagnostika</string>
-    <string name="search_kw_about_follow">društveni mediji x twitter reddit instagram tiktok vijesti</string>
     <string name="search_kw_about_launcher_name">preimenovanje oznake pokretača ladica</string>
     <string name="search_kw_about_launcher_shown">sakrij ikonu pokretača ladice početnog zaslona</string>
     <string name="search_kw_about_licences">zasluge atribucija treća strana</string>

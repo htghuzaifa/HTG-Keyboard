@@ -155,8 +155,6 @@
     <string name="about_email_developer_title">ডেভেলপারকে ইমেল করুন</string>
     <string name="about_feedback_body">একটি সমস্যা রিপোর্ট করা প্রথম ভালো পছন্দ। অন্য কারোও একই সমস্যা থাকতে পারে। আপনার রিপোর্ট ব্যক্তিগত হলে ইমেল করাও ভালো। উভয় ক্ষেত্রেই, আপনার রিপোর্টের সাথে উপরের ডায়াগনস্টিকস টেক্সটটি পাঠান। এটি কোন বিল্ড এবং কোন ডিভাইস তা জানায়, এবং এতে আপনার টাইপ করা কোনো টেক্সট থাকে না।</string>
     <string name="about_feedback_title">ফিডব্যাক</string>
-    <string name="about_follow_subtitle">টিপস, নতুন ফিচার এবং ছোট ভিডিও</string>
-    <string name="about_follow_title">HTG কীবোর্ড অনুসরণ করুন</string>
     <string name="about_free_software_body">HTG কীবোর্ড একটি ফ্রি সফটওয়্যার। আপনি এটি ব্যবহার করতে পারেন, পরিবর্তন করতে পারেন এবং অন্যদের দিতে পারেন। আপনাকে অবশ্যই এর সাথে কপিরাইট নোটিশ এবং লাইসেন্স টেক্সট রাখতে হবে।</string>
     <string name="about_launcher_name_info">এটি শুধুমাত্র আপনার অ্যাপ ড্রয়ার এবং হোম স্ক্রিনে আইকনের নিচের নাম পরিবর্তন করে। অন্য সব জায়গায়, যেমন অ্যান্ড্রয়েড অ্যাপ সেটিংস, কিবোর্ড তালিকা এবং অ্যাপ স্টোরগুলোতে, অ্যাপটি তার পুরো নামই বজায় রাখে। আপনি যদি আইকন থেকে অ্যাপটি খোলেন, তবে নাম পরিবর্তন করলে এই স্ক্রিনটি আবার খুলবে। নতুন নাম দেখাতে আপনার লঞ্চারের কয়েক সেকেন্ড সময় লাগতে পারে। যদি হোম স্ক্রিন থেকে আইকনটি চলে যায়, তবে অ্যাপ ড্রয়ার থেকে এটি আবার যোগ করুন।</string>
     <string name="about_launcher_name_subtitle">\"HTG Keyboard\" নয়, অ্যাপ আইকনের নিচে \"HTG\" দেখান</string>
@@ -170,7 +168,6 @@
     <string name="about_licences_intro_body">এই স্ক্রিনটি এই বিল্ডের ভেতরের উপাদানগুলো এবং অ্যাপটি যে ডেটা ডাউনলোড করতে পারে তার তালিকা দেখায়। সম্পূর্ণ লাইসেন্স টেক্সট পড়তে একটি সারিতে চাপ দিন। অ্যাপে কোনো লাইসেন্স টেক্সট না থাকা সারিটি প্রোভাইডারের শর্তাবলী খুলে দেয়।</string>
     <string name="about_licences_subtitle">এই বিল্ডের ভেতরের লাইব্রেরি এবং ডেটা</string>
     <string name="about_licences_title">ওপেন-সোর্স লাইসেন্স</string>
-    <string name="about_link_copied">লিঙ্ক কপি করা হয়েছে</string>
     <string name="about_new_settings_none">আপডেট ইনস্টল হওয়ার পরে সেটিংসের নতুন পরিবর্তনগুলি এখানে দেখানো হবে</string>
     <plurals name="about_new_settings_subtitle">
         <item quantity="one">সর্বশেষ আপডেটে যোগ করা %dটি সেটিংস দেখে নিন</item>
@@ -264,7 +261,6 @@
     <string name="about_share_fdroid_link">F-Droid লিঙ্কটি শেয়ার করুন</string>
     <string name="about_share_github_link">গিটহাব লিঙ্ক শেয়ার করুন</string>
     <string name="about_share_play_link">প্লে স্টোর লিঙ্ক শেয়ার করুন</string>
-    <string name="about_social_cd">%1$s, %2$s-এ HTG কীবোর্ড</string>
     <string name="about_source_title">সোর্স কোড</string>
     <string name="about_storage_subtitle">অ্যাপটি আপনার ডিভাইসে কী রাখে তা দেখুন এবং মুছে ফেলুন</string>
     <string name="about_storage_title">স্টোরেজ</string>
@@ -10888,7 +10884,6 @@
     <string name="search_kw_about">সংস্করণ, আপডেট, লাইসেন্স, সোর্স কোড, গোপনীয়তা নীতি, সাহায্য, সমর্থন, বাগ রিপোর্ট, যোগাযোগ</string>
     <string name="search_kw_about_app_language">ইন্টারফেস অনুবাদ অনুবাদকৃত লোকেল ডিসপ্লে ইউআই</string>
     <string name="search_kw_about_diagnostics">লগ লগক্যাট ডিবাগ ট্রাবলশুট</string>
-    <string name="search_kw_about_follow">সোশ্যাল মিডিয়া এক্স টুইটার রেডিট ইনস্টাগ্রাম টিকটক নিউজ</string>
     <string name="search_kw_about_launcher_name">লঞ্চার লেবেল রিনেম ড্রয়ার</string>
     <string name="search_kw_about_launcher_shown">আইকন লঞ্চার ড্রয়ার হোম স্ক্রিন লুকান</string>
     <string name="search_kw_about_licences">ক্রেডিট অ্যাট্রিবিউশন থার্ড পার্টি</string>

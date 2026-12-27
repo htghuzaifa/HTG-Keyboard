@@ -155,8 +155,6 @@
     <string name="about_email_developer_title">Geliştiriciye e-posta gönder</string>
     <string name="about_feedback_body">Bir sorun bildirmek için en iyi seçenek bir sorun kaydı oluşturmaktır. Başka bir kullanıcı da aynı sorunu yaşıyor olabilir. Raporunuz gizliyse e-posta da iyi bir seçenektir. Her iki durumda da, raporunuzla birlikte yukarıdaki Tanılama metnini gönderin. Bu metin hangi sürümün ve hangi cihazın kullanıldığını belirtir ve asla yazdığınız metni içermez.</string>
     <string name="about_feedback_title">Geri bildirim</string>
-    <string name="about_follow_subtitle">İpuçları, yeni özellikler ve kısa videolar</string>
-    <string name="about_follow_title">HTG Keyboard\'u Takip Et</string>
     <string name="about_free_software_body">HTG Keyboard özgür bir yazılımdır. Onu kullanabilir, değiştirebilir ve başkalarına verebilirsiniz. Telif hakkı bildirimini ve lisans metnini onunla birlikte saklamanız gerekir.</string>
     <string name="about_launcher_name_info">Bu, yalnızca uygulama çekmecenizde ve ana ekranınızda simgenin altındaki adı değiştirir. Android uygulama ayarları, klavye listesi ve uygulama mağazaları gibi diğer her yerde uygulama tam adını korur. Uygulamayı simgesinden açtıysanız, adı değiştirdiğinizde bu ekran tekrar açılır. Başlatıcınızın yeni adı göstermesi birkaç saniye sürebilir. Simge ana ekranınızdan kaybolursa, uygulama çekmecesinden tekrar ekleyin.</string>
     <string name="about_launcher_name_subtitle">Uygulama simgesinin altında \"HTG Keyboard\" yerine \"HTG\" göster</string>
@@ -170,7 +168,6 @@
     <string name="about_licences_intro_body">Bu ekran, bu derlemedeki bileşenleri ve uygulamanın indirebileceği verileri listeler. Tam lisans metnini okumak için bir satıra basın. Uygulamada lisans metni bulunmayan bir satır, sağlayıcının şartlarını açar.</string>
     <string name="about_licences_subtitle">Bu yapı içindeki kütüphaneler ve veriler</string>
     <string name="about_licences_title">Açık kaynak lisansları</string>
-    <string name="about_link_copied">Bağlantı kopyalandı</string>
     <string name="about_new_settings_none">Bir güncelleme yüklendikten sonra eklenen yeni ayarlar burada görünür</string>
     <plurals name="about_new_settings_subtitle">
         <item quantity="one">En son güncellemenin eklediği %d ayarı inceleyin</item>
@@ -264,7 +261,6 @@
     <string name="about_share_fdroid_link">F-Droid bağlantısını paylaş</string>
     <string name="about_share_github_link">GitHub bağlantısını paylaş</string>
     <string name="about_share_play_link">Play Store bağlantısını paylaş</string>
-    <string name="about_social_cd">%1$s üzerinde HTG Klavye, %2$s</string>
     <string name="about_source_title">Kaynak kod</string>
     <string name="about_storage_subtitle">Uygulamanın cihazınızda neleri tuttuğunu görün ve silin</string>
     <string name="about_storage_title">Depolama</string>
@@ -10902,7 +10898,6 @@
     <string name="search_kw_about">sürüm, güncelleme, lisans, kaynak kodu, gizlilik politikası, yardım, destek, hata raporu, iletişim</string>
     <string name="search_kw_about_app_language">arayüz çevirisi tercüme edilen yerel ayar görünüm kullanıcı arayüzü</string>
     <string name="search_kw_about_diagnostics">günlük logcat hata ayıklama sorun giderme</string>
-    <string name="search_kw_about_follow">sosyal medya x twitter reddit instagram tiktok haberler</string>
     <string name="search_kw_about_launcher_name">başlatıcı etiketi yeniden adlandır çekmece</string>
     <string name="search_kw_about_launcher_shown">simge başlatıcı çekmecesini ana ekranı gizle</string>
     <string name="search_kw_about_licences">krediler atıf üçüncü taraf</string>

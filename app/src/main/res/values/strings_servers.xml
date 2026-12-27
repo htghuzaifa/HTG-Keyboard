@@ -95,6 +95,8 @@
 
     <!-- One label per repository. -->
     <string name="servers_repo_data">Language data</string>
+    <!-- The model releases repository on the Servers screen. -->
+    <string name="servers_repo_models">Model downloads</string>
     <string name="servers_repo_addons">Add-on repository</string>
     <string name="servers_repo_sounds">Key sound repository</string>
     <string name="servers_repo_community">Community addon repository</string>

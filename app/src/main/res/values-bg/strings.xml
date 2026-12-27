@@ -155,8 +155,6 @@
     <string name="about_email_developer_title">Изпратете имейл на разработчика</string>
     <string name="about_feedback_body">Проблемът е по-добрият първи избор. Друг човек може да има същия проблем. Имейлът също е добър вариант, ако докладът ви е поверителен. И в двата случая изпратете диагностичния текст по-горе с вашия доклад. Той показва коя е версията на компилацията и устройството, и никога не съдържа текста, който сте въвели.</string>
     <string name="about_feedback_title">Обратна връзка</string>
-    <string name="about_follow_subtitle">Съвети, нови функции и кратки видеоклипове</string>
-    <string name="about_follow_title">Последвайте HTG Keyboard</string>
     <string name="about_free_software_body">HTG Keyboard е свободен софтуер. Можете да го използвате, променяте и предоставяте на други хора. Трябва да запазите бележката за авторските права и текста на лиценза заедно с него.</string>
     <string name="about_launcher_name_info">Това променя само името под иконата в чекмеджето с приложения и на началния екран. Навсякъде другаде, като например в настройките на приложенията на Android, списъка с клавиатури и магазините за приложения, приложението запазва пълното си име. Ако сте отворили приложението от неговата икона, този екран ще се отвори отново, когато промените името. На вашия стартер може да му отнеме няколко секунди, за да покаже новото име. Ако иконата изчезне от началния екран, добавете я отново от чекмеджето с приложения.</string>
     <string name="about_launcher_name_subtitle">Показване на „HTG“ под иконата на приложението, вместо „HTG Keyboard“</string>
@@ -170,7 +168,6 @@
     <string name="about_licences_intro_body">Този екран изброява компонентите в тази компилация и данните, които приложението може да изтегли. Натиснете ред, за да прочетете пълния текст на лиценза. Ред без текст на лиценз в приложението отваря условията на доставчика.</string>
     <string name="about_licences_subtitle">Библиотеките и данните в тази компилация</string>
     <string name="about_licences_title">Лицензи с отворен код</string>
-    <string name="about_link_copied">Връзката е копирана</string>
     <string name="about_new_settings_none">Настройките, добавени с актуализация, се появяват тук след инсталирането ѝ</string>
     <plurals name="about_new_settings_subtitle">
         <item quantity="one">Прегледайте %d настройка, добавена с последната актуализация</item>
@@ -264,7 +261,6 @@
     <string name="about_share_fdroid_link">Споделяне на връзката към F-Droid</string>
     <string name="about_share_github_link">Споделете връзката към GitHub</string>
     <string name="about_share_play_link">Споделяне на връзката към Play Store</string>
-    <string name="about_social_cd">HTG Keyboard в %1$s, %2$s</string>
     <string name="about_source_title">Изходен код</string>
     <string name="about_storage_subtitle">Вижте какво съхранява приложението на вашето устройство и го изтрийте</string>
     <string name="about_storage_title">Съхранение</string>
@@ -10898,7 +10894,6 @@
     <string name="search_kw_about">версия, актуализация, лиценз, изходен код, политика за поверителност, помощ, поддръжка, доклад за грешка, контакт</string>
     <string name="search_kw_about_app_language">интерфейс превод преведен локал дисплей потребителски интерфейс</string>
     <string name="search_kw_about_diagnostics">лог logcat отстраняване на грешки диагностика</string>
-    <string name="search_kw_about_follow">социални медии x twitter reddit instagram tiktok новини</string>
     <string name="search_kw_about_launcher_name">преименуване на етикета на стартера в чекмеджето</string>
     <string name="search_kw_about_launcher_shown">скриване на иконата на стартера в чекмеджето на началния екран</string>
     <string name="search_kw_about_licences">кредити приписване трети страни</string>

@@ -155,8 +155,6 @@
     <string name="about_email_developer_title">Send e-mail til udvikleren</string>
     <string name="about_feedback_body">Et problem er det bedre første valg. En anden person kan have det samme problem. E-mail er også godt, hvis din rapport er privat. I begge tilfælde skal du sende diagnosticeringsteksten ovenfor med din rapport. Den fortæller, hvilken build og hvilken enhed dette er, og den indeholder aldrig den tekst, du har skrevet.</string>
     <string name="about_feedback_title">Feedback</string>
-    <string name="about_follow_subtitle">Tips, nye funktioner og korte videoer</string>
-    <string name="about_follow_title">Følg HTG Keyboard</string>
     <string name="about_free_software_body">HTG Keyboard er fri software. Du kan bruge det, ændre det og give det videre til andre. Du skal beholde copyright-meddelelsen og licensteksten sammen med det.</string>
     <string name="about_launcher_name_info">Dette ændrer kun navnet under ikonet i din app-skuffe og på din startskærm. Alle andre steder, såsom i Android-appindstillinger, tastaturlisten og app-butikkerne, beholder appen sit fulde navn. Hvis du åbnede appen fra dens ikon, åbner denne skærm igen, når du ændrer navnet. Din launcher kan bruge et par sekunder på at vise det nye navn. Hvis ikonet forsvinder fra din startskærm, skal du tilføje det igen fra app-skuffen.</string>
     <string name="about_launcher_name_subtitle">Vis \"HTG\" under app-ikonet i stedet for \"HTG Keyboard\"</string>
@@ -170,7 +168,6 @@
     <string name="about_licences_intro_body">Denne skærm viser komponenterne i denne build og de data, appen kan downloade. Tryk på en række for at læse hele licensteksten. En række uden licenstekst i appen åbner udbyderens vilkår.</string>
     <string name="about_licences_subtitle">Bibliotekerne og dataene i denne build</string>
     <string name="about_licences_title">Open source-licenser</string>
-    <string name="about_link_copied">Link kopieret</string>
     <string name="about_new_settings_none">Indstillinger, som en opdatering tilføjer, vises her, når den er installeret</string>
     <plurals name="about_new_settings_subtitle">
         <item quantity="one">Gennemgå den %d indstilling, som den seneste opdatering tilføjede</item>
@@ -264,7 +261,6 @@
     <string name="about_share_fdroid_link">Del F-Droid-linket</string>
     <string name="about_share_github_link">Del GitHub-linket</string>
     <string name="about_share_play_link">Del Play Butik-linket</string>
-    <string name="about_social_cd">HTG Keyboard på %1$s, %2$s</string>
     <string name="about_source_title">Kildekode</string>
     <string name="about_storage_subtitle">Se hvad appen gemmer på din enhed, og slet det</string>
     <string name="about_storage_title">Lagring</string>
@@ -10901,7 +10897,6 @@
     <string name="search_kw_about">version, opdatering, licens, kildekode, privatlivspolitik, hjælp, support, fejlrapport, kontakt</string>
     <string name="search_kw_about_app_language">brugerfladeoversættelse oversat sprogområde visning brugergrænseflade</string>
     <string name="search_kw_about_diagnostics">log logcat debug fejlfinding</string>
-    <string name="search_kw_about_follow">sociale medier x twitter reddit instagram tiktok nyheder</string>
     <string name="search_kw_about_launcher_name">launcher label rename drawer</string>
     <string name="search_kw_about_launcher_shown">skjul ikon launcher skuffe startskærm</string>
     <string name="search_kw_about_licences">kreditter tilskrivning tredjepart</string>

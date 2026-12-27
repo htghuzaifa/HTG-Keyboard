@@ -155,8 +155,6 @@
     <string name="about_email_developer_title">ส่งอีเมลถึงนักพัฒนา</string>
     <string name="about_feedback_body">การแจ้งปัญหาเป็นทางเลือกแรกที่ดีกว่า เพราะผู้อื่นอาจประสบปัญหาเดียวกัน การส่งอีเมลก็เป็นทางเลือกที่ดีหากรายงานของคุณเป็นเรื่องส่วนตัว ในทั้งสองกรณี โปรดส่งข้อความวินิจฉัยที่อยู่ด้านบนไปพร้อมกับรายงานของคุณ ซึ่งจะระบุว่านี่คือบิลด์และอุปกรณ์ใด และไม่มีข้อความที่คุณพิมพ์ไว้</string>
     <string name="about_feedback_title">คำติชม</string>
-    <string name="about_follow_subtitle">เคล็ดลับ ฟีเจอร์ใหม่ และวิดีโอสั้น</string>
-    <string name="about_follow_title">ติดตาม HTG Keyboard</string>
     <string name="about_free_software_body">HTG Keyboard เป็นซอฟต์แวร์เสรี คุณสามารถใช้งาน แก้ไข และแจกจ่ายให้ผู้อื่นได้ โดยต้องคงประกาศลิขสิทธิ์และข้อความใบอนุญาตไว้ด้วย</string>
     <string name="about_launcher_name_info">การดำเนินการนี้จะเปลี่ยนเฉพาะชื่อใต้ไอคอนในลิ้นชักแอปและบนหน้าจอหลักของคุณเท่านั้น ในส่วนอื่นๆ เช่น การตั้งค่าแอป Android รายการแป้นพิมพ์ และร้านค้าแอป แอปจะยังคงใช้ชื่อเต็มตามเดิม หากคุณเปิดแอปจากไอคอน หน้าจอนี้จะเปิดขึ้นอีกครั้งเมื่อคุณเปลี่ยนชื่อ ตัวเรียกใช้งานของคุณอาจใช้เวลาสักครู่ในการแสดงชื่อใหม่ หากไอคอนหายไปจากหน้าจอหลัก ให้เพิ่มใหม่อีกครั้งจากลิ้นชักแอป</string>
     <string name="about_launcher_name_subtitle">แสดง \"HTG\" ใต้ไอคอนแอป แทนที่จะเป็น \"HTG Keyboard\"</string>
@@ -170,7 +168,6 @@
     <string name="about_licences_intro_body">หน้าจอนี้แสดงรายการส่วนประกอบภายในบิลด์นี้และข้อมูลที่แอปสามารถดาวน์โหลดได้ กดที่แถวเพื่ออ่านข้อความใบอนุญาตฉบับเต็ม แถวที่ไม่มีข้อความใบอนุญาตในแอปจะเปิดข้อกำหนดของผู้ให้บริการ</string>
     <string name="about_licences_subtitle">ไลบรารีและข้อมูลภายในบิลด์นี้</string>
     <string name="about_licences_title">ใบอนุญาตโอเพนซอร์ส</string>
-    <string name="about_link_copied">คัดลอกลิงก์แล้ว</string>
     <string name="about_new_settings_none">การตั้งค่าที่เพิ่มมาจากการอัปเดตจะแสดงที่นี่หลังจากติดตั้งแล้ว</string>
     <plurals name="about_new_settings_subtitle">
         <item quantity="one">ดูการตั้งค่า %d รายการที่เพิ่มเข้ามาในการอัปเดตล่าสุด</item>
@@ -264,7 +261,6 @@
     <string name="about_share_fdroid_link">แชร์ลิงก์ F-Droid</string>
     <string name="about_share_github_link">แชร์ลิงก์ GitHub</string>
     <string name="about_share_play_link">แชร์ลิงก์ Play Store</string>
-    <string name="about_social_cd">HTG Keyboard บน %1$s, %2$s</string>
     <string name="about_source_title">ซอร์สโค้ด</string>
     <string name="about_storage_subtitle">ดูว่าแอปเก็บอะไรไว้ในอุปกรณ์ของคุณ และลบออกได้</string>
     <string name="about_storage_title">พื้นที่เก็บข้อมูล</string>
@@ -10897,7 +10893,6 @@
     <string name="search_kw_about">เวอร์ชัน, อัปเดต, ใบอนุญาต, ซอร์สโค้ด, นโยบายความเป็นส่วนตัว, ความช่วยเหลือ, การสนับสนุน, รายงานข้อผิดพลาด, ติดต่อ</string>
     <string name="search_kw_about_app_language">การแปลอินเทอร์เฟซ ภาษาที่แปล การแสดงผลภาษา UI</string>
     <string name="search_kw_about_diagnostics">บันทึก logcat ดีบั๊ก แก้ไขปัญหา</string>
-    <string name="search_kw_about_follow">โซเชียลมีเดีย x twitter reddit instagram tiktok ข่าวสาร</string>
     <string name="search_kw_about_launcher_name">เปลี่ยนชื่อป้ายกำกับตัวเรียกใช้งานในลิ้นชัก</string>
     <string name="search_kw_about_launcher_shown">ซ่อนไอคอนตัวเรียกใช้งานในหน้าจอหลัก</string>
     <string name="search_kw_about_licences">เครดิต การให้สิทธิ์ บุคคลที่สาม</string>

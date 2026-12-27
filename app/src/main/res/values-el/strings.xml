@@ -155,8 +155,6 @@
     <string name="about_email_developer_title">Στείλτε email στον προγραμματιστή</string>
     <string name="about_feedback_body">Ένα πρόβλημα είναι η καλύτερη πρώτη επιλογή. Κάποιος άλλος μπορεί να έχει το ίδιο θέμα. Το email είναι επίσης καλό αν η αναφορά σας είναι ιδιωτική. Και στις δύο περιπτώσεις, στείλτε το κείμενο διαγνωστικών στοιχείων που βρίσκεται παραπάνω μαζί με την αναφορά σας. Αναφέρει ποια έκδοση και ποια συσκευή είναι αυτή και δεν περιέχει ποτέ το κείμενο που πληκτρολογήσατε.</string>
     <string name="about_feedback_title">Ανάδραση</string>
-    <string name="about_follow_subtitle">Συμβουλές, νέες δυνατότητες και σύντομα βίντεο</string>
-    <string name="about_follow_title">Ακολουθήστε το HTG Keyboard</string>
     <string name="about_free_software_body">Το HTG Keyboard είναι ελεύθερο λογισμικό. Μπορείτε να το χρησιμοποιήσετε, να το αλλάξετε και να το δώσετε σε άλλους ανθρώπους. Πρέπει να διατηρήσετε την ειδοποίηση πνευματικών δικαιωμάτων και το κείμενο της άδειας μαζί του.</string>
     <string name="about_launcher_name_info">Αυτό αλλάζει μόνο το όνομα κάτω από το εικονίδιο, στο συρτάρι εφαρμογών και στην αρχική οθόνη σας. Οπουδήποτε αλλού, όπως στις ρυθμίσεις εφαρμογών Android, στη λίστα πληκτρολογίων και στα καταστήματα εφαρμογών, η εφαρμογή διατηρεί το πλήρες όνομά της. Αν ανοίξατε την εφαρμογή από το εικονίδιό της, αυτή η οθόνη ανοίγει ξανά όταν αλλάζετε το όνομα. Ο εκκινητής σας μπορεί να χρειαστεί μερικά δευτερόλεπτα για να εμφανίσει το νέο όνομα. Αν το εικονίδιο εξαφανιστεί από την αρχική οθόνη, προσθέστε το ξανά από το συρτάρι εφαρμογών.</string>
     <string name="about_launcher_name_subtitle">Εμφάνιση \"HTG\" κάτω από το εικονίδιο της εφαρμογής, όχι \"HTG Keyboard\"</string>
@@ -170,7 +168,6 @@
     <string name="about_licences_intro_body">Αυτή η οθόνη παραθέτει τα στοιχεία που περιλαμβάνονται σε αυτήν την έκδοση και τα δεδομένα που μπορεί να κατεβάσει η εφαρμογή. Πατήστε μια σειρά για να διαβάσετε το πλήρες κείμενο της άδειας χρήσης. Μια σειρά χωρίς κείμενο άδειας χρήσης στην εφαρμογή ανοίγει τους όρους του παρόχου.</string>
     <string name="about_licences_subtitle">Οι βιβλιοθήκες και τα δεδομένα μέσα σε αυτή την έκδοση</string>
     <string name="about_licences_title">Άδειες ανοιχτού κώδικα</string>
-    <string name="about_link_copied">Ο σύνδεσμος αντιγράφηκε</string>
     <string name="about_new_settings_none">Οι ρυθμίσεις που προσθέτει μια ενημέρωση εμφανίζονται εδώ μετά την εγκατάστασή της</string>
     <plurals name="about_new_settings_subtitle">
         <item quantity="one">Δείτε τη %d ρύθμιση που προστέθηκε στην τελευταία ενημέρωση</item>
@@ -264,7 +261,6 @@
     <string name="about_share_fdroid_link">Κοινοποίηση του συνδέσμου F-Droid</string>
     <string name="about_share_github_link">Κοινοποίηση του συνδέσμου GitHub</string>
     <string name="about_share_play_link">Κοινοποίηση του συνδέσμου του Play Store</string>
-    <string name="about_social_cd">Πληκτρολόγιο HTG στο %1$s, %2$s</string>
     <string name="about_source_title">Πηγαίος κώδικας</string>
     <string name="about_storage_subtitle">Δείτε τι διατηρεί η εφαρμογή στη συσκευή σας και διαγράψτε το</string>
     <string name="about_storage_title">Αποθηκευτικός χώρος</string>
@@ -10900,7 +10896,6 @@
     <string name="search_kw_about">έκδοση, ενημέρωση, άδεια, πηγαίος κώδικας, πολιτική απορρήτου, βοήθεια, υποστήριξη, αναφορά σφάλματος, επικοινωνία</string>
     <string name="search_kw_about_app_language">μετάφραση διεπαφής μεταφρασμένη τοπική ρύθμιση εμφάνιση ui</string>
     <string name="search_kw_about_diagnostics">log logcat debug αντιμετώπιση προβλημάτων</string>
-    <string name="search_kw_about_follow">κοινωνικά δίκτυα x twitter reddit instagram tiktok ειδήσεις</string>
     <string name="search_kw_about_launcher_name">μετονομασία ετικέτας εκκινητή συρτάρι εφαρμογών</string>
     <string name="search_kw_about_launcher_shown">απόκρυψη εικονιδίου εκκινητή συρτάρι αρχική οθόνη</string>
     <string name="search_kw_about_licences">πιστώσεις απόδοση τρίτου μέρους</string>

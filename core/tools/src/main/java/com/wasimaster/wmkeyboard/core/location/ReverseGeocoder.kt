@@ -102,7 +102,7 @@ object ReverseGeocoder {
         }
     }
 
-    private val USER_AGENT = "WMKeyboard/${BuildConfig.VERSION_NAME} (+https://github.com/wasi-master/wmkeyboard)"
+    private val USER_AGENT = "HTGKeyboard/${BuildConfig.VERSION_NAME} (+https://github.com/htghuzaifa/HTG-Keyboard)"
 
     /** The short form of one `/reverse` answer, or null when it found nothing. */
     internal fun parse(body: String, precision: LocationPrecision): String? {

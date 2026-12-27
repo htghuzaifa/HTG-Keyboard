@@ -155,8 +155,6 @@
     <string name="about_email_developer_title">Lähetä sähköpostia kehittäjälle</string>
     <string name="about_feedback_body">Ongelma on parempi ensimmäinen valinta. Toisella henkilöllä voi olla sama ongelma. Sähköposti on myös hyvä, jos raporttisi on yksityinen. Lähetä molemmissa tapauksissa yllä oleva diagnostiikkateksti raporttisi mukana. Se kertoo, mikä koontiversio ja laite on kyseessä, eikä se koskaan sisällä kirjoittamaasi tekstiä.</string>
     <string name="about_feedback_title">Palaute</string>
-    <string name="about_follow_subtitle">Vinkkejä, uusia ominaisuuksia ja lyhyitä videoita</string>
-    <string name="about_follow_title">Seuraa HTG Keyboardia</string>
     <string name="about_free_software_body">HTG Keyboard on vapaa ohjelmisto. Voit käyttää sitä, muuttaa sitä ja antaa sen muille ihmisille. Sinun on säilytettävä tekijänoikeusilmoitus ja lisenssiteksti sen mukana.</string>
     <string name="about_launcher_name_info">Tämä muuttaa vain kuvakkeen alla olevan nimen sovellusvalikossa ja aloitusnäytössä. Kaikkialla muualla, kuten Androidin sovellusasetuksissa, näppäimistöluettelossa ja sovelluskaupoissa, sovellus säilyttää koko nimensä. Jos avasit sovelluksen sen kuvakkeesta, tämä näyttö avautuu uudelleen, kun muutat nimeä. Käynnistimellä voi kestää muutama sekunti uuden nimen näyttämisessä. Jos kuvake katoaa aloitusnäytöltä, lisää se uudelleen sovellusvalikosta.</string>
     <string name="about_launcher_name_subtitle">Näytä \"HTG\" sovelluskuvakkeen alla, ei \"HTG Keyboard\"</string>
@@ -170,7 +168,6 @@
     <string name="about_licences_intro_body">Tämä näyttö luettelee tämän koontiversion sisältämät komponentit ja tiedot, jotka sovellus voi ladata. Paina riviä lukeaksesi sen koko lisenssitekstin. Rivi, jolla ei ole lisenssitekstiä sovelluksessa, avaa palveluntarjoajan ehdot.</string>
     <string name="about_licences_subtitle">Tämän koontiversion sisältämät kirjastot ja tiedot</string>
     <string name="about_licences_title">Avoimen lähdekoodin lisenssit</string>
-    <string name="about_link_copied">Linkki kopioitu</string>
     <string name="about_new_settings_none">Päivityksen lisäämät asetukset näkyvät täällä asennuksen jälkeen</string>
     <plurals name="about_new_settings_subtitle">
         <item quantity="one">Tutustu uusimman päivityksen lisäämään %d asetukseen</item>
@@ -264,7 +261,6 @@
     <string name="about_share_fdroid_link">Jaa F-Droid-linkki</string>
     <string name="about_share_github_link">Jaa GitHub-linkki</string>
     <string name="about_share_play_link">Jaa Play Kaupan linkki</string>
-    <string name="about_social_cd">HTG-näppäimistö palvelussa %1$s, %2$s</string>
     <string name="about_source_title">Lähdekoodi</string>
     <string name="about_storage_subtitle">Katso, mitä sovellus säilyttää laitteellasi, ja poista se</string>
     <string name="about_storage_title">Tallennustila</string>
@@ -10899,7 +10895,6 @@
     <string name="search_kw_about">versio, päivitys, lisenssi, lähdekoodi, tietosuojakäytäntö, ohje, tuki, virheraportti, yhteystiedot</string>
     <string name="search_kw_about_app_language">käyttöliittymän käännös käännetty kieli näyttö ui</string>
     <string name="search_kw_about_diagnostics">loki logcat virheenkorjaus vianmääritys</string>
-    <string name="search_kw_about_follow">sosiaalinen media x twitter reddit instagram tiktok uutiset</string>
     <string name="search_kw_about_launcher_name">käynnistimen nimi nimeä uudelleen laatikko</string>
     <string name="search_kw_about_launcher_shown">piilota kuvake käynnistin laatikko aloitusnäyttö</string>
     <string name="search_kw_about_licences">tekijätiedot attribuutio kolmas osapuoli</string>

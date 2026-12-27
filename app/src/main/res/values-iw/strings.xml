@@ -155,8 +155,6 @@
     <string name="about_email_developer_title">שלח אימייל למפתח</string>
     <string name="about_feedback_body">דיווח על בעיה הוא הבחירה הראשונה הטובה יותר. ייתכן שלאדם אחר תהיה אותה בעיה. דוא\"ל הוא גם אפשרות טובה אם הדיווח שלך פרטי. בשני המקרים, שלח את טקסט האבחון שלמעלה עם הדיווח שלך. הוא מציין איזו גרסה ואיזה מכשיר זה, והוא לעולם לא מכיל את הטקסט שהקלדת.</string>
     <string name="about_feedback_title">משוב</string>
-    <string name="about_follow_subtitle">טיפים, תכונות חדשות וסרטונים קצרים</string>
-    <string name="about_follow_title">עקוב אחר HTG Keyboard</string>
     <string name="about_free_software_body">HTG Keyboard היא תוכנה חופשית. באפשרותך להשתמש בה, לשנות אותה ולהפיץ אותה לאחרים. עליך לשמור על הודעת זכויות היוצרים ועל טקסט הרישיון המצורפים אליה.</string>
     <string name="about_launcher_name_info">זה משנה רק את השם מתחת לאייקון, במגירת האפליקציות ובמסך הבית שלך. בכל מקום אחר, כמו בהגדרות האפליקציות של אנדרואיד, ברשימת המקלדות ובחנויות האפליקציות, האפליקציה שומרת על שמה המלא. אם פתחת את האפליקציה מהאייקון שלה, מסך זה ייפתח שוב כשתשנה את השם. למשגר שלך עשויות לקחת כמה שניות להציג את השם החדש. אם האייקון נעלם ממסך הבית, הוסף אותו שוב ממגירת האפליקציות.</string>
     <string name="about_launcher_name_subtitle">הצג \"HTG\" מתחת לאייקון האפליקציה, לא \"HTG Keyboard\"</string>
@@ -170,7 +168,6 @@
     <string name="about_licences_intro_body">מסך זה מפרט את הרכיבים בתוך גרסה זו ואת הנתונים שהאפליקציה יכולה להוריד. לחץ על שורה כדי לקרוא את טקסט הרישיון המלא שלה. שורה ללא טקסט רישיון באפליקציה פותחת את התנאים של הספק.</string>
     <string name="about_licences_subtitle">הספריות והנתונים בתוך גרסה זו</string>
     <string name="about_licences_title">רישיונות קוד פתוח</string>
-    <string name="about_link_copied">הקישור הועתק</string>
     <plurals name="about_new_settings_subtitle">
         <item quantity="one">סקור את ההגדרה ה-%d שנוספה בעדכון האחרון</item>
         <item quantity="other">סקור את %d ההגדרות שנוספו בעדכון האחרון</item>
@@ -263,7 +260,6 @@
     <string name="about_share_fdroid_link">שתף את הקישור ל-F-Droid</string>
     <string name="about_share_github_link">שתף את הקישור ל-GitHub</string>
     <string name="about_share_play_link">שתף את הקישור לחנות Play</string>
-    <string name="about_social_cd">מקלדת HTG ב-%1$s, %2$s</string>
     <string name="about_source_title">קוד מקור</string>
     <string name="about_storage_subtitle">ראה מה האפליקציה שומרת במכשיר שלך, ומחק זאת</string>
     <string name="about_storage_title">אחסון</string>
@@ -10863,7 +10859,6 @@
     <string name="search_kw_about">גרסה, עדכון, רישיון, קוד מקור, מדיניות פרטיות, עזרה, תמיכה, דיווח על באגים, יצירת קשר</string>
     <string name="search_kw_about_app_language">תרגום ממשק, תרגום, שפה, תצוגה, ממשק משתמש</string>
     <string name="search_kw_about_diagnostics">יומן logcat ניפוי שגיאות פתרון בעיות</string>
-    <string name="search_kw_about_follow">מדיה חברתית x טוויטר רדיט אינסטגרם טיקטוק חדשות</string>
     <string name="search_kw_about_launcher_name">שינוי שם תווית משגר במגירה</string>
     <string name="search_kw_about_launcher_shown">הסתר סמל מגירת משגר מסך הבית</string>
     <string name="search_kw_about_licences">קרדיטים ייחוס צד שלישי</string>

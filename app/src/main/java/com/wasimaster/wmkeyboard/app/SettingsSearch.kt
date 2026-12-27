@@ -3605,7 +3605,6 @@ private fun SearchStrings.otherRows(): List<SettingsSearchEntry> {
         about(R.string.feedback_screenshot_title, R.string.feedback_screenshot_subtitle),
         about(R.string.feedback_telegram_route_title),
         about(R.string.about_telegram_title, R.string.about_telegram_subtitle),
-        about(R.string.about_follow_title, R.string.about_follow_subtitle),
         about(R.string.settings_depth_title, R.string.settings_depth_subtitle),
         about(R.string.settings_hidden_rows_title, R.string.settings_hidden_rows_subtitle),
         about(R.string.settings_switched_off_rows_title, R.string.settings_switched_off_rows_subtitle),

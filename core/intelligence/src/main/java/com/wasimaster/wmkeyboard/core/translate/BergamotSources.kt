@@ -23,17 +23,17 @@ import java.io.IOException
  */
 object BergamotSources {
 
-    /** The data repository's release that mirrors Mozilla's files. */
+    /** The model repository's release that mirrors Mozilla's files. */
     const val RELEASE_TAG = "translations"
 
     /** [file]'s asset in the mirror release: its download's SHA-256, then its name. */
     fun assetName(file: BergamotCatalog.File): String = "${file.sha256}-${file.name}.zst"
 
     /**
-     * [file] in the data repository's mirror, or null when [repo] is not on
+     * [file] in the model repository's mirror, or null when [repo] is not on
      * GitHub (a server the user set on the F-Droid build may have no releases).
      */
-    fun mirrorUrl(file: BergamotCatalog.File, repo: RepoLocation = ServiceEndpoints.repo(ServiceRepo.DATA)): String? {
+    fun mirrorUrl(file: BergamotCatalog.File, repo: RepoLocation = ServiceEndpoints.repo(ServiceRepo.MODELS)): String? {
         if (repo.forge != GitForge.GITHUB || !repo.isComplete) return null
         val host = repo.host.trim().removePrefix("https://").removePrefix("http://").trim('/')
         val owner = repo.owner.trim().trim('/')
@@ -42,7 +42,7 @@ object BergamotSources {
     }
 
     /** Where the app downloads [file] from, in the order it tries them: Mozilla, then the mirror. */
-    fun downloadUrls(file: BergamotCatalog.File, repo: RepoLocation = ServiceEndpoints.repo(ServiceRepo.DATA)): List<String> =
+    fun downloadUrls(file: BergamotCatalog.File, repo: RepoLocation = ServiceEndpoints.repo(ServiceRepo.MODELS)): List<String> =
         listOfNotNull(file.url, mirrorUrl(file, repo))
 
     /**
@@ -50,7 +50,7 @@ object BergamotSources {
      * browser on this phone or another: the mirror, which every browser gets,
      * or Mozilla's own where there is no mirror.
      */
-    fun browserUrl(file: BergamotCatalog.File, repo: RepoLocation = ServiceEndpoints.repo(ServiceRepo.DATA)): String =
+    fun browserUrl(file: BergamotCatalog.File, repo: RepoLocation = ServiceEndpoints.repo(ServiceRepo.MODELS)): String =
         mirrorUrl(file, repo) ?: file.url
 
     /**

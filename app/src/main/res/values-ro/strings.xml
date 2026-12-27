@@ -155,8 +155,6 @@
     <string name="about_email_developer_title">Trimite un e-mail dezvoltatorului</string>
     <string name="about_feedback_body">O problemă este prima alegere mai bună. O altă persoană poate avea aceeași problemă. E-mailul este, de asemenea, o opțiune bună dacă raportul tău este privat. În ambele cazuri, trimite textul de diagnosticare de mai sus împreună cu raportul tău. Acesta indică versiunea și dispozitivul utilizat și nu conține niciodată textul pe care l-ai tastat.</string>
     <string name="about_feedback_title">Feedback</string>
-    <string name="about_follow_subtitle">Sfaturi, funcții noi și videoclipuri scurte</string>
-    <string name="about_follow_title">Urmărește HTG Keyboard</string>
     <string name="about_free_software_body">HTG Keyboard este software liber. Îl poți folosi, modifica și oferi altor persoane. Trebuie să păstrezi notificarea privind drepturile de autor și textul licenței împreună cu acesta.</string>
     <string name="about_launcher_name_info">Aceasta schimbă doar numele de sub pictogramă, în sertarul de aplicații și pe ecranul de pornire. Peste tot în altă parte, cum ar fi în setările aplicațiilor Android, lista de tastaturi și magazinele de aplicații, aplicația își păstrează numele complet. Dacă ați deschis aplicația din pictograma sa, acest ecran se deschide din nou când schimbați numele. Lansatorul poate avea nevoie de câteva secunde pentru a afișa noul nume. Dacă pictograma dispare de pe ecranul de pornire, adăugați-o din nou din sertarul de aplicații.</string>
     <string name="about_launcher_name_subtitle">Afișează \"HTG\" sub pictograma aplicației, nu \"HTG Keyboard\"</string>
@@ -170,7 +168,6 @@
     <string name="about_licences_intro_body">Acest ecran listează componentele din această versiune și datele pe care aplicația le poate descărca. Apăsați pe un rând pentru a citi textul complet al licenței. Un rând fără text de licență în aplicație deschide termenii furnizorului.</string>
     <string name="about_licences_subtitle">Bibliotecile și datele din această versiune</string>
     <string name="about_licences_title">Licențe open-source</string>
-    <string name="about_link_copied">Link copiat</string>
     <string name="about_new_settings_none">Setările adăugate de o actualizare vor apărea aici după instalare</string>
     <plurals name="about_new_settings_subtitle">
         <item quantity="one">Parcurge cea %d setare adăugată de cea mai recentă actualizare</item>
@@ -264,7 +261,6 @@
     <string name="about_share_fdroid_link">Distribuie link-ul F-Droid</string>
     <string name="about_share_github_link">Distribuie link-ul GitHub</string>
     <string name="about_share_play_link">Distribuie linkul din Play Store</string>
-    <string name="about_social_cd">Tastatura HTG pe %1$s, %2$s</string>
     <string name="about_source_title">Cod sursă</string>
     <string name="about_storage_subtitle">Vezi ce păstrează aplicația pe dispozitivul tău și șterge</string>
     <string name="about_storage_title">Stocare</string>
@@ -10894,7 +10890,6 @@
     <string name="search_kw_about">versiune, actualizare, licență, cod sursă, politică de confidențialitate, ajutor, asistență, raportare erori, contact</string>
     <string name="search_kw_about_app_language">traducere interfață tradus localitate afișare ui</string>
     <string name="search_kw_about_diagnostics">log logcat depanare diagnosticare</string>
-    <string name="search_kw_about_follow">social media x twitter reddit instagram tiktok știri</string>
     <string name="search_kw_about_launcher_name">redenumire etichetă lansator sertar</string>
     <string name="search_kw_about_launcher_shown">ascunde pictograma lansatorului sertar ecran principal</string>
     <string name="search_kw_about_licences">credite atribuire terță parte</string>

@@ -21,20 +21,23 @@
   <a href="#features">Features</a> ·
   <a href="#install">Install</a> ·
   <a href="#build-it-yourself">Build</a> ·
-  <a href="#credits">Credits</a>
+  <a href="#acknowledgements">Acknowledgements</a>
 </p>
 
 ---
 
-> ## Credit where it is due
+> ## **Acknowledgements**
 >
-> **HTG Keyboard is a fork of [WM Keyboard](https://github.com/wasi-master/wmkeyboard), created by
-> [Wasi Master](https://github.com/wasi-master).** Every feature, every layout, every dictionary and
-> the whole typing engine were built by them — this repository carries that work forward under a new
-> name, with updates served from here. Wasi Master's MIT notice and copyright line are kept
-> intact in [LICENSE](LICENSE) and in the app's About screen, and the fork carries the work
-> forward under the AGPL-3.0. If you like this keyboard, the credit
-> is theirs.
+> ### **Built on the work of [Wasi Master](https://github.com/wasi-master)**
+>
+> **HTG Keyboard** is a fork of **[WM Keyboard](https://github.com/wasi-master/wmkeyboard)**, created by
+> **[Wasi Master](https://github.com/wasi-master)**. **Every feature, every layout, every dictionary and
+> the whole typing engine were built by them.** This repository carries that work forward under a new
+> name, with updates served from here.
+>
+> **Wasi Master's MIT notice and copyright line are preserved intact in [NOTICE](NOTICE) and in the
+> app's About screen. The fork is licensed under the AGPL-3.0.** If you like this keyboard,
+> the credit is theirs.
 
 ---
 
@@ -94,12 +97,15 @@ Bug reports and feature requests: [issues](https://github.com/htghuzaifa/HTG-Key
 Questions and ideas: [discussions](https://github.com/htghuzaifa/HTG-Keyboard/discussions).
 For code, run `./gradlew unitTests` before opening a PR.
 
-## Credits
+## Acknowledgements
 
-- **[Wasi Master](https://github.com/wasi-master)** — the original creator and author of
-  [WM Keyboard](https://github.com/wasi-master/wmkeyboard), of which this project is a fork.
-  The app, the docs site and the [data repository](https://github.com/wasi-master/wmkeyboard-data)
-  are their work.
+We stand on the work of others, and we say so plainly:
+
+- **[Wasi Master](https://github.com/wasi-master)** — **the original creator and author of
+  [WM Keyboard](https://github.com/wasi-master/wmkeyboard)**, of which this project is a fork.
+  **The app, the docs site and the [data repository](https://github.com/wasi-master/wmkeyboard-data)
+  are their work.** This fork exists because of that work, and the credit for everything the
+  keyboard does belongs first to them.
 - The many open source projects the keyboard builds on: [Harper](https://github.com/Automattic/harper),
   [whisper.cpp](https://github.com/ggml-org/whisper.cpp), [llama.cpp](https://github.com/ggml-org/llama.cpp),
   [Bergamot](https://github.com/browsermt/bergamot-translator), [Tesseract](https://github.com/tesseract-ocr/tesseract),
@@ -111,7 +117,9 @@ For code, run `./gradlew unitTests` before opening a PR.
 
 ## License
 
-The GNU Affero General Public License v3.0 or later — see [LICENSE](LICENSE). The code
-written for WM Keyboard remains Wasi Master's, under the MIT licence: his notice travels with
-the code in [LICENSE](LICENSE) and in the app's About screen, so the original terms and
-credit stay attached to the work this fork is built on.
+**This repository is licensed under the GNU Affero General Public License v3.0 or later — see
+[LICENSE](LICENSE).**
+
+WM Keyboard, by Wasi Master, is MIT-licensed. Their notice is preserved verbatim in
+[NOTICE](NOTICE) and in the app's About screen, attached to the code it covers, so the
+original terms and credit stay with the work this fork is built on.

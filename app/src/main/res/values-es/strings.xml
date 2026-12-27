@@ -155,8 +155,6 @@
     <string name="about_email_developer_title">Enviar correo al desarrollador</string>
     <string name="about_feedback_body">Un problema es la mejor primera opción. Otra persona puede tener el mismo problema. El correo electrónico también es bueno si tu informe es privado. En ambos casos, envía el texto de Diagnóstico de arriba con tu informe. Indica qué compilación y qué dispositivo es, y nunca contiene el texto que escribiste.</string>
     <string name="about_feedback_title">Comentarios</string>
-    <string name="about_follow_subtitle">Consejos, nuevas funciones y videos cortos</string>
-    <string name="about_follow_title">Seguir a HTG Keyboard</string>
     <string name="about_free_software_body">HTG Keyboard es software libre. Puedes usarlo, cambiarlo y dárselo a otras personas. Debes mantener el aviso de copyright y el texto de la licencia con él.</string>
     <string name="about_launcher_name_info">Esto solo cambia el nombre debajo del icono, en el cajón de aplicaciones y en la pantalla de inicio. En cualquier otro lugar, como en la configuración de aplicaciones de Android, la lista del teclado y las tiendas de aplicaciones, la aplicación mantiene su nombre completo. Si abriste la aplicación desde su icono, esta pantalla se abrirá de nuevo cuando cambies el nombre. Tu lanzador puede tardar unos segundos en mostrar el nuevo nombre. Si el icono desaparece de tu pantalla de inicio, añádelo de nuevo desde el cajón de aplicaciones.</string>
     <string name="about_launcher_name_subtitle">Mostrar \"HTG\" bajo el icono de la aplicación, no \"HTG Keyboard\"</string>
@@ -170,7 +168,6 @@
     <string name="about_licences_intro_body">Esta pantalla enumera los componentes dentro de esta compilación y los datos que la aplicación puede descargar. Pulsa una fila para leer el texto completo de su licencia. Una fila sin texto de licencia en la aplicación abre los términos del proveedor.</string>
     <string name="about_licences_subtitle">Las bibliotecas y los datos dentro de esta compilación</string>
     <string name="about_licences_title">Licencias de código abierto</string>
-    <string name="about_link_copied">Enlace copiado</string>
     <string name="about_new_settings_none">Los ajustes que añade una actualización aparecen aquí después de instalarse</string>
     <plurals name="about_new_settings_subtitle">
         <item quantity="one">Revisa el %d ajuste que añadió la última actualización</item>
@@ -264,7 +261,6 @@
     <string name="about_share_fdroid_link">Compartir el enlace de F-Droid</string>
     <string name="about_share_github_link">Compartir el enlace de GitHub</string>
     <string name="about_share_play_link">Compartir el enlace de Play Store</string>
-    <string name="about_social_cd">HTG Keyboard en %1$s, %2$s</string>
     <string name="about_source_title">Código fuente</string>
     <string name="about_storage_subtitle">Mira lo que la aplicación guarda en tu dispositivo y elimínalo</string>
     <string name="about_storage_title">Almacenamiento</string>
@@ -10900,7 +10896,6 @@
     <string name="search_kw_about">versión, actualización, licencia, código fuente, política de privacidad, ayuda, soporte, informe de errores, contacto</string>
     <string name="search_kw_about_app_language">traducción de interfaz idioma traducido mostrar ui</string>
     <string name="search_kw_about_diagnostics">registro logcat depuración solucionar problemas</string>
-    <string name="search_kw_about_follow">redes sociales x twitter reddit instagram tiktok noticias</string>
     <string name="search_kw_about_launcher_name">etiqueta del lanzador renombrar cajón</string>
     <string name="search_kw_about_launcher_shown">ocultar icono cajón de aplicaciones pantalla de inicio</string>
     <string name="search_kw_about_licences">créditos atribución terceros</string>

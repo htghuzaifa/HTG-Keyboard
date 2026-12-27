@@ -155,8 +155,6 @@
     <string name="about_email_developer_title">E-mail a fejlesztőnek</string>
     <string name="about_feedback_body">A probléma bejelentése az elsődleges választás. Másnak is lehet ugyanaz a gondja. Az e-mail is jó, ha a jelentésed bizalmas. Mindkét esetben küldd el a fenti diagnosztikai szöveget a jelentéseddel együtt. Ez tartalmazza, hogy melyik buildről és eszközről van szó, és soha nem tartalmazza az általad beírt szöveget.</string>
     <string name="about_feedback_title">Visszajelzés</string>
-    <string name="about_follow_subtitle">Tippek, új funkciók és rövid videók</string>
-    <string name="about_follow_title">Kövesd a HTG billentyűzetet</string>
     <string name="about_free_software_body">A HTG Keyboard szabad szoftver. Használhatja, módosíthatja és továbbadhatja másoknak. A szerzői jogi megjegyzést és a licencszöveget meg kell őriznie.</string>
     <string name="about_launcher_name_info">Ez csak az ikon alatti nevet változtatja meg az alkalmazásfiókban és a kezdőképernyőn. Mindenhol máshol, például az Android alkalmazásbeállításaiban, a billentyűzetlistában és az alkalmazásboltokban az alkalmazás megtartja a teljes nevét. Ha az alkalmazást az ikonjáról nyitotta meg, ez a képernyő újra megnyílik, amikor megváltoztatja a nevet. Az indítónak néhány másodpercre lehet szüksége az új név megjelenítéséhez. Ha az ikon eltűnik a kezdőképernyőről, adja hozzá újra az alkalmazásfiókból.</string>
     <string name="about_launcher_name_subtitle">A „HTG” felirat megjelenítése az alkalmazásikon alatt, a „HTG Keyboard” helyett</string>
@@ -170,7 +168,6 @@
     <string name="about_licences_intro_body">Ez a képernyő felsorolja az ebben a buildben található összetevőket és azokat az adatokat, amelyeket az alkalmazás letölthet. Nyomj meg egy sort a teljes licencszöveg elolvasásához. Az olyan sor, amelyhez nincs licencszöveg az alkalmazásban, a szolgáltató feltételeit nyitja meg.</string>
     <string name="about_licences_subtitle">A buildben található könyvtárak és adatok</string>
     <string name="about_licences_title">Nyílt forráskódú licencek</string>
-    <string name="about_link_copied">Link másolva</string>
     <string name="about_new_settings_none">A frissítés által hozzáadott beállítások a telepítésük után jelennek meg itt</string>
     <plurals name="about_new_settings_subtitle">
         <item quantity="one">Ismerkedjen meg a legfrissebb frissítés által hozzáadott %d beállítással</item>
@@ -264,7 +261,6 @@
     <string name="about_share_fdroid_link">Az F-Droid link megosztása</string>
     <string name="about_share_github_link">GitHub link megosztása</string>
     <string name="about_share_play_link">A Play Áruház link megosztása</string>
-    <string name="about_social_cd">HTG Keyboard ezen: %1$s, %2$s</string>
     <string name="about_source_title">Forráskód</string>
     <string name="about_storage_subtitle">Nézd meg, mit tárol az alkalmazás az eszközödön, és töröld</string>
     <string name="about_storage_title">Tárhely</string>
@@ -10902,7 +10898,6 @@
     <string name="search_kw_about">verzió, frissítés, licenc, forráskód, adatvédelmi irányelvek, súgó, támogatás, hibajelentés, kapcsolatfelvétel</string>
     <string name="search_kw_about_app_language">felület fordítás lefordított területi beállítás megjelenítés felhasználói felület</string>
     <string name="search_kw_about_diagnostics">napló logcat hibakeresés hibaelhárítás</string>
-    <string name="search_kw_about_follow">közösségi média x twitter reddit instagram tiktok hírek</string>
     <string name="search_kw_about_launcher_name">indító címke átnevezés fiók</string>
     <string name="search_kw_about_launcher_shown">ikon elrejtése indító fiók kezdőképernyő</string>
     <string name="search_kw_about_licences">kreditek licenc harmadik fél</string>

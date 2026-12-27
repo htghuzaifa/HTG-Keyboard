@@ -9,32 +9,20 @@ import android.content.Context
 import android.os.Build
 import android.os.SystemClock
 import androidx.annotation.DrawableRes
-import androidx.compose.animation.core.Spring
-import androidx.compose.animation.core.animateFloatAsState
-import androidx.compose.animation.core.spring
-import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
-import androidx.compose.foundation.combinedClickable
-import androidx.compose.foundation.interaction.MutableInteractionSource
-import androidx.compose.foundation.interaction.collectIsPressedAsState
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.CircleShape
-import androidx.compose.foundation.shape.RoundedCornerShape
+import com.wasimaster.wmkeyboard.core.icons.symbols.outlined.Forum
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Surface
-import androidx.compose.material3.ripple
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.graphicsLayer
-import androidx.compose.ui.hapticfeedback.HapticFeedbackType
-import androidx.compose.ui.platform.LocalHapticFeedback
+import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.contentDescription
-import androidx.compose.ui.semantics.semantics
-import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import com.wasimaster.wmkeyboard.core.ui.pluralStringResource
 import com.wasimaster.wmkeyboard.core.ui.stringResource
@@ -2005,7 +1993,6 @@ internal fun AboutSettings(
         info = stringResource(R.string.about_community_body),
     ) {
         item { TelegramRow { uriHandler.openUri(Support.TELEGRAM_URL) } }
-        item { SocialStrip() }
     }
 
     // A tap on the version row copies it (#1600). It is also Android's old
@@ -2132,11 +2119,14 @@ internal fun AboutSettings(
         }
         item(level = SettingLevel.STANDARD) {
             // The licence identifier and the copyright line travel verbatim. The
-            // upstream line comes first: every line of code under this app was
-            // written for WM Keyboard, and his MIT notice is not just legalese
-            // here, it is the credit. The fork itself is AGPL-3.0 now, and the
-            // text the row opens carries both, his notice first.
-            NavRow(R.string.about_licence_title, "AGPL-3.0, © 2026 Wasi Master (MIT) · forked by HTG Huzaifa") {
+            // upstream line comes first, as the credit it is: every line of
+            // code under this app was written for WM Keyboard first. The fork
+            // itself is AGPL-3.0, and the text the row opens carries both,
+            // his notice first.
+            NavRow(
+                R.string.about_licence_title,
+                "AGPL-3.0 · © 2026 Wasi Master (MIT), forked by HTG Huzaifa",
+            ) {
                 onOpenLicenseText("htg-keyboard.txt")
             }
         }
@@ -2589,31 +2579,12 @@ internal fun LicenseTextScreen(assetName: String) {
     }
 }
 
-/**
- * One of the project's accounts, drawn as a brand tile in [SocialStrip].
- * [name] and [handle] are proper nouns and stay in English.
- */
-private data class SocialLink(
-    val name: String,
-    val handle: String,
-    val url: String,
-    @DrawableRes val glyph: Int,
-    /** The brand's own colour. Null for the black-and-white marks, which follow the theme. */
-    val brand: Color?,
-)
-
-// No social accounts of its own: this fork's community is the repository's
-// Discussions, which the Telegram-style lead row below links to. The upstream
-// project's accounts (@wmkeyboard on X, Instagram, TikTok, r/wmkeyboard)
-// belong to it, not to this fork, so they are not shown here.
-private val socialLinks = listOf<SocialLink>()
-
-private val TelegramBlue = Color(0xFF26A5E4)
+private val CommunityGreen = Color(0xFF3DDC84)
 
 /**
- * The Telegram group, as the community group's lead row: a solid Telegram tile
+ * The discussion board, as the community group's lead row: a solid green tile
  * where the house rows have a tinted one, so it reads as somewhere to go rather
- * than a setting, and a Join pill that says what the tap does. The pill is
+ * than a setting, and an Open pill that says what the tap does. The pill is
  * drawn, not a second button: the whole row is the target, which keeps one
  * touch target per row the way every other row works.
  */
@@ -2624,11 +2595,13 @@ private fun TelegramRow(onClick: () -> Unit) {
         title = title,
         subtitle = stringResource(R.string.about_telegram_subtitle),
         highlightKey = R.string.about_telegram_title,
-        leading = { BrandTile(R.drawable.ic_brand_telegram, TelegramBlue, size = WmIconTileSize) },
+        leading = {
+            BrandTile(null, CommunityGreen, icon = Icons.Outlined.Forum, size = WmIconTileSize)
+        },
         trailing = {
             Surface(
                 shape = CircleShape,
-                color = TelegramBlue,
+                color = CommunityGreen,
                 contentColor = Color.White,
             ) {
                 Text(
@@ -2643,111 +2616,36 @@ private fun TelegramRow(onClick: () -> Unit) {
     )
 }
 
-/**
- * "Follow HTG Keyboard" and a tile per account, shared across the row's width so
- * four marks sit evenly on any phone. A tap opens the account (the platform's
- * app takes the link when it is installed); a long press copies the link
- * instead, for sharing it somewhere the app is not.
- */
-@Composable
-private fun SocialStrip() {
-    val title = stringResource(R.string.about_follow_title)
-    HighlightableRow(title, R.string.about_follow_title) {
-        Column(Modifier.fillMaxWidth().padding(start = 16.dp, end = 16.dp, top = 14.dp, bottom = 12.dp)) {
-            Text(title, style = MaterialTheme.typography.bodyLarge)
-            Spacer(Modifier.height(2.dp))
-            Text(
-                stringResource(R.string.about_follow_subtitle),
-                style = MaterialTheme.typography.bodyMedium,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-            )
-            Spacer(Modifier.height(12.dp))
-            Row(Modifier.fillMaxWidth()) {
-                socialLinks.forEach { link ->
-                    SocialTile(link, Modifier.weight(1f))
-                }
-            }
-        }
-    }
-}
-
-@OptIn(ExperimentalFoundationApi::class)
-@Composable
-private fun SocialTile(link: SocialLink, modifier: Modifier = Modifier) {
-    val uriHandler = LocalUriHandler.current
-    val context = LocalContext.current
-    val haptics = LocalHapticFeedback.current
-    val interaction = remember { MutableInteractionSource() }
-    val pressed by interaction.collectIsPressedAsState()
-    val still = LocalReduceMotion.current
-    val scale by animateFloatAsState(
-        targetValue = if (pressed && !still) 0.9f else 1f,
-        animationSpec = spring(dampingRatio = Spring.DampingRatioMediumBouncy, stiffness = Spring.StiffnessMedium),
-        label = "socialTile",
-    )
-    val description = stringResource(R.string.about_social_cd, link.name, link.handle)
-    val copied = stringResource(R.string.about_link_copied)
-    Column(
-        horizontalAlignment = Alignment.CenterHorizontally,
-        modifier = modifier
-            .clip(RoundedCornerShape(16.dp))
-            .combinedClickable(
-                interactionSource = interaction,
-                indication = ripple(),
-                onLongClick = {
-                    haptics.performHapticFeedback(HapticFeedbackType.LongPress)
-                    val manager = context.getSystemService(Context.CLIPBOARD_SERVICE) as? ClipboardManager
-                    manager?.setPrimaryClip(ClipData.newPlainText(link.name, link.url))
-                    // Android 13+ confirms a copy itself; a toast on top would say it twice.
-                    if (Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU) {
-                        Toast.makeText(context, copied, Toast.LENGTH_SHORT).show()
-                    }
-                },
-                onClick = { uriHandler.openUri(link.url) },
-            )
-            .semantics(mergeDescendants = true) { contentDescription = description }
-            .padding(vertical = 8.dp),
-    ) {
-        BrandTile(
-            link.glyph,
-            link.brand ?: MaterialTheme.colorScheme.onSurface,
-            glyphColor = if (link.brand == null) MaterialTheme.colorScheme.surface else Color.White,
-            size = 52.dp,
-            modifier = Modifier.graphicsLayer {
-                scaleX = scale
-                scaleY = scale
-            },
-        )
-        Spacer(Modifier.height(6.dp))
-        Text(
-            link.name,
-            style = MaterialTheme.typography.labelMedium,
-            color = MaterialTheme.colorScheme.onSurfaceVariant,
-            maxLines = 1,
-            overflow = TextOverflow.Ellipsis,
-        )
-    }
-}
-
 /** A brand mark on a solid circle of its own colour. */
 @Composable
 private fun BrandTile(
-    @DrawableRes glyph: Int,
+    @DrawableRes glyph: Int?,
     color: Color,
     modifier: Modifier = Modifier,
     glyphColor: Color = Color.White,
     size: Dp,
+    icon: ImageVector? = null,
 ) {
     Box(
         modifier = modifier.size(size).clip(CircleShape).background(color),
         contentAlignment = Alignment.Center,
     ) {
-        Icon(
-            painterResource(glyph),
-            contentDescription = null,
-            tint = glyphColor,
-            modifier = Modifier.size(size * 0.5f),
-        )
+        val image = icon
+        if (image != null) {
+            Icon(
+                image,
+                contentDescription = null,
+                tint = glyphColor,
+                modifier = Modifier.size(size * 0.5f),
+            )
+        } else if (glyph != null) {
+            Icon(
+                painterResource(glyph),
+                contentDescription = null,
+                tint = glyphColor,
+                modifier = Modifier.size(size * 0.5f),
+            )
+        }
     }
 }
 

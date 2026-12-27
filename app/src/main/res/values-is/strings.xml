@@ -151,8 +151,6 @@
     <string name="about_email_developer_title">Senda tölvupóst á forritara</string>
     <string name="about_feedback_body">Vandamál er betri fyrsti kosturinn. Önnur manneskja gæti átt við sama vandamál að stríða. Tölvupóstur er líka góður ef skýrslan þín er einkamál. Í báðum tilfellum, sendu greiningartextann hér að ofan með skýrslunni þinni. Hann segir til um hvaða útgáfa og hvaða tæki þetta er, og hann inniheldur aldrei textann sem þú skrifaðir.</string>
     <string name="about_feedback_title">Endurgjöf</string>
-    <string name="about_follow_subtitle">Ábendingar, nýir eiginleikar og stutt myndbönd</string>
-    <string name="about_follow_title">Fylgdu HTG lyklaborðinu</string>
     <string name="about_free_software_body">HTG Keyboard er frjáls hugbúnaður. Þú getur notað hann, breytt honum og gefið hann öðrum. Þú verður að halda höfundarréttartilkynningunni og leyfistextanum með honum.</string>
     <string name="about_launcher_name_info">Þetta breytir aðeins nafninu undir táknmyndinni, í forritaskúffunni og á heimaskjánum. Alls staðar annars staðar, svo sem í Android forritastillingum, lyklaborðslistanum og forritabúðunum, heldur forritið fullu nafni sínu. Ef þú opnaðir forritið frá táknmynd þess, opnast þessi skjár aftur þegar þú breytir nafninu. Ræsiforritið þitt gæti tekið nokkrar sekúndur að sýna nýja nafnið. Ef táknmyndin hverfur af heimaskjánum, bættu henni við aftur úr forritaskúffunni.</string>
     <string name="about_launcher_name_subtitle">Sýna „HTG“ undir forritstákninu, ekki „HTG Keyboard“</string>
@@ -166,7 +164,6 @@
     <string name="about_licences_intro_body">Þessi skjár sýnir hlutana sem eru í þessari útgáfu og gögnin sem forritið getur hlaðið niður. Ýttu á röð til að lesa fullan leyfistexta hennar. Röð án leyfistexta í forritinu opnar skilmála veitunnar.</string>
     <string name="about_licences_subtitle">Söfnin og gögnin í þessari útgáfu</string>
     <string name="about_licences_title">Opinn hugbúnaðarleyfi</string>
-    <string name="about_link_copied">Hlekkur afritaður</string>
     <string name="about_new_settings_none">Stillingar sem uppfærsla bætir við birtast hér eftir að hún hefur verið sett upp</string>
     <plurals name="about_new_settings_subtitle">
         <item quantity="one">Farðu í gegnum %d stillinguna sem nýjasta uppfærslan bætti við</item>
@@ -260,7 +257,6 @@
     <string name="about_share_fdroid_link">Deila F-Droid tenglinum</string>
     <string name="about_share_github_link">Deila GitHub-tenglinum</string>
     <string name="about_share_play_link">Deila Play Store tenglinum</string>
-    <string name="about_social_cd">HTG lyklaborð á %1$s, %2$s</string>
     <string name="about_source_title">Frumkóði</string>
     <string name="about_storage_subtitle">Sjáðu hvað forritið geymir á tækinu þínu og eyddu því</string>
     <string name="about_storage_title">Geymsla</string>
@@ -10888,7 +10884,6 @@
     <string name="search_kw_about">útgáfa, uppfærsla, leyfi, frumkóði, persónuverndarstefna, hjálp, stuðningur, villutilkynning, tengiliður</string>
     <string name="search_kw_about_app_language">þýðing viðmóts þýtt tungumál birt notendaviðmót</string>
     <string name="search_kw_about_diagnostics">log logcat debug bilanaleit</string>
-    <string name="search_kw_about_follow">samfélagsmiðlar x twitter reddit instagram tiktok fréttir</string>
     <string name="search_kw_about_launcher_name">endurnefna skúffu fyrir ræsiforrit</string>
     <string name="search_kw_about_launcher_shown">fela táknmynd ræsiforrit skúffa heimaskjár</string>
     <string name="search_kw_about_licences">eignarhald þriðja aðila</string>

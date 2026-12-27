@@ -155,8 +155,6 @@
     <string name="about_email_developer_title">Sūtīt e-pastu izstrādātājam</string>
     <string name="about_feedback_body">Problēmas ziņošana ir labāka pirmā izvēle. Citam lietotājam var būt tāda pati problēma. E-pasts ir arī labs risinājums, ja jūsu ziņojums ir privāts. Abos gadījumos kopā ar ziņojumu nosūtiet iepriekš minēto diagnostikas tekstu. Tajā ir norādīts, kura versija un kura ierīce tā ir, un tas nekad nesatur jūsu ievadīto tekstu.</string>
     <string name="about_feedback_title">Atsauksmes</string>
-    <string name="about_follow_subtitle">Padomi, jaunas funkcijas un īsi video</string>
-    <string name="about_follow_title">Sekot HTG Keyboard</string>
     <string name="about_free_software_body">HTG Keyboard ir brīvā programmatūra. Jūs varat to izmantot, mainīt un nodot citiem. Jums ir jāsaglabā autortiesību paziņojums un licences teksts kopā ar to.</string>
     <string name="about_launcher_name_info">Tas maina tikai nosaukumu zem ikonas, lietotņu izvēlnē un sākuma ekrānā. Visur citur, piemēram, Android lietotņu iestatījumos, tastatūru sarakstā un lietotņu veikalos, lietotne saglabā savu pilno nosaukumu. Ja atvērāt lietotni no tās ikonas, šis ekrāns atkal atvērsies, kad mainīsiet nosaukumu. Palaidējam var būt nepieciešamas dažas sekundes, lai parādītu jauno nosaukumu. Ja ikona pazūd no sākuma ekrāna, pievienojiet to vēlreiz no lietotņu izvēlnes.</string>
     <string name="about_launcher_name_subtitle">Rādīt \"HTG\" zem lietotnes ikonas, nevis \"HTG Keyboard\"</string>
@@ -170,7 +168,6 @@
     <string name="about_licences_intro_body">Šajā ekrānā ir uzskaitīti šīs versijas komponenti un dati, ko lietotne var lejupielādēt. Nospiediet rindu, lai izlasītu pilnu licences tekstu. Rinda bez licences teksta lietotnē atver pakalpojumu sniedzēja noteikumus.</string>
     <string name="about_licences_subtitle">Bibliotēkas un dati šajā būvējumā</string>
     <string name="about_licences_title">Atvērtā pirmkoda licences</string>
-    <string name="about_link_copied">Saite nokopēta</string>
     <string name="about_new_settings_none">Iestatījumi, ko pievieno atjauninājums, parādīsies šeit pēc to instalēšanas</string>
     <plurals name="about_new_settings_subtitle">
         <item quantity="one">Iepazīstieties ar %d iestatījumu, ko pievienoja jaunākais atjauninājums</item>
@@ -264,7 +261,6 @@
     <string name="about_share_fdroid_link">Kopīgot F-Droid saiti</string>
     <string name="about_share_github_link">Kopīgot GitHub saiti</string>
     <string name="about_share_play_link">Kopīgot Play Store saiti</string>
-    <string name="about_social_cd">HTG tastatūra vietnē %1$s, %2$s</string>
     <string name="about_source_title">Pirmkods</string>
     <string name="about_storage_subtitle">Skatiet, ko lietotne saglabā jūsu ierīcē, un izdzēsiet to</string>
     <string name="about_storage_title">Krātuve</string>
@@ -10902,7 +10898,6 @@
     <string name="search_kw_about">versija, atjauninājums, licence, pirmkods, konfidencialitātes politika, palīdzība, atbalsts, kļūdu ziņojums, kontakts</string>
     <string name="search_kw_about_app_language">saskarnes tulkojums tulkots lokalizācija displejs lietotāja saskarne</string>
     <string name="search_kw_about_diagnostics">žurnāls logcat atkļūdošana problēmu novēršana</string>
-    <string name="search_kw_about_follow">sociālie mediji x twitter reddit instagram tiktok ziņas</string>
     <string name="search_kw_about_launcher_name">palaidēja etiķetes pārdēvēšanas atvilktne</string>
     <string name="search_kw_about_launcher_shown">paslēpt ikonu palaidēja atvilktnes sākuma ekrāns</string>
     <string name="search_kw_about_licences">kredīti attiecināšana trešā puse</string>
