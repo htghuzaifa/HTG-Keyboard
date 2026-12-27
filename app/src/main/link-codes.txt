@@ -162,7 +162,6 @@ r import_hub
 r statistics
 r debug_log
 r licenses
-r supporters
 k addons
 k repo
 k addon
