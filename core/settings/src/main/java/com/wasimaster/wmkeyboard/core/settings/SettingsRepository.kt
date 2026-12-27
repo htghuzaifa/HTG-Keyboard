@@ -3584,6 +3584,39 @@ const val MAX_STOP_AFTER_DECLINES = 5
 const val MAX_TYPO_PERCENT = 50
 
 /**
+ * The confidence [AutocorrectMode.NORMAL] puts in, the same factor the
+ * engine ships with: a fix has to reach four chances in five before it goes
+ * in, which is the whole difference between Normal and High.
+ */
+const val NORMAL_AUTOCORRECT_CONFIDENCE = 4f
+
+/**
+ * The confidence [AutocorrectMode.HIGH] puts in, the slider's eager end: a
+ * fix goes in at three chances in five, so the gate catches typos Normal
+ * leaves on the strip.
+ */
+const val EAGER_AUTOCORRECT_CONFIDENCE = 1.5f
+
+/** At or below this confidence an on gate reads as [AutocorrectMode.HIGH]. */
+const val EAGER_AUTOCORRECT_CEILING = 2.5f
+
+/**
+ * The share of a word's length one fix may reorder in
+ * [AutocorrectMode.HIGH]: two typos in an eight-letter word, three at the
+ * longest, where Normal keeps the built-in one.
+ */
+const val EAGER_TYPO_PERCENT = 25
+
+/**
+ * The three correction depths the Typing screen picks between, so the choice
+ * a new owner makes is one row rather than a shelf of switches. Each level
+ * is a bundle of the knobs under it — [SettingsRepository.setAutocorrectMode]
+ * writes them, [AutocorrectSettings.mode] reads the level back off them — and
+ * the switches stay for whoever wants to tune a level after picking it.
+ */
+enum class AutocorrectMode { MINIMAL, NORMAL, HIGH }
+
+/**
  * Whether the keyboard replaces a word it thinks is wrong, and how sure it has
  * to be first.
  *
@@ -3597,13 +3630,13 @@ const val MAX_TYPO_PERCENT = 50
  */
 data class AutocorrectSettings(
     /**
-     * Whether a committed word may be replaced at all. Off as shipped: the
-     * strip still offers its fixes and picks, learning still learns, but what
-     * was typed stays what was typed until the user turns replacement on or
-     * taps a word in. A keyboard that rewrites words the moment it is enabled
-     * reads as broken, not smart.
+     * Whether a committed word may be replaced at all. On as shipped, the
+     * Normal depth of [AutocorrectMode]: only a fix the gate is sure of goes
+     * in. Minimal turns this off — the strip keeps offering every fix and
+     * pick a tap away, learning keeps learning, but nothing is rewritten —
+     * and High leaves it on with the bar lowered.
      */
-    val enabled: Boolean = false,
+    val enabled: Boolean = true,
     /**
      * How sure autocorrect must be before it replaces a word: the factor by
      * which the best candidate has to outscore the runner-up. Low corrects
@@ -3737,6 +3770,22 @@ data class AutocorrectSettings(
 ) {
     /** Whether a word typed in [languageId] may be replaced on commit. */
     fun enabledFor(languageId: String): Boolean = enabled && languageId !in offLanguages
+
+    /**
+     * The depth the Typing screen's picker shows, read back off the knobs
+     * that make the difference between the levels: replacement off is
+     * Minimal, an on gate at or below [EAGER_AUTOCORRECT_CEILING] is High,
+     * and anything else is Normal. Never stored — picking a level writes the
+     * knobs ([SettingsRepository.setAutocorrectMode]), and moving a knob by
+     * hand moves this row with it, so the picker can never claim a level the
+     * switches do not back.
+     */
+    val mode: AutocorrectMode
+        get() = when {
+            !enabled -> AutocorrectMode.MINIMAL
+            confidence <= EAGER_AUTOCORRECT_CEILING -> AutocorrectMode.HIGH
+            else -> AutocorrectMode.NORMAL
+        }
 }
 
 /**
@@ -3764,11 +3813,12 @@ data class AutoTextSettings(
      */
     val wordChars: String = "",
     /**
-     * Fix missing apostrophes on commit: arent → aren't, im → I'm. Off as
-     * shipped, like replacement itself: the fix still leads the strip, one
-     * tap away, but the typed word goes in as typed.
+     * Fix missing apostrophes on commit: arent → aren't, im → I'm. On as
+     * shipped, part of the Normal depth: it is a known-word fix rather than
+     * a guess, and one backspace puts the typed word back. Off, the fix still
+     * leads the strip, one tap away.
      */
-    val apostrophe: Boolean = false,
+    val apostrophe: Boolean = true,
     /**
      * Words the keyboard commits get the typographic apostrophe ’ in place of
      * the straight ' between two letters: a glided "I'm", a strip pick, a
@@ -27011,6 +27061,32 @@ class SettingsRepository(private val context: Context) {
 
     suspend fun setAutocorrect(value: Boolean) =
         editPrefs { it[AUTOCORRECT] = value }
+
+    /**
+     * Puts one of [AutocorrectMode] in, the Typing screen's picker: every
+     * knob that makes the difference between the levels, in one edit, so a
+     * pick can never land half-way between two of them.
+     *
+     * Minimal only switches replacement off and leaves the strength knobs
+     * alone, so turning it back on restores whatever the levels had left
+     * there. Normal puts the gate the engine ships with back and reins the
+     * eager rules in. High lowers the gate to the slider's eager end and lets
+     * the eager rules at the word: two-letter slips, longer typos, and the
+     * strip's own best word on space. The learning and undo rules — backspace
+     * revert, the undo chip, adapting to reverts, the declines clock — stay
+     * whatever they were set to at every level, because they are the safety
+     * net rather than the strength.
+     */
+    suspend fun setAutocorrectMode(mode: AutocorrectMode) =
+        editPrefs {
+            it[AUTOCORRECT] = mode != AutocorrectMode.MINIMAL
+            if (mode == AutocorrectMode.MINIMAL) return@editPrefs
+            it[AUTOCORRECT_CONFIDENCE] =
+                if (mode == AutocorrectMode.HIGH) EAGER_AUTOCORRECT_CONFIDENCE else NORMAL_AUTOCORRECT_CONFIDENCE
+            it[AUTOCORRECT_TWO_LETTER_WORDS] = mode == AutocorrectMode.HIGH
+            it[AUTOCORRECT_TYPO_PERCENT] = if (mode == AutocorrectMode.HIGH) EAGER_TYPO_PERCENT else 0
+            it[AUTOCORRECT_SPACE_TAKES_TOP] = mode == AutocorrectMode.HIGH
+        }
 
     /**
      * Turn autocorrect on or off for one language (#802). Only the

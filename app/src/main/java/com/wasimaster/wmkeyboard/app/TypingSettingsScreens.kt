@@ -27,6 +27,7 @@ import com.wasimaster.wmkeyboard.core.media.hasNotificationAccess
 import com.wasimaster.wmkeyboard.core.prediction.OctopusKind
 import com.wasimaster.wmkeyboard.core.prediction.SlipFixes
 import com.wasimaster.wmkeyboard.core.prediction.UndoMemory
+import com.wasimaster.wmkeyboard.core.settings.AutocorrectMode
 import com.wasimaster.wmkeyboard.core.settings.FlickDistanceRange
 import com.wasimaster.wmkeyboard.core.settings.SpaceSwipeDistanceRange
 import com.wasimaster.wmkeyboard.core.settings.FlickReachRange
@@ -354,13 +355,21 @@ internal fun TypingCorrectionsSettings(
     val llamaModule by FeatureModules.llama.state.collectAsState()
     SettingsGroup(stringResource(R.string.typing_group_corrections_title)) {
         item {
-            ToggleSetting(
+            ChoiceSetting(
                 R.string.typing_autocorrect_title,
-                stringResource(R.string.typing_autocorrect_subtitle),
-                autocorrectOn,
+                subtitle = stringResource(R.string.typing_autocorrect_subtitle),
                 info = stringResource(R.string.typing_autocorrect_info),
-                default = SettingsDefaults.correction.enabled,
-            ) { scope.launch { repository.setAutocorrect(it) } }
+                options = listOf(
+                    AutocorrectMode.MINIMAL to stringResource(R.string.typing_autocorrect_mode_minimal),
+                    AutocorrectMode.NORMAL to stringResource(R.string.typing_autocorrect_mode_normal),
+                    AutocorrectMode.HIGH to stringResource(R.string.typing_autocorrect_mode_high),
+                ),
+                selected = settings.watch { it.correction.mode },
+                default = SettingsDefaults.correction.mode,
+                detail = { mode ->
+                    ChoiceDetail(stringResource(autocorrectModeDescRes(mode)))
+                },
+            ) { scope.launch { repository.setAutocorrectMode(it) } }
         }
         // Rows that wait on the switch rather than vanish behind it, so Show
         // switched-off settings can grey them in with autocorrect off (#1112).
@@ -4966,6 +4975,13 @@ private fun undoMemoryDescRes(level: UndoMemory): Int = when (level) {
     UndoMemory.LIGHT -> R.string.typing_undo_memory_light_desc
     UndoMemory.NORMAL -> R.string.typing_undo_memory_normal_desc
     UndoMemory.STRICT -> R.string.typing_undo_memory_strict_desc
+}
+
+/** What each correction depth does to a word, for the picker's sheet. */
+private fun autocorrectModeDescRes(mode: AutocorrectMode): Int = when (mode) {
+    AutocorrectMode.MINIMAL -> R.string.typing_autocorrect_mode_minimal_desc
+    AutocorrectMode.NORMAL -> R.string.typing_autocorrect_mode_normal_desc
+    AutocorrectMode.HIGH -> R.string.typing_autocorrect_mode_high_desc
 }
 
 /** What each grouping does to a long number, for the sheet. */
