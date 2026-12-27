@@ -12,9 +12,11 @@ concurrency:
 
 env:
   # Every channel flag off: this is the plain sideload build, so no Google
-  # binary is on the compile classpath and CI never needs a Play SDK.
-  HTGB_ENABLE_PLAY_STORE: "false"
-  HTGB_ENABLE_GMS: "false"
+  # binary is on the compile classpath and CI never needs a Play SDK. The
+  # names are the ones the Gradle scripts read off the environment, so they
+  # have to keep the WMKB spelling to reach the build.
+  WMKB_ENABLE_PLAY_STORE: "false"
+  WMKB_ENABLE_GMS: "false"
   GRADLE_OPTS: -Dorg.gradle.jvmargs=-Xmx7g -Dorg.gradle.daemon=false
 
 jobs:

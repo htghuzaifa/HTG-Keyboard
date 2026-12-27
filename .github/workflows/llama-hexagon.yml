@@ -39,10 +39,10 @@ jobs:
         env:
           # Only the Hexagon variant: the CPU, OpenCL and Vulkan ones are
           # built on a workstation with NDK r29 (README.md).
-          HTGB_ABIS: arm64-v8a
-          HTGB_LLAMA_CPU: '0'
-          HTGB_LLAMA_GPU: '0'
-          HTGB_LLAMA_VULKAN: '0'
+          WMKB_ABIS: arm64-v8a
+          WMKB_LLAMA_CPU: '0'
+          WMKB_LLAMA_GPU: '0'
+          WMKB_LLAMA_VULKAN: '0'
         run: |
           export ANDROID_NDK=${ANDROID_NDK_ROOT:?the container names no NDK}
           echo "Hexagon SDK: ${HEXAGON_SDK_ROOT:?the container names no Hexagon SDK}"

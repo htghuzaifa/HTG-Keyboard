@@ -47,9 +47,17 @@ permissions:
   contents: write
 
 env:
-  HTGB_ENABLE_PLAY_STORE: "false"
-  HTGB_ENABLE_GMS: "false"
-  GRADLE_OPTS: -Dorg.gradle.jvmargs=-Xmx6g -Dorg.gradle.daemon=false
+  # The names the build reads: the Gradle scripts read these through
+  # System.getenv("WMKB_ENABLE_PLAY_STORE"/"WMKB_ENABLE_GMS"), so the flags have
+  # to keep those names to reach the build at all. Both are off, as the
+  # defaults are; the dump runs the plain sideload build.
+  WMKB_ENABLE_PLAY_STORE: "false"
+  WMKB_ENABLE_GMS: "false"
+  # The app's resource merge does not fit in 6 GB (the job's heap until
+  # here): it ran only from the Gradle cache until the new launcher icons
+  # made a miss, and then died of heap space on both runs. CI runs the same
+  # merge under 7 GB and the release builds under 8, so this job asks for 8.
+  GRADLE_OPTS: -Dorg.gradle.jvmargs=-Xmx8g -Dorg.gradle.daemon=false
 
 jobs:
   refresh:
