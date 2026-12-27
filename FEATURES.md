@@ -73,7 +73,7 @@ something only some of them do. Unmarked means Gboard or SwiftKey has it too.
   - Capitals from the word list — A word written with the capital its list gives it, in the strip, after a swipe, and for a typed word whether Autocorrect is on or off (#1359; before, a typed word needed Autocorrect); a word listed both ways has none
     - The capital a space is about to give a word stays on the strip with "Only offer new words" on: `I` for a typed `i` (#620)
     - Capitals a list has by mistake are ignored — Ordinary words it holds only as capitals (Polish `PAN`, English `ALSO-RANS`), and the English possessives of 2,966 ordinary words (`Separation's`); `Apple's`, `NASA's`, `Marvel's` and every possessive not among them keep theirs (#1359)
-- **Autocorrect** — Silent replacement on space/enter, gated by a likelihood ratio
+- **Autocorrect** — Silent replacement on space/enter, gated by a likelihood ratio. Off as shipped in this build: the strip still offers fixes, learning still learns, nothing typed is rewritten until the switch is turned on
   - Confidence gate `uncommon` — Top candidate must outscore the runner-up by a user-set factor
     - Slider 1.5-10, default 4 — Reads directly as a likelihood ratio between the top two candidates
     - Two-source agreement bypasses the gate — Dictionary and personal lexicon independently naming the same word is confidence enough

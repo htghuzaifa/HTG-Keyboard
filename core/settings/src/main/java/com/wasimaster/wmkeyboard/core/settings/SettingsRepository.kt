@@ -3596,8 +3596,14 @@ const val MAX_TYPO_PERCENT = 50
  * [CameraSettings]. The DataStore keys stay flat.
  */
 data class AutocorrectSettings(
-    /** Whether a committed word may be replaced at all. */
-    val enabled: Boolean = true,
+    /**
+     * Whether a committed word may be replaced at all. Off as shipped: the
+     * strip still offers its fixes and picks, learning still learns, but what
+     * was typed stays what was typed until the user turns replacement on or
+     * taps a word in. A keyboard that rewrites words the moment it is enabled
+     * reads as broken, not smart.
+     */
+    val enabled: Boolean = false,
     /**
      * How sure autocorrect must be before it replaces a word: the factor by
      * which the best candidate has to outscore the runner-up. Low corrects
@@ -3757,8 +3763,12 @@ data class AutoTextSettings(
      * [modeWordChars]; never stored, so it has no key of its own.
      */
     val wordChars: String = "",
-    /** Fix missing apostrophes on commit: arent → aren't, im → I'm. */
-    val apostrophe: Boolean = true,
+    /**
+     * Fix missing apostrophes on commit: arent → aren't, im → I'm. Off as
+     * shipped, like replacement itself: the fix still leads the strip, one
+     * tap away, but the typed word goes in as typed.
+     */
+    val apostrophe: Boolean = false,
     /**
      * Words the keyboard commits get the typographic apostrophe ’ in place of
      * the straight ' between two letters: a glided "I'm", a strip pick, a
