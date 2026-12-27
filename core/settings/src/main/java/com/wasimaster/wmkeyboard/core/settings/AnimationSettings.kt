@@ -10,14 +10,18 @@ import com.wasimaster.wmkeyboard.core.theme.keyPressMotionOrNull
 /**
  * The keyboard's optional animations (#1860): the words of the suggestion
  * strip, the keyboard opening, a key and its popup under the finger, the keys
- * changing layer and the panels. Every one is off until it is picked, but the
- * panels, which keep the motion they have always had
- * ([AccessibilitySettings.panelMotion] is their switch).
+ * changing layer and the panels. This build ships the board alive: the
+ * opening, the key press, the key popup and the layer change each play a
+ * picked motion from the first install, the panels keep the motion they
+ * have always had ([AccessibilitySettings.panelMotion] is their switch), and
+ * the suggestion strip alone starts still — it moves with every word, so it
+ * is the one left to the picker. Every grid keeps its Off tile, so nothing
+ * here is forced on anyone.
  *
  * What is picked here plays through [KeyboardSettings.reduceMotion], and so
  * through a phone set to remove animations and the heavy-load trim, which
- * arrive as that one flag (#1885, #1894): every one of them is off until it is
- * picked, so a pick is the user asking for it. The panels are the exception,
+ * arrive as that one flag (#1885, #1894): a pick is the user asking for
+ * it. The panels are the exception,
  * since they move without being asked and follow reduce motion. Power
  * saving's Drop animations turns them all off ([stilled]).
  */
@@ -25,18 +29,18 @@ data class AnimationSettings(
     /** How the words of the suggestion strip come in when they change. */
     val suggestions: SuggestionMotion = SuggestionMotion.OFF,
     /** How the keys come in when the keyboard opens. One of [OpeningMotions]. */
-    val opening: BoardMotion = BoardMotion.OFF,
+    val opening: BoardMotion = BoardMotion.SPRING,
     /**
      * How a key moves under the finger on every theme, or null to leave it to
      * the theme, whose touch bloom may carry a motion of its own.
      */
-    val keyPress: KeyPressMotion? = null,
+    val keyPress: KeyPressMotion? = KeyPressMotion.GROW,
     /** How far [keyPress] moves a key, in [KeyPressStrengthRange]. */
     val keyPressStrength: Float = 0.5f,
     /** How the bubble over a pressed key opens. */
-    val keyPopup: KeyPopupMotion = KeyPopupMotion.OFF,
+    val keyPopup: KeyPopupMotion = KeyPopupMotion.ZOOM,
     /** How the keys come in when the board changes layer. One of [LayerMotions]. */
-    val layers: BoardMotion = BoardMotion.OFF,
+    val layers: BoardMotion = BoardMotion.WAVE,
     /** How a panel opens while [AccessibilitySettings.panelMotion] is on. */
     val panels: PanelMotionStyle = PanelMotionStyle.GROW,
     /**

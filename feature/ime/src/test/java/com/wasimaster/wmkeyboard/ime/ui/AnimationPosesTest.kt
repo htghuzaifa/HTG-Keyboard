@@ -135,13 +135,13 @@ class AnimationPosesTest {
     }
 
     @Test
-    fun `nothing is picked to begin with`() {
+    fun `the board comes alive out of the box, and the strip alone starts still`() {
         val animations = KeyboardSettings().accessibility.animations
         assertEquals(SuggestionMotion.OFF, animations.suggestions)
-        assertEquals(BoardMotion.OFF, animations.opening)
-        assertEquals(BoardMotion.OFF, animations.layers)
-        assertEquals(KeyPopupMotion.OFF, animations.keyPopup)
-        assertNull(animations.keyPress)
+        assertEquals(BoardMotion.SPRING, animations.opening)
+        assertEquals(BoardMotion.WAVE, animations.layers)
+        assertEquals(KeyPopupMotion.ZOOM, animations.keyPopup)
+        assertEquals(KeyPressMotion.GROW, animations.keyPress)
     }
 
     /** #1885, #1894: picked by hand, they play through reduce motion and the load trim; power saving stills them. */
