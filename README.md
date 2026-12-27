@@ -32,9 +32,9 @@
 > [Wasi Master](https://github.com/wasi-master).** Every feature, every layout, every dictionary and
 > the whole typing engine were built by them — this repository carries that work forward under a new
 > name, with updates served from here. Wasi Master's MIT notice and copyright line are kept
-> intact in [LICENSE-MIT](LICENSE-MIT) and in the app's About screen, and the fork carries the work
+> intact in [LICENSE](LICENSE) and in the app's About screen, and the fork carries the work
 > forward under the AGPL-3.0. If you like this keyboard, the credit
-> is theirs; consider [supporting the original project](https://www.supportkori.com/wasimaster).
+> is theirs.
 
 ---
 
@@ -113,5 +113,5 @@ For code, run `./gradlew unitTests` before opening a PR.
 
 The GNU Affero General Public License v3.0 or later — see [LICENSE](LICENSE). The code
 written for WM Keyboard remains Wasi Master's, under the MIT licence: his notice travels with
-the code in [LICENSE-MIT](LICENSE-MIT) and in the app's About screen, so the original terms and
+the code in [LICENSE](LICENSE) and in the app's About screen, so the original terms and
 credit stay attached to the work this fork is built on.
