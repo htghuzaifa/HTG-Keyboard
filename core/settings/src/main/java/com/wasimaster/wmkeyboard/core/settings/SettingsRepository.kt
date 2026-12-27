@@ -4744,8 +4744,17 @@ data class KeyboardSettings(
      * all, and no two phones agree on what it looks like.
      */
     val dynamicColor: Boolean = false,
-    /** Selected keyboard theme: [DEFAULT_THEME_ID], a built-in id, or a custom id. */
-    val keyboardThemeId: String = DEFAULT_THEME_ID,
+    /**
+     * Selected keyboard theme: [DEFAULT_THEME_ID], a built-in id, or a custom id.
+     *
+     * The shipped default is Aurora, not [DEFAULT_THEME_ID]. The default theme
+     * paints the board from the phone's own palette, so a freshly enabled
+     * keyboard looks exactly like the stock one it just replaced — and gives
+     * no sign that anything changed at all. Aurora is green, visibly the
+     * app's own, and Default stays the first cell in the picker for anyone
+     * who wants the old look back.
+     */
+    val keyboardThemeId: String = "builtin_aurora",
     /** User-created themes; built-ins live in code (BuiltInThemes). */
     val customThemes: List<ThemeSpec> = emptyList(),
     /** Light+dark theme pair that follows the system setting; see [AutoThemeSettings]. */
