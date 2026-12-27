@@ -46,7 +46,6 @@ import androidx.compose.material.icons.Icons
 import com.wasimaster.wmkeyboard.core.icons.symbols.outlined.Animation
 import com.wasimaster.wmkeyboard.core.icons.symbols.outlined.Assistant
 import com.wasimaster.wmkeyboard.core.icons.symbols.outlined.Dns
-import com.wasimaster.wmkeyboard.core.icons.symbols.outlined.VolunteerActivism
 import com.wasimaster.wmkeyboard.core.icons.symbols.outlined.Devices
 import com.wasimaster.wmkeyboard.core.icons.symbols.outlined.Adjust
 import com.wasimaster.wmkeyboard.core.icons.symbols.outlined.Notifications
@@ -117,7 +116,6 @@ import com.wasimaster.wmkeyboard.core.settings.extensionsResolved
 import com.wasimaster.wmkeyboard.core.icons.symbols.outlined.ViewAgenda
 import com.wasimaster.wmkeyboard.core.icons.symbols.outlined.Tag
 import com.wasimaster.wmkeyboard.core.icons.symbols.outlined.VisibilityOff
-import com.wasimaster.wmkeyboard.core.icons.symbols.outlined.VolunteerActivism
 import com.wasimaster.wmkeyboard.core.icons.symbols.outlined.Widgets
 import com.wasimaster.wmkeyboard.core.icons.symbols.outlined.MusicNote
 import com.wasimaster.wmkeyboard.core.icons.symbols.outlined.VerticalSplit
@@ -966,7 +964,6 @@ internal object SettingsRouteIcons {
         "backup/contents" to { Icons.Outlined.Checklist },
         "about" to { Icons.Outlined.Info },
         "about/top_bar" to { Icons.Outlined.SmartButton },
-        "supporters" to { Icons.Outlined.VolunteerActivism },
         "import_hub" to { Icons.Outlined.FileOpen },
         "storage" to { Icons.Outlined.PieChart },
         "resources" to { Icons.Outlined.Memory },
@@ -992,7 +989,6 @@ internal object SettingsRouteIcons {
         "send/instances" to { Icons.Outlined.Dns },
         "send/history" to { Icons.Outlined.History },
         "files/servers" to { Icons.Outlined.Dns },
-        "supporters" to { Icons.Outlined.VolunteerActivism },
     )
 
     operator fun get(route: String): ImageVector? = map[route]?.invoke()

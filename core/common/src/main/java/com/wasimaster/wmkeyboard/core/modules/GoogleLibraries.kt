@@ -28,7 +28,7 @@ import kotlinx.coroutines.flow.asStateFlow
  *   F-Droid's build does with its own.
  *
  * On the Play build the Play Store's own libraries stay at both levels: they
- * deliver the app and its on-demand modules, its updates and its tips.
+ * deliver the app and its on-demand modules and its updates.
  * Open-source code from Google that F-Droid's build carries too (AndroidX,
  * Jetpack Compose, Mozc) is not counted.
  *

@@ -21,7 +21,6 @@ import com.wasimaster.wmkeyboard.core.icons.symbols.outlined.Public
 import com.wasimaster.wmkeyboard.core.icons.symbols.outlined.Save
 import com.wasimaster.wmkeyboard.core.icons.symbols.outlined.SwapHoriz
 import com.wasimaster.wmkeyboard.core.icons.symbols.outlined.SystemUpdate
-import com.wasimaster.wmkeyboard.core.icons.symbols.outlined.VolunteerActivism
 import com.wasimaster.wmkeyboard.core.icons.symbols.outlined.Translate
 import androidx.compose.material3.Icon
 import androidx.compose.runtime.Composable
@@ -172,7 +171,6 @@ private fun texts(source: NetSource): Pair<Int, Int> = when (source) {
     NetSource.LINK_IMPORT -> R.string.netlog_source_link_import to R.string.netlog_sent_link_import
     NetSource.BACKUP -> R.string.netlog_source_backup to R.string.netlog_sent_backup
     NetSource.UPDATES -> R.string.netlog_source_updates to R.string.netlog_sent_updates
-    NetSource.SUPPORTERS -> R.string.netlog_source_supporters to R.string.netlog_sent_supporters
     NetSource.KDE_CONNECT -> R.string.netlog_source_kde_connect to R.string.netlog_sent_kde_connect
     NetSource.HOME_ASSISTANT -> R.string.netlog_source_home_assistant to R.string.netlog_sent_home_assistant
     NetSource.SMARTTHINGS -> R.string.netlog_source_smartthings to R.string.netlog_sent_smartthings
@@ -205,7 +203,6 @@ private fun ownerRoute(source: NetSource): String? = when (source) {
     NetSource.UPDATES -> "about"
     NetSource.DOWNLOAD_SEMANTIC -> "ai"
     NetSource.DOWNLOAD_IMAGEGEN -> "sticker_generator"
-    NetSource.SUPPORTERS -> "supporters"
     NetSource.PLUGINS -> "plugins"
     else -> null
 }
@@ -228,7 +225,6 @@ private fun fallbackIcon(source: NetSource): ImageVector = when (source) {
     NetSource.BACKUP -> Icons.Outlined.Save
     NetSource.SYNONYMS -> Icons.Outlined.SwapHoriz
     NetSource.UPDATES -> Icons.Outlined.SystemUpdate
-    NetSource.SUPPORTERS -> Icons.Outlined.VolunteerActivism
     NetSource.OTHER -> Icons.Outlined.Public
     else -> Icons.Outlined.CloudDownload
 }
@@ -255,8 +251,6 @@ private val DataSaverSources = NetSource.entries.toSet() - setOf(
     NetSource.PLUGINS,
     // A few small polls while the panel is open, on the user's say-so.
     NetSource.SMARTTHINGS, NetSource.TUYA, NetSource.SWITCHBOT,
-    // One small list, fetched only when its button is pressed.
-    NetSource.SUPPORTERS,
     // One small request per share the user pressed; its own switch is on the Location page.
     NetSource.LOCATION,
     NetSource.LINK_IMPORT, NetSource.SYNONYMS, NetSource.OCR_ONLINE, NetSource.OTHER,

@@ -180,8 +180,6 @@ enum class NetSource(
     BACKUP("backup"),
     UPDATES("updates", background = true),
 
-    /** About › Supporters, when its refresh button is pressed. */
-    SUPPORTERS("supporters"),
     /** A file sent or received by the Send files tool (#729): a link or a device nearby. */
     SEND("send", ToolbarTool.SEND_FILES),
     KDE_CONNECT("kde_connect", ToolbarTool.KDE_CONNECT),
