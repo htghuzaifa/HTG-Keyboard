@@ -13,7 +13,7 @@
   <a href="https://github.com/htghuzaifa/HTG-Keyboard/releases/latest"><img src="https://img.shields.io/github/v/release/htghuzaifa/HTG-Keyboard?style=flat-square&label=Release&color=3DDC84&logo=android&logoColor=white" alt="Latest release"></a>
   <a href="https://github.com/htghuzaifa/HTG-Keyboard/releases"><img src="https://img.shields.io/github/downloads/htghuzaifa/HTG-Keyboard/total?style=flat-square&label=Downloads&color=6C5CE7" alt="Downloads"></a>
   <a href="https://github.com/htghuzaifa/HTG-Keyboard/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/htghuzaifa/HTG-Keyboard/ci.yml?style=flat-square&label=CI&logo=githubactions&logoColor=white" alt="CI"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-1f6feb?style=flat-square" alt="MIT license"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-AGPL_v3-1f6feb?style=flat-square" alt="AGPL-3.0 license"></a>
 </p>
 
 <p align="center">
@@ -31,8 +31,9 @@
 > **HTG Keyboard is a fork of [WM Keyboard](https://github.com/wasi-master/wmkeyboard), created by
 > [Wasi Master](https://github.com/wasi-master).** Every feature, every layout, every dictionary and
 > the whole typing engine were built by them — this repository carries that work forward under a new
-> name, with updates served from here. The MIT licence and the upstream copyright line are kept
-> intact in [LICENSE](LICENSE) and in the app's About screen. If you like this keyboard, the credit
+> name, with updates served from here. Wasi Master's MIT notice and copyright line are kept
+> intact in [LICENSE-MIT](LICENSE-MIT) and in the app's About screen, and the fork carries the work
+> forward under the AGPL-3.0. If you like this keyboard, the credit
 > is theirs; consider [supporting the original project](https://www.supportkori.com/wasimaster).
 
 ---
@@ -110,4 +111,7 @@ For code, run `./gradlew unitTests` before opening a PR.
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+The GNU Affero General Public License v3.0 or later — see [LICENSE](LICENSE). The code
+written for WM Keyboard remains Wasi Master's, under the MIT licence: his notice travels with
+the code in [LICENSE-MIT](LICENSE-MIT) and in the app's About screen, so the original terms and
+credit stay attached to the work this fork is built on.

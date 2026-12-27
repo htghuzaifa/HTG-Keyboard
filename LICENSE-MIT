@@ -1,3 +1,15 @@
+The MIT notice for WM Keyboard, the upstream project this fork carries on.
+
+HTG Keyboard is a fork of WM Keyboard by Wasi Master
+(https://github.com/wasi-master/wmkeyboard). The code written for
+WM Keyboard remains his, and the MIT licence under which he released
+it requires its notice to travel with that code — reproduced below,
+unchanged. The combined work is licensed under the GNU AGPL-3.0; see
+LICENSE. This file carries the upstream notice, and the credit the
+fork owes it.
+
+---
+
 MIT License
 
 Copyright (c) 2026 Wasi Master
@@ -19,11 +31,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-
----
-
-HTG Keyboard is a fork of WM Keyboard.
-Copyright (c) 2026 Wasi Master — the original author of WM Keyboard.
-Fork maintained by HTG Huzaifa.
-https://github.com/wasi-master/wmkeyboard · https://github.com/htghuzaifa/HTG-Keyboard

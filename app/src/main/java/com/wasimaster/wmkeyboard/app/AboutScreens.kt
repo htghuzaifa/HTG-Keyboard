@@ -2142,10 +2142,11 @@ internal fun AboutSettings(
         item(level = SettingLevel.STANDARD) {
             // The licence identifier and the copyright line travel verbatim. The
             // upstream line comes first: every line of code under this app was
-            // written for WM Keyboard, and the MIT notice is not just legalese
-            // here, it is the credit.
-            NavRow(R.string.about_licence_title, "MIT, © 2026 Wasi Master · forked by HTG Huzaifa") {
-                onOpenLicenseText("mit-wmkeyboard.txt")
+            // written for WM Keyboard, and his MIT notice is not just legalese
+            // here, it is the credit. The fork itself is AGPL-3.0 now, and the
+            // text the row opens carries both, his notice first.
+            NavRow(R.string.about_licence_title, "AGPL-3.0, © 2026 Wasi Master (MIT) · forked by HTG Huzaifa") {
+                onOpenLicenseText("htg-keyboard.txt")
             }
         }
         item(level = SettingLevel.STANDARD) {

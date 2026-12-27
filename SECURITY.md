@@ -21,6 +21,6 @@ Instead, please use GitHub's private vulnerability reporting feature to report t
 3. Click the **Report a vulnerability** button.
 4. Provide as much detail as possible, including steps to reproduce the issue, the potential impact, and any possible mitigations.
 
-HTG Keyboard is a fork of WM Keyboard by Wasi Master (MIT). Vulnerabilities that are in the original upstream code should be reported to the upstream repository, so the fix reaches every fork; vulnerabilities in this fork's own changes should be reported here.
+HTG Keyboard is a fork of WM Keyboard by Wasi Master — his code stays under his MIT notice (kept in LICENSE-MIT), and this fork is licensed under the AGPL-3.0. Vulnerabilities that are in the original upstream code should be reported to the upstream repository, so the fix reaches every fork; vulnerabilities in this fork's own changes should be reported here.
 
 We will review the report, triage the issue, and respond to you as soon as possible. Thank you for helping to keep HTG Keyboard secure!

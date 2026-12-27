@@ -71,10 +71,10 @@ The **App** group, under Community, holds six rows:
 - **Show what's new after an update** opens those same notes by themselves the first time the app opens after an update, once per version. A first install doesn't show them. If you open the app from the "Updated to" notification instead, the notes it opens are that once. On by default; turn it off to only read them from the row above.
 - **New settings** brings back the bar that walks through the settings the latest update added, with their gold borders, after you've closed it or cleared the borders. On a first install there is nothing to show yet. See [Seeing what an update added](/reference/settings/#seeing-what-an-update-added).
 - **Skip new settings that are switched off** (Standard, off by default) makes that walk pass over a new setting that another setting is hiding, such as the arrow row's keys while the arrow row is off, instead of showing it greyed out.
-- **Licence** shows "MIT, © 2026 Wasi Master" and opens the app's own MIT licence text in full underneath it, monospaced and horizontally scrollable.
+- **Licence** shows "AGPL-3.0, © 2026 Wasi Master (MIT) · forked by HTG Huzaifa" and opens the app's own licence text in full underneath it — Wasi Master's MIT notice first, then the AGPL-3.0 the fork carries the work forward under — monospaced and horizontally scrollable.
 - **Source code** opens the GitHub repository directly in your browser; unlike the Share rows further down, this one navigates immediately rather than opening a share sheet.
 
-Underneath the group, a caption spells out what the MIT licence means in practice: you can use, modify, and redistribute the app, provided the copyright notice and licence text travel with it.
+Underneath the group, a caption spells out what the licence means in practice: you can use, modify, and redistribute the app, provided the copyright notice and licence text travel with it.
 
 ## Opening your data and diagnostics
 
@@ -416,10 +416,10 @@ See [Privacy at a glance](/privacy/overview/) and [Network policy](/privacy/netw
 
 ## Details & edge cases
 
-- **The licence-text screen's title is always "Licence," never the specific component's name.** Tapping into AndroidX's Apache-2.0 text or the app's own MIT text lands on a top bar that says "Licence" either way, so rely on the row you tapped (or the text itself) to know which one you're reading.
+- **The licence-text screen's title is always "Licence," never the specific component's name.** Tapping into AndroidX's Apache-2.0 text or the app's own licence text lands on a top bar that says "Licence" either way, so rely on the row you tapped (or the text itself) to know which one you're reading.
 - **Several bundled components share one licence asset.** Every Apache-2.0 entry opens the same Apache-2.0 text rather than a per-project copy: AndroidX, Kotlin, Coil, OkHttp & Okio, ZXing, OpenCC, Harper, and, outside the F-Droid build, LiteRT/LiteRT-LM. The per-project attribution (name, what it's used for, copyright line) is what you saw on the list row before tapping in.
 - **Licence texts don't reflow.** They're hard-wrapped at a fixed column width and rendered monospaced, so long lines scroll sideways instead of wrapping to the screen width.
-- **The word-list attribution splits by kind, not by download status.** The three word lists that ship as source (seed bigrams, loanword map, offensive-word list) are covered by the app's own MIT licence. Every wordlist you download separately keeps its own upstream licence, listed under Open-source licences whether or not you've actually downloaded it yet.
+- **The word-list attribution splits by kind, not by download status.** The three word lists that ship as source (seed bigrams, loanword map, offensive-word list) are covered by the app's own licence. Every wordlist you download separately keeps its own upstream licence, listed under Open-source licences whether or not you've actually downloaded it yet.
 - **Sharing a link isn't the same as opening one.** The three Share rows always hand off to the system share sheet with a pre-filled message. Source code, Report a bug, User guide and Privacy policy open a browser tab directly, and so does any row inside the licence browser without a bundled text. Email the developer is the odd one out again: it opens a mail composer, not a browser or a share sheet.
 - **A report is a draft, not a submission.** Both the Feedback rows and the AI panel's Report button hand you something to read and edit. Nothing is sent until you send it, and the app has no reporting server of its own.
 

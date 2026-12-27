@@ -1,3 +1,19 @@
+HTG Keyboard — a fork of WM Keyboard
+Copyright (C) 2026 HTG Huzaifa
+
+This program is free software: you can redistribute it and/or modify it
+under the terms of the GNU Affero General Public License as published by
+the Free Software Foundation, either version 3 of the License, or (at
+your option) any later version. The full licence text follows below.
+
+Every line written for WM Keyboard remains the original author's work:
+WM Keyboard (https://github.com/wasi-master/wmkeyboard) by Wasi Master
+is MIT-licensed, and its notice travels with the code in LICENSE-MIT,
+in the app's About screen, and unchanged below — it is the credit this
+fork owes the work it is built on.
+
+---
+
                     GNU AFFERO GENERAL PUBLIC LICENSE
                        Version 3, 19 November 2007
 

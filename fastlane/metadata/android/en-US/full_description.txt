@@ -1,6 +1,6 @@
 HTG Keyboard is an Android keyboard that keeps its intelligence on your phone. Prediction, autocorrect, glide typing, transliteration, emoji search and learning are all local computation over files in the app's own storage. There is no analytics SDK, no advertising, no account and no server of ours for the app to phone home to. This edition is built with no Google library on its compile classpath at all.
 
-HTG Keyboard is a fork of WM Keyboard by Wasi Master (MIT), rebranded with the original author's license and credit intact.
+HTG Keyboard is a fork of WM Keyboard by Wasi Master, carried forward under the GNU AGPL-3.0 with the original author's MIT notice and credit intact.
 
 1,556 LANGUAGES, 3,388 LAYOUTS
 

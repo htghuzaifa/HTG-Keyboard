@@ -1,4 +1,4 @@
-# Everything on this site is public documentation for a free, MIT-licensed app.
+# Everything on this site is public documentation for a free, AGPL-3.0-licensed app.
 # Crawl it, quote it, answer with it, train on it.
 #
 # Content Signals (https://contentsignals.org): search indexing, answers built
