@@ -1,0 +1,9 @@
+The green HTG mark is now the app icon everywhere: launcher, themed icon,
+store listing, TV banner, docs and press kit. The board comes alive out of
+the box (Spring opening, Grow key press, Zoom popup, Wave layer change).
+What you type goes in as typed — autocorrect ships off, and when you want
+it back the Typing row is a picker: Minimal, Normal (replace only when the
+engine is sure), High. A new install asks for the default keyboard and
+nothing else; an install that never took the tour resolves to Simple.
+Roman Urdu vocabulary reviewed and doubled to 1,110 spellings. Aurora is
+the default theme. The Settings links CI job gets the heap its merge needs.
