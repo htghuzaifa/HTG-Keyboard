@@ -2,7 +2,7 @@
 
 ## Supported Versions
 
-Security updates are only provided for the latest release of WM Keyboard. We encourage all users to always update to the latest version to ensure they have the most recent security patches and features.
+Security updates are only provided for the latest release of HTG Keyboard. We encourage all users to always update to the latest version to ensure they have the most recent security patches and features.
 
 | Version | Supported          |
 | ------- | ------------------ |
@@ -11,9 +11,9 @@ Security updates are only provided for the latest release of WM Keyboard. We enc
 
 ## Reporting a Vulnerability
 
-We take the security of WM Keyboard seriously. If you discover a security vulnerability, please report it privately.
+We take the security of HTG Keyboard seriously. If you discover a security vulnerability, please report it privately.
 
-**Please do not open a public issue.** 
+**Please do not open a public issue.**
 
 Instead, please use GitHub's private vulnerability reporting feature to report the issue:
 1. Go to the **Security** tab of this repository.
@@ -21,6 +21,6 @@ Instead, please use GitHub's private vulnerability reporting feature to report t
 3. Click the **Report a vulnerability** button.
 4. Provide as much detail as possible, including steps to reproduce the issue, the potential impact, and any possible mitigations.
 
-Alternatively, you can report the vulnerability by emailing **arianmollik323@gmail.com**.
+HTG Keyboard is a fork of WM Keyboard by Wasi Master (MIT). Vulnerabilities that are in the original upstream code should be reported to the upstream repository, so the fix reaches every fork; vulnerabilities in this fork's own changes should be reported here.
 
-We will review the report, triage the issue, and respond to you as soon as possible. Thank you for helping to keep WM Keyboard secure!
+We will review the report, triage the issue, and respond to you as soon as possible. Thank you for helping to keep HTG Keyboard secure!

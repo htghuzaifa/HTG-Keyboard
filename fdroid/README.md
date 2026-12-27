@@ -1,8 +1,8 @@
 # F-Droid build recipe
 
-`com.wasimaster.wmkeyboard.yml` is the recipe F-Droid builds the app from. It is
+`com.htg.keyboard.yml` is the recipe F-Droid builds the app from. It is
 **not** read by F-Droid from this repository: it is copied to
-`metadata/com.wasimaster.wmkeyboard.yml` inside a fork of
+`metadata/com.htg.keyboard.yml` inside a fork of
 [fdroiddata](https://gitlab.com/fdroid/fdroiddata) and submitted as a merge
 request. The copy lives here so the recipe is versioned next to the code that
 has to keep satisfying it. The walk-through is in
@@ -518,12 +518,12 @@ curl -sS --http1.1 -o config.tar.gz \
 tar xzf config.tar.gz && mv fdroiddata-master-config/config .
 curl -sS --http1.1 -o metadata.json \
   'https://gitlab.com/fdroid/fdroiddata/-/raw/master/schemas/metadata.json'
-mkdir -p metadata && cp ~/Work/WMKeyboard/fdroid/com.wasimaster.wmkeyboard.yml metadata/
+mkdir -p metadata && cp ~/Work/WMKeyboard/fdroid/com.htg.keyboard.yml metadata/
 export PATH=/tmp/fdsvenv/bin:$PATH
 fdroid lint com.wasimaster.wmkeyboard        # must exit 0 and print nothing
 fdroid rewritemeta com.wasimaster.wmkeyboard # must leave the file unchanged
 fdroid checkupdates --auto com.wasimaster.wmkeyboard  # must leave the file unchanged
-check-jsonschema --schemafile metadata.json metadata/com.wasimaster.wmkeyboard.yml
+check-jsonschema --schemafile metadata.json metadata/com.htg.keyboard.yml
 ```
 
 The fifth job, `fdroid build`, runs the real build in an image provisioned like
@@ -533,7 +533,7 @@ build on every tag, in the same image, so a dry run of the workflow
 
 When `rewritemeta` does disagree with you, its job uploads what it wanted under
 `tmp/` in the job artifacts, reachable at
-`.../-/jobs/<job id>/artifacts/raw/tmp/com.wasimaster.wmkeyboard.yml`. Diffing
+`.../-/jobs/<job id>/artifacts/raw/tmp/com.htg.keyboard.yml`. Diffing
 against that is faster than guessing.
 
 ## Why there is no `AntiFeatures` block
