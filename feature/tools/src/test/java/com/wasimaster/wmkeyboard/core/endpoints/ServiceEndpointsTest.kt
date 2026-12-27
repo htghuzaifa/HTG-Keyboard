@@ -48,11 +48,11 @@ class ServiceEndpointsTest {
     @Test
     fun theDefaultsAreTheAddressesUsedBeforeOverridesExisted() {
         assertEquals(
-            "https://raw.githubusercontent.com/wasi-master/wmkeyboard-data/HEAD/vocab/en/x.wmvocab.json.gz",
+            "https://raw.githubusercontent.com/htghuzaifa/wmkeyboard-data/HEAD/vocab/en/x.wmvocab.json.gz",
             ServiceRepo.DATA.default.rawUrl("vocab/en/x.wmvocab.json.gz"),
         )
         assertEquals(
-            "https://raw.githubusercontent.com/wasi-master/wmkeyboard-addon-repository/HEAD/fonts/noto-color-emoji.ttf",
+            "https://raw.githubusercontent.com/htghuzaifa/wmkeyboard-addon-repository/HEAD/fonts/noto-color-emoji.ttf",
             ServiceRepo.ADDONS.default.rawUrl("fonts/noto-color-emoji.ttf"),
         )
         assertEquals(

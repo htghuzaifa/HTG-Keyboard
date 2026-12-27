@@ -29,7 +29,7 @@ class NgramPackCatalogTest {
     @Test
     fun urlsPointAtTheDataRepo() {
         for (entry in NgramPackCatalog.entries) {
-            assertTrue(entry.bigramUrl().startsWith("https://raw.githubusercontent.com/wasi-master/wmkeyboard-data/"))
+            assertTrue(entry.bigramUrl().startsWith("https://raw.githubusercontent.com/htghuzaifa/wmkeyboard-data/"))
             assertTrue(entry.bigramUrl().endsWith(".txt.gz"))
             assertTrue(entry.trigramUrl().endsWith(".txt.gz"))
         }

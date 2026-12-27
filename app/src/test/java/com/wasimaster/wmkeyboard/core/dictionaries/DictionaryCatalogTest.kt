@@ -56,7 +56,7 @@ class DictionaryCatalogTest {
         for (entry in DictionaryCatalog.entries) {
             val stem = entry.fileStem ?: "${entry.repoCode}_${entry.suffix}"
             assertEquals(
-                "https://raw.githubusercontent.com/wasi-master/wmkeyboard-data/HEAD/data/${entry.repoCode}/$stem.txt.gz",
+                "https://raw.githubusercontent.com/htghuzaifa/wmkeyboard-data/HEAD/data/${entry.repoCode}/$stem.txt.gz",
                 entry.url,
             )
         }
@@ -169,10 +169,10 @@ class DictionaryCatalogTest {
         val en = DictionaryCatalog.forLanguage("en").filter { it.source == WordlistSource.AOSP }
         assertEquals(
             listOf(
-                "https://raw.githubusercontent.com/wasi-master/wmkeyboard-data/HEAD/data/en/en_aosp.txt.gz",
-                "https://raw.githubusercontent.com/wasi-master/wmkeyboard-data/HEAD/data/en/en_gb_aosp.txt.gz",
-                "https://raw.githubusercontent.com/wasi-master/wmkeyboard-data/HEAD/data/en/en_ca_aosp.txt.gz",
-                "https://raw.githubusercontent.com/wasi-master/wmkeyboard-data/HEAD/data/en/en_au_aosp.txt.gz",
+                "https://raw.githubusercontent.com/htghuzaifa/wmkeyboard-data/HEAD/data/en/en_aosp.txt.gz",
+                "https://raw.githubusercontent.com/htghuzaifa/wmkeyboard-data/HEAD/data/en/en_gb_aosp.txt.gz",
+                "https://raw.githubusercontent.com/htghuzaifa/wmkeyboard-data/HEAD/data/en/en_ca_aosp.txt.gz",
+                "https://raw.githubusercontent.com/htghuzaifa/wmkeyboard-data/HEAD/data/en/en_au_aosp.txt.gz",
             ),
             en.map { it.url },
         )

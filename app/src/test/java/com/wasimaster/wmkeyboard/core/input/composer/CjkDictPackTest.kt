@@ -30,7 +30,7 @@ class CjkDictPackTest {
         // A pack is unavailable if either the path or the checksum is missing.
         assertFalse(pinyin.copy(path = "").available)
         // The path resolves against the data repository, at its default here.
-        assertEquals("https://raw.githubusercontent.com/wasi-master/wmkeyboard-data/HEAD/cjk/pinyin_v2.tsv", pinyin.url)
+        assertEquals("https://raw.githubusercontent.com/htghuzaifa/wmkeyboard-data/HEAD/cjk/pinyin_v2.tsv", pinyin.url)
         assertFalse(pinyin.copy(sha256 = "").available)
         // Every shipped pack is hosted, so none of them renders as unavailable.
         assertTrue(CjkDictCatalog.packs.all { it.available })

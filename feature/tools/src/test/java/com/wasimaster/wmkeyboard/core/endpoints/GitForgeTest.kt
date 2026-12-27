@@ -13,9 +13,9 @@ class GitForgeTest {
 
     @Test
     fun githubIsTheAddressTheCatalogsUseToday() {
-        val data = RepoLocation(GitForge.GITHUB, "github.com", "wasi-master", "wmkeyboard-data")
+        val data = RepoLocation(GitForge.GITHUB, "github.com", "htghuzaifa", "wmkeyboard-data")
         assertEquals(
-            "https://raw.githubusercontent.com/wasi-master/wmkeyboard-data/HEAD/data/en/en_50k.txt.gz",
+            "https://raw.githubusercontent.com/htghuzaifa/wmkeyboard-data/HEAD/data/en/en_50k.txt.gz",
             data.rawUrl("data/en/en_50k.txt.gz"),
         )
     }
