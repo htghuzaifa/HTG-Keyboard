@@ -32,13 +32,19 @@ internal val ToolSetupTools = setOf(
 /**
  * The wizard's live page list.
  *
- * The persona answers *grow* it. An unanswered quiz is the short path — the
- * same one "keep it simple" gets: turn the keyboard on, answer the quiz, done.
- * The progress row at the top is the first thing anyone sees, and a long row
- * of steps on a screen where nothing has been asked yet is the whole wizard
- * reading as a chore. "A good middle" adds the haptics and gesture pages and
- * a typing test; "show me everything" adds the theme, the feature tour and the
- * tool pages on top. The progress row animates each one in.
+ * A fresh install asks one thing only: turn the keyboard on and make it the
+ * default — the welcome page's two steps, which finish themselves as they
+ * are completed, and nothing else. The languages page joins only when the
+ * phone itself already types in more than one. Everything the quiz used to
+ * ask one screen after install is better shipped than asked: the depth is
+ * Simple for whoever never answers, the toolbar keeps the recommended tool
+ * set, and every other answer already has a shipped default.
+ *
+ * The quiz is a replay page. "Run setup again" under About still walks a
+ * willing user through every question, and its answers grow the rest of the
+ * run exactly as before: "a good middle" adds the haptics and gesture pages
+ * and a typing test, "show me everything" adds the theme, the feature tour
+ * and the tool pages on top. The progress row animates each one in.
  *
  * There is no page for the app's own language: it follows the phone's, and
  * someone who reads another language first has already set the phone to it.
@@ -61,6 +67,10 @@ internal fun onboardingPages(
     if (restored) return@filter page == OnboardingPage.WELCOME
     when (page) {
         OnboardingPage.WELCOME -> !(replay && imeReady)
+        // The quiz belongs to a replay. A fresh run that never asks has its
+        // answers in the shipped defaults, and one question fewer is the
+        // whole point of the short path.
+        OnboardingPage.PERSONA -> replay
         // Unanswered means one language, the same as answering "just one":
         // most people type in one, the page seeds itself from the phone's own
         // languages anyway, and "two or more" brings the page back. A second
@@ -76,7 +86,6 @@ internal fun onboardingPages(
         OnboardingPage.TOOL_SETUP ->
             persona.personaDepth == PersonaDepth.POWER &&
                 enabledTools.any { it in ToolSetupTools }
-        else -> true
     }
 }
 

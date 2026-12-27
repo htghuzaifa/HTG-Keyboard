@@ -20,11 +20,18 @@ class OnboardingGraphTest {
     ) = onboardingPages(persona, enabledTools, enabledLanguageCount, replay, imeReady)
 
     @Test
-    fun `fresh run with unanswered quiz takes the short path`() {
+    fun `fresh run asks for the keyboard and nothing else`() {
+        assertEquals(listOf(OnboardingPage.WELCOME), pages(enabledLanguageCount = 1))
         assertEquals(
-            listOf(OnboardingPage.WELCOME, OnboardingPage.PERSONA),
-            pages(enabledLanguageCount = 1),
+            listOf(OnboardingPage.WELCOME, OnboardingPage.LANGUAGES),
+            pages(enabledLanguageCount = 2),
         )
+    }
+
+    @Test
+    fun `the quiz waits behind run setup again`() {
+        assertFalse(OnboardingPage.PERSONA in pages(replay = false))
+        assertTrue(OnboardingPage.PERSONA in pages(replay = true, imeReady = true))
     }
 
     @Test
@@ -34,10 +41,12 @@ class OnboardingGraphTest {
 
     @Test
     fun `answering only ever adds pages`() {
-        val unanswered = pages(enabledLanguageCount = 1)
+        val unanswered = pages(replay = true, imeReady = true, enabledLanguageCount = 1)
         for (depth in PersonaDepth.entries) {
             val answered = pages(
                 persona = OnboardingSettings(personaDepth = depth),
+                replay = true,
+                imeReady = true,
                 enabledLanguageCount = 1,
             )
             assertTrue(
@@ -48,6 +57,8 @@ class OnboardingGraphTest {
         assertTrue(
             pages(
                 persona = OnboardingSettings(personaDepth = PersonaDepth.BALANCED),
+                replay = true,
+                imeReady = true,
                 enabledLanguageCount = 1,
             ).size > unanswered.size,
         )
@@ -55,6 +66,8 @@ class OnboardingGraphTest {
         assertTrue(
             pages(
                 persona = OnboardingSettings(personaLanguages = PersonaLanguages.MANY),
+                replay = true,
+                imeReady = true,
                 enabledLanguageCount = 1,
             ).containsAll(unanswered + OnboardingPage.LANGUAGES),
         )
@@ -64,20 +77,24 @@ class OnboardingGraphTest {
     fun `minimal persona skips the fine-tuning pages`() {
         val result = pages(
             persona = OnboardingSettings(personaDepth = PersonaDepth.MINIMAL),
+            replay = true,
+            imeReady = true,
             enabledLanguageCount = 1,
         )
-        assertEquals(listOf(OnboardingPage.WELCOME, OnboardingPage.PERSONA), result)
+        assertEquals(listOf(OnboardingPage.PERSONA), result)
     }
 
     @Test
     fun `balanced persona gets feedback, gestures and the typing test only`() {
         val result = pages(
             persona = OnboardingSettings(personaDepth = PersonaDepth.BALANCED),
+            replay = true,
+            imeReady = true,
             enabledLanguageCount = 1,
         )
         assertEquals(
             listOf(
-                OnboardingPage.WELCOME, OnboardingPage.PERSONA, OnboardingPage.FEEDBACK,
+                OnboardingPage.PERSONA, OnboardingPage.FEEDBACK,
                 OnboardingPage.GESTURES, OnboardingPage.TRY,
             ),
             result,
@@ -86,7 +103,11 @@ class OnboardingGraphTest {
 
     @Test
     fun `power persona gets the theme, the tour and the tools page`() {
-        val result = pages(persona = OnboardingSettings(personaDepth = PersonaDepth.POWER))
+        val result = pages(
+            persona = OnboardingSettings(personaDepth = PersonaDepth.POWER),
+            replay = true,
+            imeReady = true,
+        )
         assertTrue(OnboardingPage.LOOK in result)
         assertTrue(OnboardingPage.DISCOVER in result)
         assertTrue(OnboardingPage.TOOLS in result)
@@ -99,11 +120,11 @@ class OnboardingGraphTest {
         val power = OnboardingSettings(personaDepth = PersonaDepth.POWER)
         assertTrue(
             OnboardingPage.TOOL_SETUP in
-                pages(persona = power, enabledTools = listOf(ToolbarTool.WEATHER)),
+                pages(persona = power, enabledTools = listOf(ToolbarTool.WEATHER), replay = true, imeReady = true),
         )
         assertFalse(
             OnboardingPage.TOOL_SETUP in
-                pages(persona = power, enabledTools = listOf(ToolbarTool.EMOJI)),
+                pages(persona = power, enabledTools = listOf(ToolbarTool.EMOJI), replay = true, imeReady = true),
         )
         // Balanced users with the calendar tool on still skip it: the page is
         // power-user territory now.
@@ -112,6 +133,8 @@ class OnboardingGraphTest {
                 pages(
                     persona = OnboardingSettings(personaDepth = PersonaDepth.BALANCED),
                     enabledTools = listOf(ToolbarTool.CALENDAR),
+                    replay = true,
+                    imeReady = true,
                 ),
         )
     }
@@ -142,7 +165,7 @@ class OnboardingGraphTest {
     @Test
     fun `resolvePageIndex finds the current page`() {
         val list = pages()
-        assertEquals(2, resolvePageIndex(list, OnboardingPage.LANGUAGES))
+        assertEquals(1, resolvePageIndex(list, OnboardingPage.LANGUAGES))
     }
 
     @Test
