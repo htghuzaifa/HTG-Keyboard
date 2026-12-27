@@ -235,13 +235,21 @@ internal object AnimationPrefs {
     private val LAYERS_SPEED = floatPreferencesKey("animation_layers_speed")
     private val PANELS_SPEED = floatPreferencesKey("animation_panels_speed")
 
+    /**
+     * The pick of handing [AnimationSettings.keyPress] back to the theme.
+     * Written out rather than cleared: a cleared entry reads as the shipped
+     * default, which is a motion on this build, so the theme would never
+     * keep its hand-back — it would come back as Grow.
+     */
+    private const val FROM_THEME = "THEME"
+
     /** What is stored, with [defaults] for what is not or no longer means anything. */
     fun read(p: Preferences, defaults: AnimationSettings): AnimationSettings {
         val shared = within(p[SPEED], AnimationSpeedRange)
         return AnimationSettings(
             suggestions = entry(p[SUGGESTIONS], SuggestionMotion.entries) ?: defaults.suggestions,
             opening = entry(p[OPENING], OpeningMotions) ?: defaults.opening,
-            keyPress = keyPressMotionOrNull(p[KEY_PRESS]) ?: defaults.keyPress,
+            keyPress = keyPress(p, defaults.keyPress),
             keyPressStrength = within(p[KEY_PRESS_STRENGTH], KeyPressStrengthRange) ?: defaults.keyPressStrength,
             keyPopup = entry(p[KEY_POPUP], KeyPopupMotion.entries) ?: defaults.keyPopup,
             layers = entry(p[LAYERS], LayerMotions) ?: defaults.layers,
@@ -265,7 +273,7 @@ internal object AnimationPrefs {
         if (new.opening != old.opening) p[OPENING] = new.opening.name
         if (new.keyPress != old.keyPress) {
             val press = new.keyPress
-            if (press == null) p.remove(KEY_PRESS) else p[KEY_PRESS] = press.name
+            if (press == null) p[KEY_PRESS] = FROM_THEME else p[KEY_PRESS] = press.name
         }
         if (new.keyPressStrength != old.keyPressStrength) {
             p[KEY_PRESS_STRENGTH] = new.keyPressStrength.coerceIn(KeyPressStrengthRange)
@@ -289,4 +297,8 @@ internal object AnimationPrefs {
 
     private fun within(value: Float?, range: ClosedFloatingPointRange<Float>): Float? =
         value?.takeIf { it.isFinite() }?.coerceIn(range)
+
+    /** The key press the store holds: the theme's own, a motion, or [fallback]. */
+    private fun keyPress(p: Preferences, fallback: KeyPressMotion?): KeyPressMotion? =
+        if (p[KEY_PRESS] == FROM_THEME) null else (keyPressMotionOrNull(p[KEY_PRESS]) ?: fallback)
 }
