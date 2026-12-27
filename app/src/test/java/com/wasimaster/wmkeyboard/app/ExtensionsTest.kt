@@ -80,7 +80,7 @@ class ExtensionsTest {
     fun `the onboarding answer maps to the depth the defaults are picked by`() {
         assertEquals(SettingsDepth.MINIMAL, PersonaDepth.MINIMAL.settingsDepth())
         assertEquals(SettingsDepth.STANDARD, PersonaDepth.BALANCED.settingsDepth())
-        assertEquals(SettingsDepth.STANDARD, PersonaDepth.UNSET.settingsDepth())
+        assertEquals(SettingsDepth.SIMPLE, PersonaDepth.UNSET.settingsDepth())
         assertEquals(SettingsDepth.EVERYTHING, PersonaDepth.POWER.settingsDepth())
     }
 

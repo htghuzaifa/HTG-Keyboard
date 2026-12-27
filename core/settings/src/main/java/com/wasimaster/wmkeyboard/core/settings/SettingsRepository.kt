@@ -9555,8 +9555,10 @@ enum class HelpPictures { ASK, ALL, ONE_BY_ONE, OFF }
 /**
  * How much of the settings app is shown; see [AppUiSettings.settingsDepth].
  * [AUTO] follows the onboarding answer: "keep it simple" is [MINIMAL], "show
- * me everything" is [EVERYTHING], and the middle answer or no answer at all
- * is [STANDARD]. Resolve it with [KeyboardSettings.settingsDepthResolved].
+ * me everything" is [EVERYTHING], the middle answer is [STANDARD], and an
+ * install that never answered — enabled from the system screen, or updated
+ * past the wizard — gets [SIMPLE], the depth that matches the keyboards most
+ * people arrive from. Resolve it with [KeyboardSettings.settingsDepthResolved].
  *
  * Stored by name with a `valueOf` read, so a value added here is simply
  * absent from an older install's store and falls back to the default.
@@ -9732,14 +9734,17 @@ fun KeyboardSettings.settingsDepthResolved(): SettingsDepth = when (appUi.settin
 
 /**
  * The depth an onboarding answer stands for: "keep it simple" is
- * [SettingsDepth.SIMPLE], "show me everything" [SettingsDepth.EVERYTHING], and
- * the middle answer or none at all [SettingsDepth.STANDARD]. Never
- * [SettingsDepth.AUTO]. Onboarding lands [Extension.defaultsFor] this.
+ * [SettingsDepth.MINIMAL], "show me everything" [SettingsDepth.EVERYTHING],
+ * the middle answer [SettingsDepth.STANDARD], and no answer at all
+ * [SettingsDepth.SIMPLE] — a keyboard the user never took the tour of owes
+ * them the short list, not the long one. Never [SettingsDepth.AUTO].
+ * Onboarding lands [Extension.defaultsFor] this.
  */
 fun PersonaDepth.settingsDepth(): SettingsDepth = when (this) {
     PersonaDepth.MINIMAL -> SettingsDepth.MINIMAL
     PersonaDepth.POWER -> SettingsDepth.EVERYTHING
-    PersonaDepth.BALANCED, PersonaDepth.UNSET -> SettingsDepth.STANDARD
+    PersonaDepth.BALANCED -> SettingsDepth.STANDARD
+    PersonaDepth.UNSET -> SettingsDepth.SIMPLE
 }
 
 /**

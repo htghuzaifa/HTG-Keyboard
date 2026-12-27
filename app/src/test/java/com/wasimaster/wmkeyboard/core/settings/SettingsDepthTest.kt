@@ -29,9 +29,9 @@ class SettingsDepthTest {
     }
 
     @Test
-    fun `an install that never saw the quiz is standard`() {
+    fun `an install that never saw the quiz is simple`() {
         assertEquals(
-            SettingsDepth.STANDARD,
+            SettingsDepth.SIMPLE,
             settings(SettingsDepth.AUTO, PersonaDepth.UNSET).settingsDepthResolved(),
         )
     }
