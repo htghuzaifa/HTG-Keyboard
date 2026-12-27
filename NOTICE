@@ -11,6 +11,15 @@ attached to the code it covers wherever that code goes.
 The combined work in this repository is licensed under the
 GNU Affero General Public License v3.0 or later — see LICENSE.
 
+About this fork
+---------------
+
+HTG Keyboard is a fork of WM Keyboard. This repository as a whole is
+licensed under the GNU AGPL-3.0 or later (see LICENSE). The code
+originally written for WM Keyboard remains Wasi Master's, under the MIT
+licence; the notice below travels with that code unchanged, and with it
+the credit for the work this fork is built on.
+
 ---
 
 MIT License
