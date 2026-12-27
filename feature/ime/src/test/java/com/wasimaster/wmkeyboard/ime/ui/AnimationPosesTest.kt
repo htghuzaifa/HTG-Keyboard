@@ -10,6 +10,7 @@ import com.wasimaster.wmkeyboard.core.settings.LoadLevel
 import com.wasimaster.wmkeyboard.core.settings.LayerMotions
 import com.wasimaster.wmkeyboard.core.settings.OpeningMotions
 import com.wasimaster.wmkeyboard.core.settings.SuggestionMotion
+import com.wasimaster.wmkeyboard.core.settings.stilled
 import com.wasimaster.wmkeyboard.core.settings.underLoad
 import com.wasimaster.wmkeyboard.core.settings.underPowerSaving
 import com.wasimaster.wmkeyboard.core.theme.KeyPressMotion
@@ -161,7 +162,7 @@ class AnimationPosesTest {
         assertFalse(reduced.panels)
         assertEquals(picked, KbMotion.of(on.underLoad(LoadLevel.HEAVY)).animations)
         val saving = on.copy(powerSaving = on.powerSaving.copy(dropAnimations = true)).underPowerSaving()
-        assertEquals(AnimationSettings(panels = picked.panels), KbMotion.of(saving).animations)
+        assertEquals(picked.stilled(), KbMotion.of(saving).animations)
         val keeping = on.copy(powerSaving = on.powerSaving.copy(dropAnimations = false)).underPowerSaving()
         assertEquals(picked, KbMotion.of(keeping).animations)
     }
@@ -169,8 +170,11 @@ class AnimationPosesTest {
     @Test
     fun `a key press of one's own goes over the theme's and keeps its light`() {
         val bloom = KbTouchBloom(Color.Red, light = 0.6f, radiusDp = 80f, dip = 0.2f, wobble = 0.1f)
-        assertSame(bloom, withOwnKeyPress(bloom, AnimationSettings()))
-        assertNull(withOwnKeyPress(null, AnimationSettings()))
+        // The theme keeps its bloom when the press is handed back to it, which
+        // is a pick of its own now that the board ships alive with one (#1860).
+        val handedBack = AnimationSettings(keyPress = null)
+        assertSame(bloom, withOwnKeyPress(bloom, handedBack))
+        assertNull(withOwnKeyPress(null, handedBack))
         val own = AnimationSettings(keyPress = KeyPressMotion.POP, keyPressStrength = 0.8f)
         assertEquals(bloom.copy(motion = KeyPressMotion.POP, dip = 0.8f), withOwnKeyPress(bloom, own))
         assertEquals(0f, withOwnKeyPress(null, own)!!.light, 0f)
