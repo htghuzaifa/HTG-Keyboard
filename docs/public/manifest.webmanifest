@@ -1,11 +1,11 @@
 {
-  "name": "WM Keyboard docs",
-  "short_name": "WM Keyboard",
+  "name": "HTG Keyboard docs",
+  "short_name": "HTG Keyboard",
   "start_url": "/",
   "display": "browser",
   "icons": [{ "src": "/favicon.png", "sizes": "64x64", "type": "image/png" }],
   "related_applications": [
-    { "platform": "play", "id": "com.wasimaster.wmkeyboard" }
+    { "platform": "play", "id": "com.htg.keyboard" }
   ],
   "prefer_related_applications": false
 }
