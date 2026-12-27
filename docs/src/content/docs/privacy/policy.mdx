@@ -1,6 +1,6 @@
 ---
 title: "Privacy policy (Google Play edition)"
-description: "The formal policy for the Google Play and GitHub builds: what HTG Keyboard collects (nothing, beyond a name a tipper asks to have listed), what stays on your device, what optional tools send where, and what Google's own libraries report."
+description: "The formal policy for the Google Play and GitHub builds: what HTG Keyboard collects (nothing), what stays on your device, what optional tools send where, and what Google's own libraries report."
 sidebar:
   label: "Privacy policy (Play)"
   order: 8
@@ -39,10 +39,8 @@ links to.
 
 HTG Keyboard collects nothing. There is no account, no advertising, no
 tracking, and no analytics or crash reporting that this project receives. What
-you type is processed on your device and stays there. The one thing the app
-ever sends to a server of this project is a name you typed yourself, after you
-chose to tip and asked to be listed, with a message if you wrote one; see
-[Tips](#tips).
+you type is processed on your device and stays there. Nothing you type is ever
+sent to a server of this project.
 
 One caveat: some features are built on Google's ML Kit and on Google Play
 services. The app cuts out ML Kit's usage reports and its translator's
@@ -54,8 +52,8 @@ and it is spelled out in full under
 **Privacy › Google libraries** set to **Off**, none of those Google components
 runs, and free software does their work instead.
 
-The app does not sell, rent or share personal information. Apart from a
-tipper's chosen name, it does not receive any in the first place.
+The app does not sell, rent or share personal information, and it does
+not receive any in the first place.
 
 ## What stays on your device
 
@@ -122,25 +120,6 @@ When you use one of these tools, your data is handled by that service under
 its own privacy policy, not this one. The app ships no key for the AI
 providers: those only work if you supply your own.
 
-## Tips
-
-The Google Play build can take a tip through Google Play billing, under
-About › Supporters. Google Play handles the payment, under
-[Google's privacy policy](https://policies.google.com/privacy). This project
-never sees your card, your Google account or your email address.
-
-If you type a name to be listed, then once Google Play confirms the payment
-the app sends that name, the message you typed (if any) and the purchase
-receipt (the product and Google Play's purchase token) to
-`wmkeyboard.pages.dev/api/play-tip`. The site asks Google whether the receipt
-is a real, paid order and, if it is, adds the name, the message, the word
-"Tip", the tier's list price in US dollars and the date to the public
-[Supporters](/start/supporters/) page. The app's own list shows the name only.
-With **Stay anonymous** on, or the name left empty, nothing is sent.
-Until the site has answered, the app keeps the name and receipt on your device
-and tries again when you next open Supporters, for up to 30 days. To have a
-name removed, email the address under [Contact](#contact).
-
 ## Backups
 
 Backups are optional and written to the destination you choose. That can be
@@ -154,9 +133,7 @@ developer. See [Backup and restore](/privacy/backup/).
 ## Children
 
 HTG Keyboard is not directed at children and collects no data from anyone,
-including children. The only thing ever received is the name and message a
-tipper chose to have listed, described under [Tips](#tips), and both are
-removed on request.
+including children.
 
 ## Google components inside the app
 
@@ -201,9 +178,8 @@ receives nothing from them.
 - **Downloadable fonts.** Some scripts' default keyboard font, and every
   Google font in the theme editor, are fetched by Google Play services' font
   provider. It receives the font name and this app's package name.
-- **Google Play libraries** in the Play Store build check for app updates,
-  fetch the on-device AI runtime when you first use it, and take a tip
-  through Google Play billing if you choose to leave one.
+- **Google Play libraries** in the Play Store build check for app updates
+  and fetch the on-device AI runtime when you first use it.
 
 **Privacy › Google libraries** decides how much of this runs. **No
 analytics**, the default, is what the list above describes. **Off** keeps ML

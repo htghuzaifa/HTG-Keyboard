@@ -111,15 +111,6 @@ jobs:
           fi
           echo "$KEYSTORE_BASE64" | base64 -d > release.keystore
 
-      # assets/supporters.json is what the app lists before its own network
-      # check, and all a no-internet build ever shows. Refresh it from the live
-      # /api/supporters so each release names everyone who tipped up to the
-      # build, not up to the last time someone ran `npm run supporters`. Site
-      # down: keep the committed copy, never fail a release over a credits list.
-      # F-Droid builds from the tagged source, so its APK has the committed one.
-      - name: Refresh the supporters list
-        run: node docs/scripts/sync-supporters.mjs || echo "::warning::Could not reach /api/supporters; this build ships the committed supporters.json"
-
       # The all-languages build peaks just after R8: the 8 GB Gradle heap, its
       # forked daemon and aapt2 converting every language's resources, on a
       # 16 GB runner. Past that GitHub loses the runner with no error of our
@@ -601,15 +592,6 @@ jobs:
           fi
           echo "$KEYSTORE_BASE64" | base64 -d > release.keystore
 
-      # assets/supporters.json is what the app lists before its own network
-      # check, and all a no-internet build ever shows. Refresh it from the live
-      # /api/supporters so each release names everyone who tipped up to the
-      # build, not up to the last time someone ran `npm run supporters`. Site
-      # down: keep the committed copy, never fail a release over a credits list.
-      # F-Droid builds from the tagged source, so its APK has the committed one.
-      - name: Refresh the supporters list
-        run: node docs/scripts/sync-supporters.mjs || echo "::warning::Could not reach /api/supporters; this build ships the committed supporters.json"
-
       # As in `apks`: swap for the second build's peak.
       - name: More swap for the second build
         run: |
@@ -926,15 +908,6 @@ jobs:
             exit 1
           fi
           echo "$KEYSTORE_BASE64" | base64 -d > release.keystore
-
-      # assets/supporters.json is what the app lists before its own network
-      # check, and all a no-internet build ever shows. Refresh it from the live
-      # /api/supporters so each release names everyone who tipped up to the
-      # build, not up to the last time someone ran `npm run supporters`. Site
-      # down: keep the committed copy, never fail a release over a credits list.
-      # F-Droid builds from the tagged source, so its APK has the committed one.
-      - name: Refresh the supporters list
-        run: node docs/scripts/sync-supporters.mjs || echo "::warning::Could not reach /api/supporters; this build ships the committed supporters.json"
 
       # Play channel on: unbundled ML Kit, in-app updates, and :feature:llm,
       # :feature:translate, :feature:litert and :feature:handwriting as

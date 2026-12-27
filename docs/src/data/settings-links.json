@@ -132,7 +132,6 @@
   {"title":"Your own detects","name":"clipboard_detects_title","route":"clipdetects","screens":["Clipboard","Rules and privacy"],"screen":true,"description":"Patterns whose matches show up as parts of a clip, like links"},
   {"title":"Tool shortcuts list","name":"typing_hw_shortcuts_list_title","route":"hwshortcuts","screens":["Typing","Physical keyboard"],"screen":true,"description":"Which letter opens which tool"},
   {"title":"Open-source licences","name":"about_licences_title","route":"licenses","screens":["About"],"screen":true,"description":"The libraries and the data inside this build"},
-  {"title":"Supporters","name":"about_supporters_title","route":"supporters","screens":["About"],"screen":true,"description":"The people who chipped in to support the app"},
   {"title":"Storage","name":"about_storage_title","route":"storage","screens":["About"],"screen":true,"description":"See what the app keeps on your device, and delete it"},
   {"title":"Top bar buttons","name":"top_bar_screen_title","route":"about/top_bar","screens":["About"],"screen":true,"description":"Undo, redo, history and more, one press away on every page"},
   {"title":"Resources","name":"about_resources_title","route":"resources","screens":["About"],"screen":true,"description":"Memory, processor time and loaded models, and unload what you don't need"},

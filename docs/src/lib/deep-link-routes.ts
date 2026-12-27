@@ -495,12 +495,11 @@ export const ROUTES: RouteSpec[] = [
 	{ pattern: 'debug_info', label: 'Debug info', group: 'About' },
 	{ pattern: 'feature_libraries', label: 'Feature libraries', group: 'About' },
 	{ pattern: 'licenses', label: 'Open-source licences', group: 'About' },
-	{ pattern: 'supporters', label: 'Supporters', group: 'About' },
 	{
 		pattern: 'license_text/{asset}',
 		label: "One licence's full text",
 		group: 'About',
-		args: [{ name: 'asset', hint: 'A licence file name, mit-wmkeyboard.txt', options: 'licenses' }],
+		args: [{ name: 'asset', hint: 'A licence file name, htg-keyboard.txt', options: 'licenses' }],
 	},
 	{ pattern: 'egg_game', label: 'Keycap catcher', group: 'About' },
 ];
@@ -522,7 +521,7 @@ export const TOOL_NAMES = [
 	'EMOJI_MIX', 'MUSIC_ID', 'SPEED_TEST', 'SCREENSHOT', 'PRIVACY_SHADE', 'CLEAR_FIELD', 'FILES', 'TIMESTAMP',
 	'SYSTEM_BACK', 'SYSTEM_HOME', 'SYSTEM_RECENTS', 'SYSTEM_NOTIFICATIONS', 'SYSTEM_QUICK_SETTINGS',
 	'WM_CHROMA', 'REMOTE', 'PASSWORD_MANAGER', 'SUGGESTION_BAR', 'BROWSER', 'FOCUS_SWITCH', 'WRITE_CLIP',
-	'DELETE_WORD', 'CLIP_COLLECT', 'DECODE_SELECTION',
+	'DELETE_WORD', 'CLIP_COLLECT', 'DECODE_SELECTION', 'LANGUAGE_LAYOUT', 'KAOMOJI',
 ];
 
 /**
@@ -575,14 +574,14 @@ export const LICENSE_ASSETS = [
 	'cc-by-4.0-lshk.txt', 'cc-by-4.0-noto-animated.txt', 'cc-by-4.0-parakeet.txt', 'cc-by-4.0-waxal.txt',
 	'cc-by-nc-4.0.txt', 'cc-by-sa-3.0.txt', 'cc-by-sa-4.0.txt', 'cc0-1.0.txt', 'creativeml-openrail-m.txt',
 	'creativeml-openrail-plus-plus-m.txt', 'ct2-third-party.txt', 'divvunspell-third-party.txt',
-	'funasr-model-license.txt', 'futo-swipe-weights.txt', 'gpl-3.0.txt', 'harper-third-party.txt', 'jquery-ime.txt',
+	'funasr-model-license.txt', 'futo-swipe-weights.txt', 'gpl-3.0.txt', 'harper-third-party.txt', 'htg-keyboard.txt', 'jquery-ime.txt',
 	'jyutping-sources.txt', 'kiwi-notice.txt', 'lgpl-2.1-chewing.txt', 'lgpl-2.1-liblouis.txt',
 	'lgpl-2.1-tegaki.txt', 'lgpl-3.0.txt', 'lipi-third-party.txt', 'mit-banglatlit.txt', 'mit-bouncycastle.txt',
 	'mit-color-themes.txt', 'mit-expressive-keyboard.txt', 'mit-eyo.txt', 'mit-fasttext.txt', 'mit-gemoji.txt',
 	'mit-hazm.txt', 'mit-holidays.txt', 'mit-indicxlit.txt', 'mit-keyman.txt', 'mit-khipro.txt',
 	'mit-llama-cpp.txt', 'mit-moonshine.txt', 'mit-neptype.txt', 'mit-onnxruntime.txt', 'mit-pymini.txt',
 	'mit-silero-vad.txt', 'mit-taesd.txt', 'mit-waifu2x.txt', 'mit-whisper-android.txt', 'mit-whisper-cpp.txt',
-	'mit-whisper.txt', 'mit-wmkeyboard.txt', 'modified-mit-gpt2.txt', 'moonshine-community-license.txt',
+	'mit-whisper.txt', 'modified-mit-gpt2.txt', 'moonshine-community-license.txt',
 	'mozc-third-party.txt', 'mpl-1.1.txt', 'mpl-2.0-ayaspell.txt', 'mpl-2.0-hunspell-tr.txt', 'mpl-2.0.txt',
 	'numbat-third-party.txt', 'ofl-1.1-fonts.txt', 'ofl-1.1.txt', 'openmdw-1.1.txt', 'phonikud-notice.txt',
 	'psf-2.0.txt', 'rime-third-party.txt', 'skottie-third-party.txt', 'unicode-3.0.txt', 'voikko.txt',
