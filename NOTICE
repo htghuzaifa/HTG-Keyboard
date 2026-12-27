@@ -20,6 +20,16 @@ originally written for WM Keyboard remains Wasi Master's, under the MIT
 licence; the notice below travels with that code unchanged, and with it
 the credit for the work this fork is built on.
 
+The licence of this repository
+------------------------------
+
+HTG Keyboard is licensed under the GNU Affero General Public License,
+version 3 or later. The canonical licence text is the repository's
+LICENSE file, verbatim as the Free Software Foundation publishes it.
+
+HTG Keyboard - a fork of WM Keyboard
+Copyright (C) 2026 HTG Huzaifa
+
 ---
 
 MIT License
