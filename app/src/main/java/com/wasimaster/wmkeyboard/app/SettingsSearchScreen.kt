@@ -3,6 +3,7 @@ package com.wasimaster.wmkeyboard.app
 import com.wasimaster.wmkeyboard.core.settings.SettingsHistory
 import com.wasimaster.wmkeyboard.core.netlog.OfflineBuild
 import com.wasimaster.wmkeyboard.core.icons.symbols.outlined.BugReport
+import com.wasimaster.wmkeyboard.core.icons.symbols.outlined.Brush
 import com.wasimaster.wmkeyboard.core.icons.symbols.outlined.Share
 import com.wasimaster.wmkeyboard.app.share.ShareSheetRoute
 import android.content.res.Resources
@@ -870,7 +871,7 @@ internal object SettingsRouteIcons {
         "keypress/alternates" to { Icons.Outlined.MoreHoriz },
         "keypress/timing" to { Icons.Outlined.Timer },
         "languages" to { Icons.Outlined.Language },
-        "appearance" to { Icons.Outlined.Palette },
+        "appearance" to { Icons.Outlined.Brush },
         "appearance/keys" to { Icons.Outlined.RoundedCorner },
         "appearance/animations" to { Icons.Outlined.Animation },
         "appearance/toolbar" to { Icons.Outlined.ViewDay },

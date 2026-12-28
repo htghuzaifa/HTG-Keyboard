@@ -25,17 +25,20 @@
     <string name="home_welcome_body">Select a section on the left to open it here.</string>
 
     <!-- Names of the groups of rows on the home list. -->
+    <string name="home_group_yours_title">Make it yours</string>
     <string name="home_group_typing_title">Typing</string>
-    <string name="home_group_keyboard_title">Keyboard</string>
     <string name="home_group_features_title">Features</string>
     <string name="home_group_accessibility_title">Accessibility</string>
-    <string name="home_group_data_title">Data</string>
+    <string name="home_group_data_title">Privacy &amp; backup</string>
     <string name="home_group_about_title">About</string>
 
     <!-- ===================================================================
          Rows on the home list. Each name is also the heading of the screen
          that the row opens.
          =================================================================== -->
+    <string name="home_themes_title">Themes</string>
+    <string name="home_themes_subtitle">Pick the look of your keyboard</string>
+
     <string name="home_typing_title">Typing</string>
     <string name="home_typing_subtitle">Autocorrect, suggestions, gestures</string>
 

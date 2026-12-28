@@ -10,27 +10,27 @@ import PhoneFrame from '@components/PhoneFrame.astro';
 import Shot from '@components/Shot.astro';
 import SettingsPath from '@components/SettingsPath.astro';
 
-HTG Keyboard's settings app opens on a Home screen: eighteen rows, sorted into six groups. Tap a row to open its screen. Tap the magnifier at the top to search across almost everything in one field.
+HTG Keyboard's settings app opens on a Home screen: nineteen rows, sorted into six groups. Tap a row to open its screen. Tap the magnifier at the top to search across almost everything in one field.
 
-<PhoneFrame caption="The Home screen: Typing, Keyboard, Features, Accessibility, Data and About, each its own card.">
-  <Shot id="reference/settings/home-screen" alt="The Home screen: Typing, Keyboard, Features, Accessibility, Data and About, each its own card." />
+<PhoneFrame caption="The Home screen: Make it yours, Typing, Features, Accessibility, Privacy &amp; backup and About, each its own card.">
+  <Shot id="reference/settings/home-screen" alt="The Home screen: Make it yours, Typing, Features, Accessibility, Privacy &amp; backup and About, each its own card." />
 </PhoneFrame>
 
 ## Browsing the six groups
 
 Home has no toggles of its own. It's pure navigation, plus the [setup card](/start/setup/) above the groups, which stays there until the keyboard is enabled and active and then goes away. Each row below opens one screen, and each screen has its own page in this section:
 
+**Make it yours**
+- [Themes](/reference/settings/themes/): the theme gallery and the theme editor, one tap from everything the keyboard can look like
+- [Appearance](/reference/settings/appearance/): fonts, icons, toolbar style
+  - [Keyboard font](/reference/settings/fonts/): Google Fonts, imported fonts
+  - [Icons](/reference/settings/icons/): icon packs and per-slot overrides
+
 **Typing**
-- [Languages & layouts](/reference/settings/languages/): installed languages and layouts. First on purpose: it is the first thing anyone looks for on a new keyboard
+- [Languages & layouts](/reference/settings/languages/): installed languages and layouts. First in its group: add your language before anything else
 - [Typing](/reference/settings/typing/): autocorrect, suggestions, gestures
   - [Dictionaries & words](/reference/settings/dictionaries/): personal dictionary, custom word lists, the blacklist, emoji keywords. A sub-screen reached from both Typing and Emoji, not a Home row of its own
 - [Key press](/reference/settings/keypress/): haptics, key popup, long-press shortcuts
-
-**Keyboard**
-- [Appearance](/reference/settings/appearance/): themes, fonts, toolbar style
-  - [Keyboard themes](/reference/settings/themes/): theme list and editor
-  - [Keyboard font](/reference/settings/fonts/): Google Fonts, imported fonts
-  - [Icons](/reference/settings/icons/): icon packs and per-slot overrides
 - [Layout & size](/reference/settings/layout/): key size, number row, one-handed, split & floating
   - [Key layouts](/reference/settings/keymaps/): design your own key grid, or start from a built-in one. Reached from Layout & size, and from the Secondary layout tool's own detail screen
 - [Rows & bars](/reference/settings/rows/): row order, the symbol row and its symbol sets
@@ -66,7 +66,7 @@ Home has no toggles of its own. It's pure navigation, plus the [setup card](/sta
 - [About & diagnostics](/reference/settings/about/): version, licence, open-source notices, updates, storage, diagnostics
   - [Statistics](/reference/settings/statistics/): how much you type, and the switch that stops the counting
 
-That's 33 screens in total: the 18 Home rows, plus fifteen sub-screens (Dictionaries, Themes, Fonts, Icons, Key layouts, Phone number formats, Permissions, Keyboard modes, Addons, Data saver, Servers, Notifications, Selection actions, Share sheet, Statistics). Every one of them has its own page in this section except Notifications, which is covered above instead. Several Home rows are hubs with pages of their own underneath, documented on the hub's page rather than on pages of their own: Typing has nine (Automatic corrections, Capitals, punctuation and spacing, Suggestions, Autopilot, Words on the keys, Smart chips, One-time codes, Gestures, Physical keyboard), Gestures three more (Glide typing, Spacebar, Flicks and swipes), Key press six (Haptics and sound, Key popup, Press and hold shortcuts, Delete keys, Alternate keys, Timing), Appearance three (Keys, Toolbar, Toolbox), Layout & size three (Size and position, One-handed, split and floating, Panel layouts), and Clipboard three (Clipboard history, Paste chip and codes, Rules and privacy).
+That's 33 screens in total: the 19 Home rows, plus fourteen sub-screens (Dictionaries, Fonts, Icons, Key layouts, Phone number formats, Permissions, Keyboard modes, Addons, Data saver, Servers, Notifications, Selection actions, Share sheet, Statistics). Every one of them has its own page in this section except Notifications, which is covered above instead. Several Home rows are hubs with pages of their own underneath, documented on the hub's page rather than on pages of their own: Typing has nine (Automatic corrections, Capitals, punctuation and spacing, Suggestions, Autopilot, Words on the keys, Smart chips, One-time codes, Gestures, Physical keyboard), Gestures three more (Glide typing, Spacebar, Flicks and swipes), Key press six (Haptics and sound, Key popup, Press and hold shortcuts, Delete keys, Alternate keys, Timing), Appearance three (Keys, Toolbar, Toolbox), Layout & size three (Size and position, One-handed, split and floating, Panel layouts), and Clipboard three (Clipboard history, Paste chip and codes, Rules and privacy).
 
 ## Searching instead of browsing
 
@@ -99,9 +99,9 @@ The keyboard tells a new setting from an old one by comparing the rows it has wi
 
 ## Choosing how many settings you see
 
-The settings app shows one of four depths: **Minimal**, **Simple**, **Standard** or **Everything**. Minimal is one short list — languages, typing, appearance, tools, the feature switches, privacy and about — with everything else one fold away. Simple is about what other keyboards offer. Standard adds the common extras. Everything is every row on every page. The depth starts from your answer to the setup wizard's "What kind of keyboard do you want?", and you change it under [About › App › How many settings to show](/reference/settings/about/).
+The settings app shows one of four depths: **Minimal**, **Simple**, **Standard** or **Everything**. Minimal is one short list — themes, languages, typing, appearance, tools, the feature switches, privacy and about — with everything else one fold away. Simple is about what other keyboards offer. Standard adds the common extras. Everything is every row on every page. The depth starts from your answer to the setup wizard's "What kind of keyboard do you want?", and you change it under [About › App › How many settings to show](/reference/settings/about/).
 
-A setting above the depth is folded away, and it keeps its value. Each group that left something out ends in a **more settings** row with a count; tap it and the rows grow in under it, and the group remembers that you opened it. At Minimal, Home is the seven rows above and everything else — key press, layout, emoji, voice, clipboard, accessibility, backup and the rest — sits in a closed **More** group at the end of the list. At Simple, Rows & bars, Text expansion, AI, Backup & restore and Advanced sit in that fold instead. A link, a search result or a favourite opens its page with the setting already showing. The pages in this section describe every setting, whichever depth you are on.
+A setting above the depth is folded away, and it keeps its value. Each group that left something out ends in a **more settings** row with a count; tap it and the rows grow in under it, and the group remembers that you opened it. At Minimal, Home is the eight rows above and everything else — key press, layout, rows, emoji, voice, clipboard, accessibility, backup and the rest — sits in a closed **More** group at the end of the list. At Simple, Rows & bars, Text expansion, AI, Backup & restore and Advanced sit in that fold instead. A link, a search result or a favourite opens its page with the setting already showing. The pages in this section describe every setting, whichever depth you are on.
 
 To have no trace of the settings the depth leaves out, turn off **Show where settings are hidden**, in the same group on About. The **more settings** rows and Home's **More** group go. A link, a search result or a favourite still shows the setting it opens, and a card under the page's title says the setting is normally hidden and offers **Always show**, which moves the depth to the one that includes it. The extra rows stay until you leave the page, whichever you pick. A link to a whole page shows all of that page the same way.
 

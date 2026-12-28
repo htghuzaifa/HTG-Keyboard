@@ -6,6 +6,7 @@ import com.wasimaster.wmkeyboard.core.icons.symbols.automirrored.outlined.TextSn
 import com.wasimaster.wmkeyboard.core.icons.symbols.outlined.Accessibility
 import com.wasimaster.wmkeyboard.core.icons.symbols.outlined.AspectRatio
 import com.wasimaster.wmkeyboard.core.icons.symbols.outlined.AutoAwesome
+import com.wasimaster.wmkeyboard.core.icons.symbols.outlined.Brush
 import com.wasimaster.wmkeyboard.core.icons.symbols.outlined.ContentPaste
 import com.wasimaster.wmkeyboard.core.icons.symbols.outlined.EmojiEmotions
 import com.wasimaster.wmkeyboard.core.icons.symbols.outlined.Extension
@@ -27,8 +28,8 @@ import com.wasimaster.wmkeyboard.core.settings.allowsRoute
 
 /** The headings the settings root is divided under, in order. */
 internal enum class RootGroup(@StringRes val title: Int) {
+    YOURS(R.string.home_group_yours_title),
     TYPING(R.string.home_group_typing_title),
-    KEYBOARD(R.string.home_group_keyboard_title),
     FEATURES(R.string.home_group_features_title),
     ACCESSIBILITY(R.string.home_group_accessibility_title),
     DATA(R.string.home_group_data_title),
@@ -52,24 +53,37 @@ internal class RootEntry(
 )
 
 /**
- * The settings root, in display order. Languages first: it is the first thing
- * anyone looks for on a new keyboard. Key layouts is not here — it is a row
- * inside Languages, and one door is enough. What a first-week user never
- * needs (modes, add-ons, data saver, the physical keyboard) sits behind
- * Advanced, still one press away. AI has a row of its own (#759) although
- * its two tools are on the Tools list too: the provider, the chat and the
- * history serve more than one tool, and nobody looks for them under Tools.
+ * The settings root, in display order. Themes first: the look of the keys is
+ * what everyone opens the app for on a new keyboard, so it sits at the very
+ * top with Appearance beside it, and Languages follows as the first thing to
+ * set up. Key layouts is not here — it is a row inside Languages, and one
+ * door is enough. What a first-week user never needs (modes, add-ons, data
+ * saver, the physical keyboard) sits behind Advanced, still one press away.
+ * AI has a row of its own (#759) although its two tools are on the Tools
+ * list too: the provider, the chat and the history serve more than one tool,
+ * and nobody looks for them under Tools.
  *
- * At the Minimal depth the list is the seven rows nobody can do without —
- * languages, typing, appearance, tools, the extensions switch, privacy and
- * about — and everything else waits in a closed More fold at the end. At
- * Simple it is the eleven rows other keyboards have an answer to, plus
- * Extensions, Accessibility and About; the rest stay in that fold. A row a switched-off extension
+ * At the Minimal depth the list is the eight rows nobody can do without —
+ * themes, languages, typing, appearance, tools, the extensions switch,
+ * privacy and about — and everything else waits in a closed More fold at the
+ * end. A row a switched-off extension
  * owns (Voice typing, Clipboard, Text expansion, AI) is not drawn at all; see
  * [visibleRootEntries]. Privacy stays: a keyboard that reads what
  * you type owes everyone that door.
  */
 internal val RootEntries: List<RootEntry> = listOf(
+    RootEntry(
+        "themes", Icons.Outlined.Palette,
+        R.string.home_themes_title, R.string.home_themes_subtitle,
+        R.string.search_kw_themes, RootGroup.YOURS,
+        level = SettingLevel.MINIMAL,
+    ),
+    RootEntry(
+        "appearance", Icons.Outlined.Brush,
+        R.string.home_appearance_title, R.string.home_appearance_subtitle,
+        R.string.search_kw_appearance, RootGroup.YOURS,
+        level = SettingLevel.MINIMAL,
+    ),
     RootEntry(
         "languages", Icons.Outlined.Language,
         R.string.home_languages_title, R.string.search_languages_subtitle,
@@ -88,20 +102,14 @@ internal val RootEntries: List<RootEntry> = listOf(
         R.string.search_kw_keypress, RootGroup.TYPING,
     ),
     RootEntry(
-        "appearance", Icons.Outlined.Palette,
-        R.string.home_appearance_title, R.string.home_appearance_subtitle,
-        R.string.search_kw_appearance, RootGroup.KEYBOARD,
-        level = SettingLevel.MINIMAL,
-    ),
-    RootEntry(
         "layout", Icons.Outlined.AspectRatio,
         R.string.home_layout_title, R.string.home_layout_subtitle,
-        R.string.search_kw_layout, RootGroup.KEYBOARD,
+        R.string.search_kw_layout, RootGroup.TYPING,
     ),
     RootEntry(
         "rows", Icons.Outlined.ViewAgenda,
         R.string.home_rows_title, R.string.home_rows_subtitle,
-        R.string.search_kw_rows, RootGroup.KEYBOARD,
+        R.string.search_kw_rows, RootGroup.TYPING,
         level = SettingLevel.STANDARD,
     ),
     RootEntry(
