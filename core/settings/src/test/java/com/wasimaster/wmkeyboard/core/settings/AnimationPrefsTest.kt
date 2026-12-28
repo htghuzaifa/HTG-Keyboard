@@ -47,6 +47,18 @@ class AnimationPrefsTest {
         assertEquals(setOf("animation_opening_speed"), prefs.asMap().keys.map { it.name }.toSet())
     }
 
+    /** Off is a pick of its own: stored by name, and read back as Off rather than handed back to the theme. */
+    @Test
+    fun `an off key press round-trips as a pick`() {
+        val prefs = mutablePreferencesOf()
+        AnimationPrefs.update(prefs) { it.copy(keyPress = KeyPressMotion.OFF) }
+        assertEquals(KeyPressMotion.OFF, AnimationPrefs.read(prefs, defaults).keyPress)
+        assertEquals(setOf("animation_key_press"), prefs.asMap().keys.map { it.name }.toSet())
+        // And handing it back to the theme still writes that, not Off.
+        AnimationPrefs.update(prefs) { it.copy(keyPress = null) }
+        assertEquals(null, AnimationPrefs.read(prefs, defaults).keyPress)
+    }
+
     /** #1860: 0.6.9 had one speed for all of them; each of the new ones starts from it, and moves on its own. */
     @Test
     fun `the one speed of before is where each speed starts`() {
