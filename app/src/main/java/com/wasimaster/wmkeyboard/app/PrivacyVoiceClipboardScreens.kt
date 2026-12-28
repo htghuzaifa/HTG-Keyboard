@@ -1054,18 +1054,20 @@ internal fun ClipboardSettings(
             )
         }
         item {
-            NavRow(
-                R.string.clipboard_page_chips_title,
-                stringResource(R.string.clipboard_page_chips_subtitle),
-                route = "clipboard/chips",
-            ) { onNavigate("clipboard/chips") }
-        }
-        item {
+            // Privacy first: what saves and what never does is the question
+            // everyone brings to a clipboard, so it sits above the rest.
             NavRow(
                 R.string.clipboard_page_rules_title,
                 stringResource(R.string.clipboard_page_rules_subtitle),
                 route = "clipboard/rules",
             ) { onNavigate("clipboard/rules") }
+        }
+        item {
+            NavRow(
+                R.string.clipboard_page_chips_title,
+                stringResource(R.string.clipboard_page_chips_subtitle),
+                route = "clipboard/chips",
+            ) { onNavigate("clipboard/chips") }
         }
     }
     SettingsGroup(stringResource(R.string.clipboard_panel_group), level = SettingLevel.ADVANCED) {
@@ -1974,67 +1976,8 @@ internal fun ClipboardRulesSettings(
     val detectEntities = settings.watch { it.clipboard.detectEntities }
     val sensitiveHandling = settings.watch { it.clipboard.sensitiveHandling }
     val minutesFormat = stringResource(R.string.values_minutes)
-    SettingsGroup(stringResource(R.string.clipboard_rules_group)) {
-        // The number chips are the ones that go wrong, because a phone
-        // number is the one fragment with no shape of its own. This row
-        // is where the user gives it one.
-        // Before the history keeps a copy, the user's own patterns tidy it (#612).
-        item(level = SettingLevel.STANDARD) {
-            val count = settings.watch { it.clipboard.copyRules.size }
-            NavRow(
-                R.string.clipboard_copy_rules_title,
-                subtitle = if (count == 0) {
-                    stringResource(R.string.clipboard_copy_rules_subtitle)
-                } else {
-                    pluralStringResource(R.plurals.clipboard_copy_rules_count_subtitle, count, count)
-                },
-                route = "cliprules",
-                onClick = { onNavigate("cliprules") },
-            )
-        }
-        item(visible = detectEntities, level = SettingLevel.ADVANCED) {
-            val count = settings.watch { it.clipboard.phoneFormats.size }
-            NavRow(
-                R.string.clipboard_phone_formats_title,
-                subtitle = if (count == 0) {
-                    stringResource(R.string.clipboard_phone_formats_subtitle)
-                } else {
-                    pluralStringResource(
-                        R.plurals.clipboard_phone_formats_count_subtitle,
-                        count,
-                        count,
-                    )
-                },
-                route = "phoneformats",
-                onClick = { onNavigate("phoneformats") },
-            )
-        }
-        // The user's own detects (#612): their matches offered as parts of a clip, like links.
-        item(visible = detectEntities, level = SettingLevel.ADVANCED) {
-            val count = settings.watch { it.clipboard.detects.size }
-            NavRow(
-                R.string.clipboard_detects_title,
-                subtitle = if (count == 0) {
-                    stringResource(R.string.clipboard_detects_subtitle)
-                } else {
-                    pluralStringResource(R.plurals.clipboard_detects_count_subtitle, count, count)
-                },
-                route = "clipdetects",
-                onClick = { onNavigate("clipdetects") },
-            )
-        }
-        // bun.sh and notes.md: a link or a file name (#612). It decides which
-        // clips are link clips too, so it is here with detection off as well.
-        item(level = SettingLevel.ADVANCED) {
-            ToggleSetting(
-                R.string.clipboard_file_ending_links_title,
-                stringResource(R.string.clipboard_file_ending_links_subtitle),
-                settings.watch { it.clipboard.fileEndingLinks },
-                info = stringResource(R.string.clipboard_file_ending_links_info),
-                default = SettingsDefaults.clipboard.fileEndingLinks,
-            ) { scope.launch { repository.setClipboardFileEndingLinks(it) } }
-        }
-    }
+    // Privacy first: the passwords-and-copies group is the one every
+    // question about the clipboard starts with, so it leads the page.
     SettingsGroup(stringResource(R.string.clipboard_sensitive_group)) {
         item {
             ToggleSetting(
@@ -2131,6 +2074,67 @@ internal fun ClipboardRulesSettings(
             ) {
                 scope.launch { repository.setClipboardSensitiveExpiryMinutes(it.toInt()) }
             }
+        }
+    }
+    SettingsGroup(stringResource(R.string.clipboard_rules_group)) {
+        // The number chips are the ones that go wrong, because a phone
+        // number is the one fragment with no shape of its own. This row
+        // is where the user gives it one.
+        // Before the history keeps a copy, the user's own patterns tidy it (#612).
+        item(level = SettingLevel.STANDARD) {
+            val count = settings.watch { it.clipboard.copyRules.size }
+            NavRow(
+                R.string.clipboard_copy_rules_title,
+                subtitle = if (count == 0) {
+                    stringResource(R.string.clipboard_copy_rules_subtitle)
+                } else {
+                    pluralStringResource(R.plurals.clipboard_copy_rules_count_subtitle, count, count)
+                },
+                route = "cliprules",
+                onClick = { onNavigate("cliprules") },
+            )
+        }
+        item(visible = detectEntities, level = SettingLevel.ADVANCED) {
+            val count = settings.watch { it.clipboard.phoneFormats.size }
+            NavRow(
+                R.string.clipboard_phone_formats_title,
+                subtitle = if (count == 0) {
+                    stringResource(R.string.clipboard_phone_formats_subtitle)
+                } else {
+                    pluralStringResource(
+                        R.plurals.clipboard_phone_formats_count_subtitle,
+                        count,
+                        count,
+                    )
+                },
+                route = "phoneformats",
+                onClick = { onNavigate("phoneformats") },
+            )
+        }
+        // The user's own detects (#612): their matches offered as parts of a clip, like links.
+        item(visible = detectEntities, level = SettingLevel.ADVANCED) {
+            val count = settings.watch { it.clipboard.detects.size }
+            NavRow(
+                R.string.clipboard_detects_title,
+                subtitle = if (count == 0) {
+                    stringResource(R.string.clipboard_detects_subtitle)
+                } else {
+                    pluralStringResource(R.plurals.clipboard_detects_count_subtitle, count, count)
+                },
+                route = "clipdetects",
+                onClick = { onNavigate("clipdetects") },
+            )
+        }
+        // bun.sh and notes.md: a link or a file name (#612). It decides which
+        // clips are link clips too, so it is here with detection off as well.
+        item(level = SettingLevel.ADVANCED) {
+            ToggleSetting(
+                R.string.clipboard_file_ending_links_title,
+                stringResource(R.string.clipboard_file_ending_links_subtitle),
+                settings.watch { it.clipboard.fileEndingLinks },
+                info = stringResource(R.string.clipboard_file_ending_links_info),
+                default = SettingsDefaults.clipboard.fileEndingLinks,
+            ) { scope.launch { repository.setClipboardFileEndingLinks(it) } }
         }
     }
 }

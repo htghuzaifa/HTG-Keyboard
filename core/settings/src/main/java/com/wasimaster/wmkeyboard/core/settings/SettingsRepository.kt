@@ -10200,9 +10200,11 @@ data class ClipboardSettings(
     /**
      * Remove unpinned items after this many minutes (0 = never). Hours until
      * #1332, which wanted 5, 10 and 15 minutes; a stored hour count is read
-     * as that many hours.
+     * as that many hours. An hour by default, privacy first: a day of
+     * everything a person copied is a lot to keep, and a paste rarely needs
+     * to be older than that.
      */
-    val expiryMinutes: Int = 24 * 60,
+    val expiryMinutes: Int = 60,
     /**
      * How many unpinned entries history keeps; older ones fall off the end.
      * The other half of the bound [expiryMinutes] sets — a busy day of copying

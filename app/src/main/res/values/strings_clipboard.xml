@@ -10,10 +10,10 @@
          history page is named by clipboard_history_title, the switch that
          opens it; the hub keeps the Panel fold. -->
     <string name="clipboard_page_history_subtitle">How much is kept, pinned clips, screenshots and the source app</string>
-    <string name="clipboard_page_chips_title">Paste chip and codes</string>
-    <string name="clipboard_page_chips_subtitle">The last copy on the strip, and the codes, numbers and links in a clip</string>
-    <string name="clipboard_page_rules_title">Rules and privacy</string>
-    <string name="clipboard_page_rules_subtitle">Copy rules, phone formats, passwords and private copies</string>
+    <string name="clipboard_page_chips_title">Quick paste</string>
+    <string name="clipboard_page_chips_subtitle">Your newest copy above the keys, and the codes and links inside a clip</string>
+    <string name="clipboard_page_rules_title">Privacy and rules</string>
+    <string name="clipboard_page_rules_subtitle">Passwords and private copies first, then copy rules and phone formats</string>
     <string name="clipboard_limits_group">Limits</string>
     <string name="clipboard_pinned_group">Pinned clips</string>
     <string name="clipboard_sources_group">Screenshots and the source app</string>
