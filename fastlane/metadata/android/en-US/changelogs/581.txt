@@ -8,6 +8,6 @@ of the suggestion strip slide in from the right as they change, and a
 pressed key dips a little smaller the way every keyboard's does, with an
 Off in the picker that moves nothing at all. The clipboard settings put
 privacy first: the passwords-and-copies group and page lead, the words on
-every row are plainer, and a fresh install keeps what you copy for an
-hour rather than a day. Installs over 1.2.2 and 1.2.1 with every setting
+every row are plainer, and what you copy is kept for an hour rather
+than a day unless you moved the slider yourself. Installs over 1.2.2 and 1.2.1 with every setting
 and learned word kept, as before.
