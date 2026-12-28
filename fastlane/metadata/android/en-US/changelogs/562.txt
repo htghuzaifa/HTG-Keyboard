@@ -1,0 +1,12 @@
+Bug-fix release. Every address the keyboard reaches for now points at this
+fork's own repositories — the vocabulary and dictionaries, the emoji
+catalogs, the addon repository, the community submissions and the downloads
+for translation, transliteration, OCR and handwriting — with the upstream
+addresses still selectable as overrides. Short links shared before this
+version open what they opened then again: retiring a screen from the code
+list shifted every code after it, which is back in place. The licence texts
+ship verbatim: the whole of the AGPL-3.0 this fork carries, and the NOTICE
+carrying the MIT words of the upstream project it is built on. The
+acknowledgement sits at the top of the README and the About screen reads as
+credit. The supporters and tip-jar screens, and their words in every locale,
+are gone.
