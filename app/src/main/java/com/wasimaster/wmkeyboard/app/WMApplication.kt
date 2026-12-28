@@ -226,6 +226,13 @@ open class WMApplication : Application() {
         com.wasimaster.wmkeyboard.core.layout.KeymanLayoutPack.attach(this)
         val repository = SettingsRepository(this)
         SyncWatcher.start(this, repository)
+        // The OS's list of this keyboard's languages, refreshed from the
+        // process start. An update shifts the resource ids their names point
+        // at, and the list the system remembered read as junk ("Use data",
+        // once) until the keyboard itself ran again. Here so the settings
+        // app's start re-registers them too — an update restarts this
+        // process, so it runs before any picker can be opened.
+        com.wasimaster.wmkeyboard.ime.OsSubtypes.start(this, repository)
         // The On-device AI row's temperature and top_p, for both runtimes.
         com.wasimaster.wmkeyboard.core.localllm.LocalLlmSampling.start(repository)
         // The installed plugins' providers, as rows of the provider lists.
