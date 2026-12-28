@@ -39,7 +39,7 @@ import kotlinx.coroutines.launch
  * knows. Both build the same subtypes, so whichever runs first wins and the
  * other's next call is a no-op.
  */
-internal object OsSubtypes {
+object OsSubtypes {
 
     private val scope = CoroutineScope(
         SupervisorJob() + Dispatchers.Default +
