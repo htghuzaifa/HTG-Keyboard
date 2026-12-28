@@ -157,7 +157,7 @@ class CommunitySubmissionTest {
         )
         assertEquals(CommunitySubmission.Tier.LINK, plan.tier)
         assertTrue(plan.url.length <= CommunitySubmission.LINK_LIMIT)
-        assertTrue(plan.url.startsWith("https://github.com/wasi-master/wmkeyboard-community-addons/issues/new?"))
+        assertTrue(plan.url.startsWith("https://github.com/htghuzaifa/wmkeyboard-community-addons/issues/new?"))
         val params = query(plan.url)
         assertEquals("submit-theme.yml", params["template"])
         assertEquals("[Theme] Night Owl", params["title"])

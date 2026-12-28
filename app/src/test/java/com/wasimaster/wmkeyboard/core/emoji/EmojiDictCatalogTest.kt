@@ -39,7 +39,7 @@ class EmojiDictCatalogTest {
         for (entry in EmojiDictCatalog.entries) {
             assertTrue(
                 "bad url ${entry.url}",
-                entry.url.startsWith("https://raw.githubusercontent.com/wasi-master/wmkeyboard-data/"),
+                entry.url.startsWith("https://raw.githubusercontent.com/htghuzaifa/wmkeyboard-data/"),
             )
             assertTrue("bad url ${entry.url}", entry.url.endsWith("_emoji.json.gz"))
             // The file lives in its folder, named after its code.

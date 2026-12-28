@@ -57,7 +57,7 @@ class ShortLinksTest {
             "B_" to "wmkeyboard://addons",
             "o/CA/github.com/a/b" to "wmkeyboard://repo?url=https%3A%2F%2Fgithub.com%2Fa%2Fb",
             "o/CC/blockland" to
-                "wmkeyboard://addon?repo=https%3A%2F%2Fgithub.com%2Fwasi-master%2Fwmkeyboard-addon-repository&id=blockland",
+                "wmkeyboard://addon?repo=https%3A%2F%2Fgithub.com%2Fhtghuzaifa%2Fwmkeyboard-addon-repository&id=blockland",
             "o/CB/my%20pack/codeberg.org/x/y" to "wmkeyboard://addon?repo=https%3A%2F%2Fcodeberg.org%2Fx%2Fy&id=my%20pack",
             "o/CD/pair?h=192.168.1.4&p=1716&t=abc" to "wmkeyboard://pair?h=192.168.1.4&p=1716&t=abc",
         )

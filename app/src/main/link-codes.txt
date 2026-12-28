@@ -162,6 +162,7 @@ r import_hub
 r statistics
 r debug_log
 r licenses
+-
 k addons
 k repo
 k addon
@@ -2409,6 +2410,7 @@ s about feedback_shake_title
 s about feedback_screenshot_title
 s about feedback_telegram_route_title
 s about about_telegram_title
+-
 s about settings_depth_title
 s about settings_hidden_rows_title
 s about settings_switched_off_rows_title
