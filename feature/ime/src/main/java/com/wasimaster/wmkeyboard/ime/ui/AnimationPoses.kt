@@ -180,7 +180,7 @@ internal class KeyPose {
                 shiftY = -56f * dp * rem
                 scale(1f - 0.45f * rem)
             }
-            BoardMotion.ZOOM -> wholeZoom(ms, at, from = 0.9f)
+            BoardMotion.ZOOM -> wholeZoom(ms, at, from = 0.88f)
             BoardMotion.SLIDE -> wholeSlide(ms, at, slideMs = 240f)
             BoardMotion.FADE -> alpha = FastOutSlowInEasing.transform((ms / 200f).coerceIn(0f, 1f))
             // Not offered for the opening; played as on a change of layer.

@@ -11,12 +11,12 @@ import com.wasimaster.wmkeyboard.core.theme.keyPressMotionOrNull
  * The keyboard's optional animations (#1860): the words of the suggestion
  * strip, the keyboard opening, a key and its popup under the finger, the keys
  * changing layer and the panels. This build ships the board alive: the
- * opening, the key press, the key popup and the layer change each play a
- * picked motion from the first install, the panels keep the motion they
- * have always had ([AccessibilitySettings.panelMotion] is their switch), and
- * the suggestion strip alone starts still — it moves with every word, so it
- * is the one left to the picker. Every grid keeps its Off tile, so nothing
- * here is forced on anyone.
+ * keyboard opens as one board growing into place from a little under its
+ * size, the strip's words slide in from the right as they change, and the
+ * key press, the key popup and the layer change each play a picked motion
+ * from the first install; the panels keep the motion they have always had
+ * ([AccessibilitySettings.panelMotion] is their switch). Every grid keeps
+ * its Off tile, so nothing here is forced on anyone.
  *
  * What is picked here plays through [KeyboardSettings.reduceMotion], and so
  * through a phone set to remove animations and the heavy-load trim, which
@@ -27,9 +27,9 @@ import com.wasimaster.wmkeyboard.core.theme.keyPressMotionOrNull
  */
 data class AnimationSettings(
     /** How the words of the suggestion strip come in when they change. */
-    val suggestions: SuggestionMotion = SuggestionMotion.OFF,
+    val suggestions: SuggestionMotion = SuggestionMotion.SLIDE_WAVE,
     /** How the keys come in when the keyboard opens. One of [OpeningMotions]. */
-    val opening: BoardMotion = BoardMotion.SPRING,
+    val opening: BoardMotion = BoardMotion.ZOOM,
     /**
      * How a key moves under the finger on every theme, or null to leave it to
      * the theme, whose touch bloom may carry a motion of its own.

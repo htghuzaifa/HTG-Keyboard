@@ -136,10 +136,10 @@ class AnimationPosesTest {
     }
 
     @Test
-    fun `the board comes alive out of the box, and the strip alone starts still`() {
+    fun `the board comes alive out of the box, zooming in while the strip slides its words`() {
         val animations = KeyboardSettings().accessibility.animations
-        assertEquals(SuggestionMotion.OFF, animations.suggestions)
-        assertEquals(BoardMotion.SPRING, animations.opening)
+        assertEquals(SuggestionMotion.SLIDE_WAVE, animations.suggestions)
+        assertEquals(BoardMotion.ZOOM, animations.opening)
         assertEquals(BoardMotion.WAVE, animations.layers)
         assertEquals(KeyPopupMotion.ZOOM, animations.keyPopup)
         assertEquals(KeyPressMotion.GROW, animations.keyPress)
