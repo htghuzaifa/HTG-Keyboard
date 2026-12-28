@@ -1,0 +1,10 @@
+The look release. A fresh install starts on the Bubble theme, dark teal
+with pill-shaped keys, in place of Aurora — every theme stays in the
+picker, one press away, and an install that already has a theme keeps it.
+The settings open on what everyone comes for: Themes sits at the very top
+of the Home screen, with Appearance beside it and Languages right under,
+and the groups below are fewer and plainer — Typing, Features,
+Accessibility, Privacy & backup and About. Sharing the app from the About
+screen now offers the GitHub link, which works; the Play Store and F-Droid
+rows are gone from the builds those stores do not carry, whose pages said
+the app may have been archived.
