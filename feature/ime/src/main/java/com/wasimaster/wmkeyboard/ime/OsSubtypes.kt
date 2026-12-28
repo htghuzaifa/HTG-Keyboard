@@ -6,6 +6,7 @@ import android.os.Build
 import android.view.inputmethod.InputMethodManager
 import com.wasimaster.wmkeyboard.core.dictionaries.DictionaryCatalog
 import com.wasimaster.wmkeyboard.core.dictionaries.DictionaryStore
+import com.wasimaster.wmkeyboard.core.directboot.DirectBoot
 import com.wasimaster.wmkeyboard.core.debug.DebugLog
 import com.wasimaster.wmkeyboard.core.layout.BuiltInLayouts
 import com.wasimaster.wmkeyboard.core.layout.language
@@ -36,8 +37,7 @@ import kotlinx.coroutines.launch
  *
  * The keyboard keeps its own registration beside this one: its call also
  * nudges the OS switcher onto the active language, which only the keyboard
- * knows. Both build the same subtypes, so whichever runs first wins and the
- * other's next call is a no-op.
+ * knows. Both build the same subtypes.
  */
 object OsSubtypes {
 
@@ -59,15 +59,20 @@ object OsSubtypes {
         started = true
         val app = context.applicationContext
         scope.launch {
-            repository.settings.collect { register(app, it) }
+            // A failure in one pass must not end the watch: the next settings
+            // emission, and the one after the unlock, still get their turn.
+            repository.settings.collect {
+                runCatching { register(app, it) }
+                    .onFailure { DebugLog.e("OsSubtypes", "register failed", it) }
+            }
         }
     }
 
     /**
      * What [WMKeyboardService.registerSubtypes] writes, read here from any
-     * process of the app. The signature diff is this object's own: a
-     * registration by the keyboard leaves the next call here a no-op, and the
-     * other way round, while both still write the same subtypes.
+     * process of the app. The signature diff is this object's own, and the
+     * keyboard's is its own: after a change both may write the same list, once
+     * each, which the framework takes as the no-op it is.
      *
      * Before the first unlock the store reads as the defaults, so this
      * registers the default layout's subtype — which still replaces whatever
@@ -131,13 +136,22 @@ object OsSubtypes {
         ).labelRes
     }.getOrDefault(0)
 
-    /** The regions of the downloaded word lists, where a language has more than one. */
-    private fun dictionaryRegions(context: Context): Map<String, String> = buildMap {
-        for (langId in DictionaryCatalog.regionalLanguageIds) {
-            // Reads no file while the phone is locked: sourceEntryId swallows
-            // that, the entry is skipped, and the unlock re-registers.
-            val entryId = DictionaryStore.sourceEntryId(context.filesDir, langId) ?: continue
-            DictionaryCatalog.byId(entryId)?.region?.let { put(langId, it) }
-        }
+    /**
+     * The regions of the downloaded word lists, where a language has more than
+     * one. Nothing before the first unlock: there is no credential-encrypted
+     * storage then, not even the files directory itself, and the keyboard reads
+     * none of this then either. The unlock re-emits the settings and this
+     * registers again with the regions in.
+     */
+    private fun dictionaryRegions(context: Context): Map<String, String> {
+        if (!DirectBoot.isUserUnlocked(context)) return emptyMap()
+        return runCatching {
+            buildMap {
+                for (langId in DictionaryCatalog.regionalLanguageIds) {
+                    val entryId = DictionaryStore.sourceEntryId(context.filesDir, langId) ?: continue
+                    DictionaryCatalog.byId(entryId)?.region?.let { put(langId, it) }
+                }
+            }
+        }.getOrDefault(emptyMap())
     }
 }
