@@ -25,6 +25,7 @@ import com.wasimaster.wmkeyboard.core.settings.AnimationSettings
 import com.wasimaster.wmkeyboard.core.settings.BoardMotion
 import com.wasimaster.wmkeyboard.core.settings.KeyPopupMotion
 import com.wasimaster.wmkeyboard.core.settings.SuggestionMotion
+import com.wasimaster.wmkeyboard.core.theme.KeyPressMotion
 import com.wasimaster.wmkeyboard.ime.LayoutMode
 import kotlinx.coroutines.flow.collectLatest
 
@@ -262,11 +263,17 @@ internal fun Modifier.boardMotion(state: BoardMotionState?, bounds: () -> Rect):
 /**
  * [bloom] with the key motion the user picked for every theme in place of the
  * theme's own. A theme with no touch bloom gets one with no light in it, which
- * is the motion alone.
+ * is the motion alone. An Off pick is a full off: the theme's halo light goes
+ * with the motion, and the pressed key keeps only the pressed look every
+ * keyboard gives a key.
  */
 internal fun withOwnKeyPress(bloom: KbTouchBloom?, animations: AnimationSettings): KbTouchBloom? {
     val motion = animations.keyPress ?: return bloom
     val dip = animations.keyPressStrength
+    if (motion == KeyPressMotion.OFF) {
+        return (bloom ?: KbTouchBloom(Color.Transparent, 0f, OWN_PRESS_REACH_DP, dip, OWN_PRESS_WOBBLE, motion))
+            .copy(motion = motion, light = 0f)
+    }
     return bloom?.copy(motion = motion, dip = dip)
         ?: KbTouchBloom(
             color = Color.Transparent,

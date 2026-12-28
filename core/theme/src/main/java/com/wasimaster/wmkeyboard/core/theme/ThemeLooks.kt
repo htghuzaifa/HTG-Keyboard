@@ -597,6 +597,8 @@ data class TouchBloomSpec(
  * on the way back.
  */
 enum class KeyPressMotion {
+    /** Nothing moves: the pressed key keeps its ordinary pressed look and nothing else. */
+    OFF,
     /** The keys near the finger sink a little and drop. */
     SINK,
     /** The key grows larger. */

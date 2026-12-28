@@ -10291,6 +10291,7 @@ private fun touchRingLabel(value: TouchRingMode): Int = when (value) {
 }
 
 internal fun keyPressMotionLabel(value: KeyPressMotion): Int = when (value) {
+    KeyPressMotion.OFF -> CommonR.string.common_off
     KeyPressMotion.SINK -> R.string.theme_touch_bloom_motion_sink_label
     KeyPressMotion.GROW -> R.string.theme_touch_bloom_motion_grow_label
     KeyPressMotion.SHRINK -> R.string.theme_touch_bloom_motion_shrink_label

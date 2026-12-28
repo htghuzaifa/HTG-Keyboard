@@ -23,7 +23,7 @@
 
     <string name="animations_key_press_title">Key press</string>
     <string name="animations_key_press_subtitle">How a key moves under your finger, on every theme</string>
-    <string name="animations_key_press_info">A theme can have a key motion of its own, in its Touch bloom section. Choose one here to use it on every theme in place of the theme\'s. With \"From the theme\", the keys move only if the theme says so. Sink also moves the keys around your finger.</string>
+    <string name="animations_key_press_info">A theme can have a key motion of its own, in its Touch bloom section. Choose one here to use it on every theme in place of the theme\'s. With \"From the theme\", the keys move only if the theme says so; with Off, nothing moves at all and the pressed key keeps only its pressed look. Sink also moves the keys around your finger.</string>
     <string name="animations_key_press_from_theme">From the theme</string>
     <string name="animations_key_press_strength_title">Key press strength</string>
     <string name="animations_key_press_strength_subtitle">How far the key moves</string>

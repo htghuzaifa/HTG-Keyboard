@@ -12,9 +12,10 @@ import com.wasimaster.wmkeyboard.core.theme.keyPressMotionOrNull
  * strip, the keyboard opening, a key and its popup under the finger, the keys
  * changing layer and the panels. This build ships the board alive: the
  * keyboard opens as one board growing into place from a little under its
- * size, the strip's words slide in from the right as they change, and the
- * key press, the key popup and the layer change each play a picked motion
- * from the first install; the panels keep the motion they have always had
+ * size, the strip's words slide in from the right as they change, a pressed
+ * key dips a little smaller the way every keyboard's does, and the key
+ * popup and the layer change each play a picked motion from the first
+ * install; the panels keep the motion they have always had
  * ([AccessibilitySettings.panelMotion] is their switch). Every grid keeps
  * its Off tile, so nothing here is forced on anyone.
  *
@@ -32,9 +33,12 @@ data class AnimationSettings(
     val opening: BoardMotion = BoardMotion.ZOOM,
     /**
      * How a key moves under the finger on every theme, or null to leave it to
-     * the theme, whose touch bloom may carry a motion of its own.
+     * the theme, whose touch bloom may carry a motion of its own. Shrink out of
+     * the box — the pressed key dips a little smaller, the way every keyboard's
+     * does — with [KeyPressMotion.OFF] one press away for a board that holds
+     * perfectly still.
      */
-    val keyPress: KeyPressMotion? = KeyPressMotion.GROW,
+    val keyPress: KeyPressMotion? = KeyPressMotion.SHRINK,
     /** How far [keyPress] moves a key, in [KeyPressStrengthRange]. */
     val keyPressStrength: Float = 0.5f,
     /** How the bubble over a pressed key opens. */

@@ -414,6 +414,7 @@ internal fun Modifier.touchDip(bloom: KbTouchBloom, bounds: () -> Rect): Modifie
 private fun GraphicsLayerScope.applyDip(bloom: KbTouchBloom, bounds: Rect) {
     val now = TouchBloom.frame
     if (bounds.isEmpty) return
+    if (bloom.motion == KeyPressMotion.OFF) return
     if (bloom.motion != KeyPressMotion.SINK) {
         applyKeyMotion(bloom, bounds, now)
         return
@@ -443,6 +444,7 @@ private fun GraphicsLayerScope.applyKeyMotion(bloom: KbTouchBloom, bounds: Rect,
  */
 internal fun GraphicsLayerScope.pressMotion(motion: KeyPressMotion, d: Float, side: Float) {
     when (motion) {
+        KeyPressMotion.OFF -> Unit
         KeyPressMotion.SINK -> {
             scaleX = 1f - DIP_SCALE * d
             scaleY = 1f - DIP_SCALE * d

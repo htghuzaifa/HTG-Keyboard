@@ -142,7 +142,7 @@ class AnimationPosesTest {
         assertEquals(BoardMotion.ZOOM, animations.opening)
         assertEquals(BoardMotion.WAVE, animations.layers)
         assertEquals(KeyPopupMotion.ZOOM, animations.keyPopup)
-        assertEquals(KeyPressMotion.GROW, animations.keyPress)
+        assertEquals(KeyPressMotion.SHRINK, animations.keyPress)
     }
 
     /** #1885, #1894: picked by hand, they play through reduce motion and the load trim; power saving stills them. */
@@ -178,5 +178,15 @@ class AnimationPosesTest {
         val own = AnimationSettings(keyPress = KeyPressMotion.POP, keyPressStrength = 0.8f)
         assertEquals(bloom.copy(motion = KeyPressMotion.POP, dip = 0.8f), withOwnKeyPress(bloom, own))
         assertEquals(0f, withOwnKeyPress(null, own)!!.light, 0f)
+    }
+
+    /** Off is a full off: the theme's halo light goes with the motion. */
+    @Test
+    fun `an off key press moves nothing and takes the halo with it`() {
+        val bloom = KbTouchBloom(Color.Red, light = 0.6f, radiusDp = 80f, dip = 0.2f, wobble = 0.1f)
+        val off = withOwnKeyPress(bloom, AnimationSettings(keyPress = KeyPressMotion.OFF))
+        assertEquals(KeyPressMotion.OFF, off!!.motion)
+        assertEquals(0f, off.light, 0f)
+        assertEquals(0f, withOwnKeyPress(null, AnimationSettings(keyPress = KeyPressMotion.OFF))!!.light, 0f)
     }
 }
