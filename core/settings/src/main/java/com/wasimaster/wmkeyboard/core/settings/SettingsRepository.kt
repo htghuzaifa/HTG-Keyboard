@@ -4807,14 +4807,14 @@ data class KeyboardSettings(
     /**
      * Selected keyboard theme: [DEFAULT_THEME_ID], a built-in id, or a custom id.
      *
-     * The shipped default is Aurora, not [DEFAULT_THEME_ID]. The default theme
+     * The shipped default is Bubble, not [DEFAULT_THEME_ID]. The default theme
      * paints the board from the phone's own palette, so a freshly enabled
      * keyboard looks exactly like the stock one it just replaced — and gives
-     * no sign that anything changed at all. Aurora is green, visibly the
-     * app's own, and Default stays the first cell in the picker for anyone
-     * who wants the old look back.
+     * no sign that anything changed at all. Bubble is the app's own look, dark
+     * teal with pill-shaped keys, and Default stays the first cell in the
+     * picker for anyone who wants the old look back.
      */
-    val keyboardThemeId: String = "builtin_aurora",
+    val keyboardThemeId: String = "builtin_bubble",
     /** User-created themes; built-ins live in code (BuiltInThemes). */
     val customThemes: List<ThemeSpec> = emptyList(),
     /** Light+dark theme pair that follows the system setting; see [AutoThemeSettings]. */
