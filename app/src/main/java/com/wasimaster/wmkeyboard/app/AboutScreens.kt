@@ -2447,8 +2447,12 @@ internal fun AboutSettings(
         }
     }
 
+    // A store's row only where that store really has the app: on the GitHub
+    // build the Play and F-Droid pages are 404s, and F-Droid's 404 reads as
+    // "this app may have been archived". The GitHub link is the one that
+    // always works, so it is the ordinary row there, not a buried one.
     SettingsGroup(stringResource(CommonR.string.common_share)) {
-        item(visible = !BuildConfig.ENABLE_FDROID, waitsOnSetting = false) {
+        item(visible = BuildConfig.ENABLE_PLAY_STORE, waitsOnSetting = false) {
             NavRow(
                 R.string.about_share_play_link,
                 PLAY_STORE_URL.removePrefix("https://"),
@@ -2456,7 +2460,7 @@ internal fun AboutSettings(
                 shareLink(context, PLAY_STORE_URL)
             }
         }
-        item(visible = !BuildConfig.ENABLE_PLAY_STORE, waitsOnSetting = false) {
+        item(visible = BuildConfig.ENABLE_FDROID, waitsOnSetting = false) {
             NavRow(
                 R.string.about_share_fdroid_link,
                 FDROID_URL.removePrefix("https://"),
@@ -2464,7 +2468,7 @@ internal fun AboutSettings(
                 shareLink(context, FDROID_URL)
             }
         }
-        item(visible = !BuildConfig.ENABLE_PLAY_STORE, level = SettingLevel.ADVANCED, waitsOnSetting = false) {
+        item(visible = !BuildConfig.ENABLE_PLAY_STORE, waitsOnSetting = false) {
             NavRow(
                 R.string.about_share_github_link,
                 SOURCE_URL.removePrefix("https://"),
