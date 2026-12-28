@@ -197,16 +197,16 @@ The toolbox is the grid of every tool behind the toolbar's grid button. It is a 
 
 <SettingsPath path="Appearance / Animations" />
 
-Optional animations for the words you are offered, the keys, and what opens over them. Everything here is off until you pick it, except the way panels open, which starts on the motion panels have always had. Each choice is a small tile that plays its animation, at the speed you set. Tap a tile to pick it and see it play again; the other tiles carry on as they were.
+Optional animations for the words you are offered, the keys, and what opens over them. This build plays most of them from the first install: the suggestions slide in, a pressed key dips a little smaller, its bubble zooms open, the keyboard opens with **Zoom** and the keys change layer with **Key wave**. The panels keep the motion they have always had. Every grid has an **Off** tile, so any one of them is one tap from still. Each choice is a small tile that plays its animation, at the speed you set. Tap a tile to pick it and see it play again; the other tiles carry on as they were.
 
 | Setting | Options | Default |
 |---|---|---|
-| Suggestions | Off, Soft wave, Bounce, Shrink pop, Zoom pop, Wobble, Slide wave | Off |
-| Key press | From the theme, Sink, Grow, Shrink, Rise, Tilt, Jelly, Pop, Squish, Fade | From the theme |
+| Suggestions | Off, Soft wave, Bounce, Shrink pop, Zoom pop, Wobble, Slide wave | Slide wave |
+| Key press | From the theme, Off, Sink, Grow, Shrink, Rise, Tilt, Jelly, Pop, Squish, Fade | Shrink |
 | Key press strength *(shown only once a key press is picked)* | Slider, 10–100% | 50% |
-| Key popup | Off, Bounce, Zoom from a point, Slide, Fade | Off |
-| Keyboard opening | Off, Spring launch, Domino, Shockwave, Cascading rows, Split apart, Origami, Rain, Zoom, Slide, Fade | Off |
-| Letters, symbols and numbers | Off, Key wave, Key wave with zoom, From the middle, Split apart, Flip, Cascading rows, Sweeping rows, Zoom, Slide, Fade | Off |
+| Key popup | Off, Bounce, Zoom from a point, Slide, Fade | Zoom from a point |
+| Keyboard opening | Off, Spring launch, Domino, Shockwave, Cascading rows, Split apart, Origami, Rain, Zoom, Slide, Fade | Zoom |
+| Letters, symbols and numbers | Off, Key wave, Key wave with zoom, From the middle, Split apart, Flip, Cascading rows, Sweeping rows, Zoom, Slide, Fade | Key wave |
 | Panels | Off, Grow, Slide, Zoom, Flip, Fade | Grow |
 | Animation speed *(one under each of Suggestions, Key popup, Keyboard opening, Letters, symbols and numbers, and Panels, shown once that one is on)* | Slider, ×0.50–×2.00 | ×1.00 |
 
@@ -214,11 +214,11 @@ Optional animations for the words you are offered, the keys, and what opens over
 
 Each animation has a speed of its own, so quick suggestions can go with a slow opening. Version 0.6.9 had one speed for all of them, and each starts from that one.
 
-**Key press** moves the key under your finger on every theme. A theme can also have a key motion of its own, under [Touch bloom](/themes/editor/#touch-bloom) in the theme editor. **From the theme** leaves it to that, and anything else replaces it, while the theme's light stays.
+**Key press** moves the key under your finger on every theme. A theme can also have a key motion of its own, under [Touch bloom](/themes/editor/#touch-bloom) in the theme editor. **From the theme** leaves it to that, and anything else replaces it, while the theme's light stays. **Off** moves nothing at all, and turns the theme's light off with it, so the pressed key keeps only the pressed look every keyboard gives it. **Shrink**, the default, is that ordinary press: the key dips a little smaller under your finger.
 
 **Key popup** is how the bubble over a pressed key opens. The bubble itself is turned on under [Key press](/reference/settings/keypress/#key-popup).
 
-**Keyboard opening** plays once each time the keyboard comes up, a moment after it starts sliding up so the keys don't fly in under the slide. You don't have to wait for it: each key takes your tap at its own place while it is still on its way there.
+**Keyboard opening** plays once each time the keyboard comes up, a moment after it starts sliding up so the keys don't fly in under the slide. **Zoom**, the default, grows the whole board into place from a little under its size on a firm spring, so it settles rather than bounces. You don't have to wait for it: each key takes your tap at its own place while it is still on its way there.
 
 **Letters, symbols and numbers** plays when the keys change to another layer or another layout. Shift never plays it. If **Animate language switch** is on under [Accessibility](/reference/settings/accessibility/#motion), a change of language plays that one instead.
 
