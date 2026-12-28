@@ -1,8 +1,9 @@
 [
+  {"title":"Themes","name":"home_themes_title","route":"themes","screens":[],"screen":true,"description":"Pick the look of your keyboard"},
+  {"title":"Appearance","name":"home_appearance_title","route":"appearance","screens":[],"screen":true,"description":"Themes and how the keys look"},
   {"title":"Languages & layouts","name":"home_languages_title","route":"languages","screens":[],"screen":true,"description":"Add, delete and reorder your typing languages"},
   {"title":"Typing","name":"home_typing_title","route":"typing","screens":[],"screen":true,"description":"Autocorrect, suggestions, gestures"},
   {"title":"Key press","name":"home_keypress_title","route":"keypress","screens":[],"screen":true,"description":"Haptics, sounds, key popup"},
-  {"title":"Appearance","name":"home_appearance_title","route":"appearance","screens":[],"screen":true,"description":"Themes and how the keys look"},
   {"title":"Layout & size","name":"home_layout_title","route":"layout","screens":[],"screen":true,"description":"Key size, rows, one-handed"},
   {"title":"Rows & bars","name":"home_rows_title","route":"rows","screens":[],"screen":true,"description":"Symbol row, bars, row order"},
   {"title":"Emoji","name":"home_emoji_title","route":"emoji","screens":[],"screen":true,"description":"Suggestions, emoji row, skin tone"},
